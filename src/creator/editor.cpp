@@ -197,6 +197,8 @@ bool Editor::open_window() {
 
     ImGui::CreateContext();
     ImGuiIO& io = ImGui::GetIO();
+    // Keep Ctrl as shown in the menus and used in scripts. ImGui swaps it with Cmd on macOS.
+    io.ConfigMacOSXBehaviors = false;
     io.ConfigFlags |= ImGuiConfigFlags_NavEnableKeyboard | ImGuiConfigFlags_DockingEnable;
     io.IniFilename = nullptr;  // see follow_memory()
     if (!memory_.layout.empty()) {
@@ -343,6 +345,9 @@ SDL_AppResult Editor::draw_frame() {
 
     // Nobody sees the frames of a robot that are not saved.
     if (!robot_ || !screenshot.empty() || options_.smoke_test) {
+        // ImGui uses window coordinates. On Retina each point covers several pixels.
+        SDL_SetRenderScale(renderer_.get(), io.DisplayFramebufferScale.x,
+                           io.DisplayFramebufferScale.y);
         const ImVec4& ground = ImGui::GetStyle().Colors[ImGuiCol_WindowBg];
         SDL_SetRenderDrawColorFloat(renderer_.get(), ground.x, ground.y, ground.z, 1);
         SDL_RenderClear(renderer_.get());

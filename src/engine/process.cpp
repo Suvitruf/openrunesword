@@ -40,6 +40,11 @@ bool Process::is_running() {
 std::string path_of_program(const std::string& name) {
 #ifdef SDL_PLATFORM_WINDOWS
     return program_folder() + name + ".exe";
+#elif defined(SDL_PLATFORM_MACOS)
+    // In a bundle SDL returns Contents/Resources, but helpers live in Contents/MacOS.
+    const std::string folder = program_folder();
+    return folder.ends_with(".app/Contents/Resources/") ? folder + "../MacOS/" + name
+                                                        : folder + name;
 #else
     return program_folder() + name;
 #endif

@@ -101,7 +101,7 @@ add_executable(ors_tests
     unsaved_test.cpp
     vb_test.cpp
     wumpus_games_test.cpp)
-target_link_libraries(ors_tests PRIVATE ors_core ors_creator_core ors_l10n ors_headers ors_options)
+target_link_libraries(ors_tests PRIVATE ors_creator_core ors_l10n ors_core ors_headers ors_options)
 target_compile_definitions(ors_tests PRIVATE
         ORS_SOURCE_DIR="${PROJECT_SOURCE_DIR}" ORS_GAME_DATA="${ORS_DEVELOPER_DATA}"
         ORS_COMMUNITY_DATA="${ORS_COMMUNITY_DATA}")
@@ -232,13 +232,22 @@ if(ORS_BUILD_APP AND NOT CMAKE_CROSSCOMPILING)
     ors_add_tests(ors_creator_tests creator ${no_display})
 
     # These use the real drivers. The window is hidden, so nothing flashes on the screen.
+    target_sources(ors_creator_tests PRIVATE display_test.cpp)
+    ors_add_test(ors_creator_tests creator display)
     add_test(NAME display COMMAND ors_engine_tests "--source-file=*tests?video_test.cpp")
     add_test(NAME smoke
         COMMAND openrunesword --smoke-test --screenshot "${PROJECT_BINARY_DIR}/smoke.png")
     add_test(NAME creator_smoke
         COMMAND openrunesword-creator --smoke-test --tome "The Hunt"
             --screenshot "${PROJECT_BINARY_DIR}/creator_smoke.png")
-    set_tests_properties(display smoke creator_smoke PROPERTIES TIMEOUT 60)
+    set_tests_properties(display creator.display smoke creator_smoke PROPERTIES TIMEOUT 60)
+    if(TARGET ors_macos_apps)
+        # F5 runs the copy inside Creator, even if the player moved the game elsewhere.
+        add_test(NAME creator_trial_smoke
+            COMMAND "$<TARGET_FILE_DIR:openrunesword-creator>/openrunesword"
+                --trial --tome "The Ninth Mirror" --smoke-test)
+        set_tests_properties(creator_trial_smoke PROPERTIES TIMEOUT 60)
+    endif()
 endif()
 
 if(ORS_BUILD_APP AND EMSCRIPTEN)

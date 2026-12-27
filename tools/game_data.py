@@ -15,7 +15,7 @@ from pathlib import Path
 FOLDERS = ('Data', 'Library', 'Roster', 'Tomes', 'World')
 # The port has its own copies of the films. The logo of the former publisher is not ours to show.
 SKIPPED_EXTENSIONS = {'.avi', '.db', '.exe', '.txt'}
-SKIPPED_FILES = {'shrapnel.bmp'}
+SKIPPED_FILES = {'shrapnel.bmp', 'muppet.bmp'}
 # Never package the old recordings, even when building from the complete release of 2004.
 # Their replacements have the same paths under assets/. Other skins have their own click4.
 REPLACED_SOUNDS = {

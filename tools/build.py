@@ -5,7 +5,7 @@
     python3 tools/build.py linux web    only these
     python3 tools/build.py --fresh web  start the configuration from scratch
     python3 tools/build.py --release    folders with the game and the editor of tomes for other
-                                        computers: linux, windows
+                                        computers: linux, macos, windows
     python3 tools/build.py --jobs 4     not more than 4 compilers or tests at once
 
 Without --jobs the script looks how much memory is free and leaves some of it to other programs.
@@ -34,8 +34,8 @@ from computer import RESERVE, free_memory, jobs_at_once  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 LOGS = ROOT / 'build' / 'logs'
 EMSDK = Path(os.environ.get('ORS_EMSDK', Path.home() / 'emsdk-7.0.5'))
-PLATFORMS = ('linux', 'web', 'windows', 'android')
-RELEASES = ('linux', 'windows')  # the page and the package for Android are releases anyway
+PLATFORMS = ('linux', 'macos', 'web', 'windows', 'android')
+RELEASES = ('linux', 'macos', 'windows')  # web and Android builds are releases anyway
 HOME_BUILDS = Path.home() / 'build' / 'openrunesword'
 WEB_PAGE = HOME_BUILDS / 'web' / 'bin'
 JOBS_OF_PLATFORM = 8  # with fewer jobs for each it is better to build one after another
@@ -44,6 +44,8 @@ JOBS_OF_PLATFORM = 8  # with fewer jobs for each it is better to build one after
 def is_available(platform):
     if platform == 'linux':
         return sys.platform == 'linux'
+    if platform == 'macos':
+        return sys.platform == 'darwin'
     if platform == 'web':
         return os.name != 'nt' and EMSDK.is_dir()
     if platform == 'android':
@@ -100,7 +102,7 @@ def web_size():
 
 def release_folder(platform):
     """Everything that another computer needs."""
-    builds = ROOT / 'build' if platform == 'windows' else HOME_BUILDS
+    builds = HOME_BUILDS if platform == 'linux' else ROOT / 'build'
     folder = builds / f'{platform}-release' / 'bin'
     size = sum(file.stat().st_size for file in folder.rglob('*') if file.is_file())
     return f'{folder}, {size / 1e6:.1f} MB'

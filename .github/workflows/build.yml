@@ -64,6 +64,30 @@ jobs:
           compression-level: 0
       - *log
 
+  macos:
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - *sources
+      - *freetype
+      - run: python3 tools/build.py macos --jobs 3
+      - run: python3 tools/build.py --release macos --jobs 3
+      - run: |
+          for app in build/macos-release/bin/*.app; do
+              codesign --verify --deep --strict "$app"
+              for executable in "$app"/Contents/MacOS/*; do
+                  lipo "$executable" -verify_arch arm64 x86_64
+              done
+          done
+          ditto -c -k build/macos-release/bin OpenRuneSword-macos.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          name: OpenRuneSword-macos
+          path: OpenRuneSword-macos.zip
+          if-no-files-found: error
+          compression-level: 0
+      - *log
+
   windows:
     runs-on: windows-2022
     timeout-minutes: 60
@@ -153,7 +177,7 @@ jobs:
   # The names of the files stay the same, so releases/latest/download/OpenRuneSword-windows.zip is
   # always the newest one.
   release:
-    needs: [tests, linux, windows, web, android]
+    needs: [tests, linux, macos, windows, web, android]
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-24.04
     permissions:
@@ -177,12 +201,13 @@ jobs:
               git log -1 --format=%B
               echo "- **Windows, 64 bits:** unpack \`OpenRuneSword-windows.zip\` and start \`openrunesword.exe\`."
               echo "- **Linux, x86-64:** unpack \`OpenRuneSword-linux.tar.gz\` and start \`openrunesword\`. It needs glibc 2.38, for example Ubuntu 24.04 or Debian 13."
+              echo "- **macOS 14 or newer, Apple silicon and Intel:** unpack \`OpenRuneSword-macos.zip\` and open \`OpenRuneSword.app\` or \`OpenRuneSword Creator.app\`. The apps are ad hoc signed and have no Apple notarization."
               if [ -e files/OpenRuneSword-android.apk ]; then
                   echo "- **Android 5 or newer:** install \`OpenRuneSword-android.apk\`."
               fi
               echo "- **Browser:** [play here](https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/)."
               echo
-              echo "\`openrunesword-creator\` next to the game is the editor of tomes."
+              echo "On Windows and Linux, \`openrunesword-creator\` next to the game is the editor of tomes."
           } > notes.md
           # It exists if somebody has started this run again.
           if gh release view "$tag" > /dev/null 2>&1; then
@@ -194,7 +219,7 @@ jobs:
 
   # The branch has one commit, otherwise every build would add 60 MB to the repository for ever.
   pages:
-    needs: [tests, linux, windows, web, android]
+    needs: [tests, linux, macos, windows, web, android]
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-24.04
     permissions:

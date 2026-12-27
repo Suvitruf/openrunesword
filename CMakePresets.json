@@ -25,6 +25,19 @@
             }
         },
         {
+            "name": "macos",
+            "displayName": "macOS: Apple Clang, debug, sanitizers",
+            "inherits": "base",
+            "generator": "Unix Makefiles",
+            "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Darwin" },
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_OSX_DEPLOYMENT_TARGET": "14.0",
+                "ORS_SANITIZE": "ON"
+            }
+        },
+        {
             "name": "web",
             "displayName": "Browser: Emscripten, release",
             "description": "Needs an active emsdk. tools/build.py finds it by itself",
@@ -65,6 +78,12 @@
             "inherits": ["release", "linux"]
         },
         {
+            "name": "macos-release",
+            "displayName": "macOS: Apple Clang, release",
+            "inherits": ["release", "macos"],
+            "cacheVariables": { "CMAKE_OSX_ARCHITECTURES": "arm64;x86_64" }
+        },
+        {
             "name": "windows-release",
             "displayName": "Windows: clang-cl, release",
             "inherits": ["release", "windows"]
@@ -96,16 +115,20 @@
     ],
     "buildPresets": [
         { "name": "linux", "configurePreset": "linux" },
+        { "name": "macos", "configurePreset": "macos" },
         { "name": "web", "configurePreset": "web" },
         { "name": "windows", "configurePreset": "windows" },
         { "name": "linux-release", "configurePreset": "linux-release",
           "targets": ["openrunesword", "openrunesword-creator"] },
+        { "name": "macos-release", "configurePreset": "macos-release",
+          "targets": ["ors_macos_apps"] },
         { "name": "windows-release", "configurePreset": "windows-release",
           "targets": ["openrunesword", "openrunesword-creator"] }
     ],
     "testPresets": [
         { "name": "test-base", "hidden": true, "output": { "outputOnFailure": true } },
         { "name": "linux", "inherits": "test-base", "configurePreset": "linux" },
+        { "name": "macos", "inherits": "test-base", "configurePreset": "macos" },
         { "name": "web", "inherits": "test-base", "configurePreset": "web" },
         { "name": "windows", "inherits": "test-base", "configurePreset": "windows" },
         {
@@ -116,6 +139,7 @@
             "filter": { "include": { "name": "smoke$" } }
         },
         { "name": "linux-release", "inherits": "release", "configurePreset": "linux-release" },
+        { "name": "macos-release", "inherits": "release", "configurePreset": "macos-release" },
         { "name": "windows-release", "inherits": "release", "configurePreset": "windows-release" }
     ],
     "workflowPresets": [
@@ -125,6 +149,22 @@
                 { "type": "configure", "name": "linux" },
                 { "type": "build", "name": "linux" },
                 { "type": "test", "name": "linux" }
+            ]
+        },
+        {
+            "name": "macos",
+            "steps": [
+                { "type": "configure", "name": "macos" },
+                { "type": "build", "name": "macos" },
+                { "type": "test", "name": "macos" }
+            ]
+        },
+        {
+            "name": "macos-release",
+            "steps": [
+                { "type": "configure", "name": "macos-release" },
+                { "type": "build", "name": "macos-release" },
+                { "type": "test", "name": "macos-release" }
             ]
         },
         {

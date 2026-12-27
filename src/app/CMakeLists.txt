@@ -156,15 +156,20 @@ if(EMSCRIPTEN)
     include("${PROJECT_SOURCE_DIR}/cmake/WebPage.cmake")
     ors_make_web_page(openrunesword "${assets}")
 elseif(NOT ANDROID) # tools/android.py puts them into the package
+    set(destination "$<TARGET_FILE_DIR:openrunesword>")
+    if(ORS_STANDALONE AND CMAKE_SYSTEM_NAME STREQUAL "Darwin")
+        # SDL_GetBasePath points here in a bundle.
+        set(destination "$<TARGET_BUNDLE_CONTENT_DIR:openrunesword>/Resources")
+    endif()
     add_custom_target(ors_assets
         COMMAND "${CMAKE_COMMAND}" -E copy_directory
-            "${PROJECT_SOURCE_DIR}/assets" "$<TARGET_FILE_DIR:openrunesword>/assets"
+            "${PROJECT_SOURCE_DIR}/assets" "${destination}/assets"
         COMMAND "${CMAKE_COMMAND}" -E copy_if_different # people look for it next to the program
-            "${PROJECT_SOURCE_DIR}/assets/LICENSES.txt" "$<TARGET_FILE_DIR:openrunesword>"
+            "${PROJECT_SOURCE_DIR}/assets/LICENSES.txt" "${destination}"
         COMMENT "Copying assets")
     add_dependencies(openrunesword ors_assets)
     if(ORS_STANDALONE)
-        ors_collect_game_data("${CMAKE_RUNTIME_OUTPUT_DIRECTORY}/data")
+        ors_collect_game_data("${destination}/data")
         add_dependencies(openrunesword ors_game_data)
     endif()
 endif()
