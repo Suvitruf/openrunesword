@@ -4,6 +4,12 @@ A cross-platform port of **RuneSword II**, the turn-based party RPG by CrossCut 
 
 **[Play in the browser](https://suvitruf.github.io/openrunesword/)** or [download the game](https://github.com/Suvitruf/openrunesword/releases/latest) for Windows, Linux or Android.
 
+<p>
+  <a href="https://projects.cdn.aapanasik.com/openrunesword/01-port.png"><img src="https://projects.cdn.aapanasik.com/openrunesword/01-port.png" width="32%" alt="The party in a port on an island"></a>
+  <a href="https://projects.cdn.aapanasik.com/openrunesword/03-dragon.png"><img src="https://projects.cdn.aapanasik.com/openrunesword/03-dragon.png" width="32%" alt="A fight with an acid dragon"></a>
+  <a href="https://projects.cdn.aapanasik.com/openrunesword/09-shop.png"><img src="https://projects.cdn.aapanasik.com/openrunesword/09-shop.png" width="32%" alt="The shop of a weapon merchant"></a>
+</p>
+
 **Status: early development.** All five original adventures, *The Ninth Mirror*, *The Dragon Merchant*, *The Hunt*, *The Land Beyond* and *Wumpus Games*, can be played from the beginning to the end on Windows, Linux, Android and in the browser: scripts, conversations, shops, items, skills, fights, spells, maps that are different in every game, music and saved games work. A wizard makes new adventures out of a village and random dungeons, and an [editor](#the-editor-of-tomes) makes any others.
 
 ## Goals
@@ -106,6 +112,8 @@ python3 -m http.server --bind 127.0.0.1 -d ~/build/openrunesword/web/bin 8000
 ```
 
 ## The editor of tomes
+
+<a href="https://projects.cdn.aapanasik.com/openrunesword/14-creator-map.png"><img src="https://projects.cdn.aapanasik.com/openrunesword/14-creator-map.png" width="100%" alt="The editor with the map of an island"></a>
 
 `openrunesword-creator` is a port of RuneSword Creator, for Windows and Linux: maps, encounters, creatures, things, scripts and conversations. It reads and writes the files of the original, and the [old manuals](https://sourceforge.net/projects/runesword/files/Runesword%20II%20-%20Documentation/Manuals%20-%202.3.2116/) still help. Begin with `Tome Tutorial.PDF`: every step of it works in this editor too.
 
