@@ -29,7 +29,7 @@ A cross-platform port of **RuneSword II**, the turn-based party RPG by CrossCut 
 | [`third_party/`](third_party) | SDL and other libraries |
 | [`original/RS2v2116/`](original/README.md) | The public release of 2004: the data of the game and its old source code |
 | [`tools/`](tools) | Python scripts that build the port |
-| [`.github/workflows/`](.github/workflows/build.yml) | Builds and tests every push to `master`. If all is fine, the programs become a new release and the web page is updated |
+| [`.github/workflows/`](.github/workflows/build.yml) | Builds and tests everything when it is started by hand. If all is fine, the programs become a new release and the web page is updated |
 
 Comments like `2004:Item.cls:601` name the file and the line of the original code that a rule comes from. The files are in `original/RS2v2116/Source`. Without `2004:` it is the code of version 2.6.4, from the CVS archive of [the project on SourceForge](https://sourceforge.net/projects/runesword/).
 

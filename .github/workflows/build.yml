@@ -1,13 +1,10 @@
-# Every push to master is built and tested. If all of it is fine, the programs become a new release,
-# and the web page goes into the branch pages, from which GitHub Pages shows it.
+# It starts only by hand: Actions, Build, Run workflow. If everything is built and tested, the programs
+# become a new release, and the web page goes into the branch pages, from which GitHub Pages shows it.
 name: Build
 
-on:
-  push:
-    branches: [master]
-  workflow_dispatch:
+on: workflow_dispatch
 
-# A newer push makes the older one needless.
+# A newer run makes the older one needless.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
@@ -187,6 +184,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          fetch-depth: 0 # the notes need the commits since the last release
           sparse-checkout: CMakeLists.txt
           sparse-checkout-cone-mode: false
       - uses: actions/download-artifact@v8
@@ -197,8 +195,10 @@ jobs:
       - run: |
           version=$(sed -n 's/^ *VERSION \([0-9.]*\)$/\1/p' CMakeLists.txt)
           tag=v$version-$GITHUB_RUN_NUMBER
+          last=$(git describe --tags --abbrev=0 --match 'v*' --exclude "$tag" 2> /dev/null || true)
           {
-              git log -1 --format=%B
+              git log --reverse --format='- %s' ${last:+"$last.."}HEAD | sed 's/ \[skip ci\]$//'
+              echo
               echo "- **Windows, 64 bits:** unpack \`OpenRuneSword-windows.zip\` and start \`openrunesword.exe\`."
               echo "- **Linux, x86-64:** unpack \`OpenRuneSword-linux.tar.gz\` and start \`openrunesword\`. It needs glibc 2.38, for example Ubuntu 24.04 or Debian 13."
               echo "- **macOS 14 or newer, Apple silicon and Intel:** unpack \`OpenRuneSword-macos.zip\` and open \`OpenRuneSword.app\` or \`OpenRuneSword Creator.app\`. The apps are ad hoc signed and have no Apple notarization."
@@ -235,6 +235,9 @@ jobs:
       - working-directory: page
         run: |
           touch .nojekyll # the files are ready, GitHub has nothing to build
+          # GitHub keeps the domain of the site in the same branch, and without the file it forgets it.
+          gh api -H "Accept: application/vnd.github.raw+json" \
+              "repos/$GITHUB_REPOSITORY/contents/CNAME?ref=pages" > CNAME || rm CNAME
           git init -q -b pages
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
