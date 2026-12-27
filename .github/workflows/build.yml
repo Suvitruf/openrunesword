@@ -43,7 +43,7 @@ jobs:
       - &log
         if: failure()
         shell: bash
-        run: cat build/logs/*.log
+        run: cat build/logs/*.log || true
 
   linux:
     runs-on: ubuntu-24.04
@@ -126,7 +126,8 @@ jobs:
           mkdir "$sdk"
           cp -r "$ANDROID_HOME/licenses" "$sdk"
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$sdk" \
-              "ndk;29.0.13599879" "build-tools;36.0.0" "platforms;android-35" > /dev/null
+              "ndk;29.0.14206865" "build-tools;36.0.0" "platforms;android-35" > sdk.log ||
+              { cat sdk.log; exit 1; }
           echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
       # A phone takes a new version only with the key of the old one, so a package with a key made
       # for one build is of no use to anybody.
