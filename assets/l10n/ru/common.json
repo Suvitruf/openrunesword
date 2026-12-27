@@ -1,0 +1,1894 @@
+{
+    "text": {
+        "* Bardsong AP Bonus *": "* Песнь барда: очки действия *",
+        "* Cleave Bonus [Local.IntegerA] *": "* Рассечение: +[Local.IntegerA] *",
+        "* Cleave Bonus [Local.IntegerA] AP *": "* Рассечение: очки действия +[Local.IntegerA] *",
+        "* Critical Strike *": "* Критический удар *",
+        "* Dark Damage *": "* Урон тьмой *",
+        "* Deadly Backstab *": "* Смертельный удар в спину *",
+        "* Deflect Arrow *": "* Отражение стрел *",
+        "* Desolation *": "* Опустошение *",
+        "* Fatality Damage Bonus *": "* Смертельный удар *",
+        "* Fencing Skill disarms [CreatureNow.Name] *": "* Фехтование: [CreatureNow.Name] теряет оружие *",
+        "* Hardiness Bonus *": "* Выносливость *",
+        "* Heroic Resolve *": "* Героическая решимость *",
+        "* Heroism *": "* Героизм *",
+        "* Leader Bonus *": "* Лидерство *",
+        "* Light Damage *": "* Урон светом *",
+        "* Lunar Eclipse *": "* Лунное затмение *",
+        "* Perfect Hit Damage Bonus *": "* Безупречный удар *",
+        "* Sharp Fangs *": "* Острые клыки *",
+        "* Snake Poison *": "* Змеиный яд *",
+        "* Swamp Breath *": "* Болотное дыхание *",
+        "* Tongue Snap *": "* Удар языком *",
+        "* Wicked Scratch *": "* Злая царапина *",
+        "* [CreatureTarget.Name] smashes a shield against [CreatureNow.Name] *": "* [CreatureTarget.Name] бьёт щитом [CreatureNow.Name:acc] *",
+        "+[Local.IntegerA] Endurance": "Очки действия: +[Local.IntegerA]",
+        "- [Local.IntegerB] penalty to action points": "Очки действия: -[Local.IntegerB]",
+        "- [Local.IntegerB] penalty to defense": "Защита: -[Local.IntegerB]",
+        "- [Local.IntegerB] penalty to hit and damage": "Попадание и урон: -[Local.IntegerB]",
+        "-1000": "-1000",
+        "-[Local.ByteA] Action Points": "Очки действия: -[Local.ByteA]",
+        "-[Local.ByteA] Attack Penalty": "Атака: -[Local.ByteA]",
+        "-[Local.ByteA] Defense": "Защита: -[Local.ByteA]",
+        "1000": "1000",
+        "2000": "2000",
+        "5% chance per Skill Level to kill a Creature if you have a dagger. Takes all Action Points. Maximum chance is 45%.": "За каждый уровень навыка — вероятность 5 % убить существо кинжалом с одного удара. Тратит все очки действия. Вероятность не бывает больше 45 %.",
+        "5000": "5000",
+        "A Lunar Eclipse decends around everyone.": "Всех накрывает лунное затмение.",
+        "A cloud of cold, wispy fog envelops [CreatureNow.Name]": "[CreatureNow.Name] скрывается в облаке холодного тумана",
+        "A fabulous glowing chest appears before the eyes of [CreatureNow.Name]  To resist the allure of the treasure, [CreatureNow.Name] must make a Will roll ([Local.IntegerB] or less).\r\n\r\nThe Will roll is [Local.IntegerA]": "[CreatureNow.Name] видит перед собой роскошный сияющий сундук. Чтобы устоять перед соблазном, [CreatureNow.Name] проходит проверку воли: нужно [Local.IntegerB] или меньше.\r\n\r\nВыпало: [Local.IntegerA]",
+        "A fiery halo of flame bursts around [CreatureTarget.Name]": "[CreatureTarget.Name]: вокруг вспыхивает огненный ореол",
+        "A glowing chest appears in front of [CreatureA.Name]": "[CreatureA.Name]: перед глазами появляется сияющий сундук",
+        "A large statue with the body of a woman and the head and wings of a hawk stood in the room's center. The statude clenched a workable scale in it's teeth.": "Посреди комнаты стояла большая статуя с телом женщины, а голова и крылья у неё были ястребиные. В клюве она сжимала исправные весы.",
+        "A large stone statue of a fish stood in the middle of a pool of water. Out of its mouth trickled a stream of greyish-blue water.": "Посреди бассейна стояла большая каменная рыба. Изо рта у неё текла струйка серо-голубой воды.",
+        "A large, green, soft rock-like object. Why it strikes you as a Mallet Head, you'll probably never know.": "Большая зелёная штука, похожая на мягкий камень. Почему она напоминает вам боёк молота, вы, наверное, никогда не узнаете.",
+        "A miss on an incoming melee attack gives you a chance to shield-bash the attacker.  Novice level is 25% chance to hit and 2d8+2 damage.": "Когда враг промахивается в ближнем бою, вы можете ударить его щитом. У новичка вероятность попасть 25 %, урон 2d8+2.",
+        "A peaceful night passes for all": "Ночь для всех проходит спокойно",
+        "A refreshing breeze blows through the area. Each Party member gains [Local.IntegerA] health!": "Веет свежий ветерок. Каждый в партии получает здоровье: +[Local.IntegerA]!",
+        "A refreshing breeze blows through the area. Your enemies gain [Local.IntegerA] health!": "Веет свежий ветерок. Ваши враги получают здоровье: +[Local.IntegerA]!",
+        "A sense of impending doom overcomes [CreatureTarget.Name].": "[CreatureTarget.Name] предчувствует неминуемую гибель.",
+        "A shower of gold coins clatter to the ground!": "На землю со звоном сыплется дождь золотых монет!",
+        "A small luminous globe appears causing anguish to all enemies who look upon it (1d4 damage per Caster's Skill Level). Lasts duration of combat.": "Появляется маленькая светящаяся сфера. Враги, которые на неё смотрят, терзаются: 1d4 урона за каждый уровень навыка заклинателя. Действует до конца боя.",
+        "A small luminous globe appears causing anguish to all enemies who look upon it (1d4+2 damage per Caster's Skill Level). Lasts duration of combat.": "Появляется маленькая светящаяся сфера. Враги, которые на неё смотрят, терзаются: 1d4+2 урона за каждый уровень навыка заклинателя. Действует до конца боя.",
+        "A small luminous globe appears causing anguish to all enemies who look upon it (3d4 damage per Caster's Skill Level). Lasts duration of combat.": "Появляется маленькая светящаяся сфера. Враги, которые на неё смотрят, терзаются: 3d4 урона за каждый уровень навыка заклинателя. Действует до конца боя.",
+        "A wildly fast rush across the room that gives you +4 damage against any targets after movement.  Penalty is -4 Defense for 1 turn.": "Стремительный рывок через всё поле. После него вы наносите любой цели на 4 урона больше, но ваша защита падает на 4 на 1 ход.",
+        "A wildly fast rush across the room that gives you +6 damage against any targets after movement.  Penalty is -2 Defense for 1 turn. +3 damage per additional skill level": "Стремительный рывок через всё поле. После него вы наносите любой цели на 6 урона больше, а с каждым следующим уровнем навыка — ещё на 3. Ваша защита падает на 2 на 1 ход.",
+        "Abyss ether seeps in....": "Просачивается эфир бездны…",
+        "Adds 2d6 turns to the duration of all magic cast on a targetCreature. This can cause unpredictable results.": "Продлевает на 2d6 ходов всю магию, наложенную на цель. Последствия бывают непредсказуемыми.",
+        "Aether Palace strikes [CreatureA.Name]": "«Эфирный дворец» поражает цель: [CreatureA.Name]",
+        "Agility Roll: Need a [Local.IntegerB] or more.\r\nRolls: [Local.IntegerA]": "Проверка ловкости: нужно [Local.IntegerB] или больше.\r\nВыпало: [Local.IntegerA]",
+        "Air ether seeps in....": "Просачивается эфир воздуха…",
+        "All enemies lose 1d6 Will, Agility, and Strength a number of turns equal to the Caster's Skill Level.": "Все враги теряют 1d6 воли, ловкости и силы на столько ходов, каков уровень навыка заклинателя.",
+        "All party members gain 2 hit points and 1 Action Point per Experience Level of the Caster.": "Каждый в партии получает 2 здоровья и 1 очко действия за каждый уровень опыта заклинателя.",
+        "All party members gain 4 health and 2 action points per experience level of the caster.": "Каждый в партии получает 4 здоровья и 2 очка действия за каждый уровень опыта заклинателя.",
+        "All party members gain 4 hit points and 2 action points per experience level of the caster.": "Каждый в партии получает 4 здоровья и 2 очка действия за каждый уровень опыта заклинателя.",
+        "All party members regain some health.": "Все в партии немного поправляют здоровье.",
+        "All that remains of value about this area are empty pots and pans. And a few moldy pieces of cheese.": "Из ценного здесь остались только пустые горшки и сковороды. Да ещё пара кусков заплесневелого сыра.",
+        "Allows you to wear various types of Body Armor by negating the Action Point penalty.": "Позволяет носить разные виды доспехов: снимает штраф к очкам действия.",
+        "Allows you to wear various types of Body Armor by negating the Action Point penalty. \r\n\r\nNovice = Leather\r\nAdept = Chain\r\nExpert = Plate\r\nMaster = Magical": "Позволяет носить доспехи: снимает штраф к очкам действия. \r\n\r\nНовичок — кожаный\r\nУмелец — кольчужный\r\nЗнаток — латный\r\nМастер — волшебный",
+        "Allows you to wear various types of Body Armor, negating the Action Point penalty. Novice = 5 Pts, Adept = 8 Pts, Expert = 12 Pts, Master = 15 Pts. Plus 4 Pts for every level above Master.": "Позволяет носить доспехи: снимает штраф к очкам действия. Новичок — 5 очков, умелец — 8, знаток — 12, мастер — 15. За каждый уровень выше мастера ещё 4 очка.",
+        "Ambidex": "Двурукость",
+        "Among the rubble of this room, we discovered various smithing tools testing beside a forge.": "Среди обломков в этой комнате мы нашли кузнечные инструменты, лежавшие у горна.",
+        "An ethereal bow appears....": "Появляется призрачный лук…",
+        "And from out of the shadows stumbles a hideous group of creatures....": "И из теней, спотыкаясь, выходит толпа отвратительных тварей…",
+        "Andoria is the land of merchants and cooks. Their meals are legendary, almost as much as their shrewd dealing. Andorians have a reputation for good humor and are fun to be around. They often take a long-term view that leads to ultimate success.": "Андория — земля купцов и поваров. Об их угощениях ходят легенды, а о деловой хватке — немногим меньше. Андорийцы слывут людьми весёлыми, с ними приятно провести время. Они умеют смотреть далеко вперёд, и это в конце концов приносит им успех.",
+        "Animal ether seeps in....": "Просачивается эфир зверя…",
+        "As you walk about the room, you kick up the green dust. It makes you sneeze uncontrollablyfor a few seconds.": "Вы ходите по комнате и поднимаете зелёную пыль. От неё вы несколько секунд безудержно чихаете.",
+        "Ask to examine the Baron's house": "Попросить разрешения осмотреть дом барона",
+        "Attack Fangs": "Удар клыками",
+        "Attempt at Five Finger Discount": "Попытка «Ловкости рук»",
+        "Backstab Missed": "Удар в спину не удался",
+        "Barrels, kegs, boxes and bags of various food stuffs were stacked three high against the walls in this room.": "Вдоль стен этой комнаты в три яруса стояли бочки, бочонки, ящики и мешки со съестными припасами.",
+        "Battle Armor": "Боевой доспех",
+        "Beak Attack": "Удар клювом",
+        "Benard looked at us and grimaced. \"Back again, I see.\"": "Бернард посмотрел на нас и скривился. «Опять вы».",
+        "Benard the Smith": "Кузнец Бернард",
+        "Bernard frowned. \"Hrmph,\" he said. \"What is it you want?\"": "Бернард нахмурился. «Хм, — сказал он. — Чего вам?»",
+        "Bernard the Smith": "Кузнец Бернард",
+        "Bernard was a stern looking man. He said with a sigh, \"If you're looking for armor, you come to the right place. Otherwise, you'd best be shoving off.\"": "Бернард, человек сурового вида, сказал со вздохом: «Если вам нужны доспехи, вы пришли куда надо. А если нет, то и шли бы вы отсюда».",
+        "Bile ether seeps in....": "Просачивается эфир желчи…",
+        "Blood ether seeps in....": "Просачивается эфир крови…",
+        "Blue hazy wisps encircle [CreatueNow.Name] briefly": "Вокруг[CreatueNow.Name] ненадолго сгущается голубая дымка",
+        "Bonus 5% chance per skill level of landing any attack on target's most unprotected location.": "За каждый уровень навыка — ещё 5 % вероятности, что любая атака придётся в самое незащищённое место.",
+        "Bonus to ActionPoints several times per day.  Always gives same bonus to swim and climb rolls.": "Несколько раз в день даёт дополнительные очки действия. Проверкам плавания и лазания всегда даёт одну и ту же прибавку.",
+        "Bravado delusion strikes [CreatureA.Name]": "«Пустая бравада» поражает цель: [CreatureA.Name]",
+        "Brings dead creature back to life in an agitated state for several turns before lapsing back into death.  Usually (90%) of the time, the creature allies itself with you.": "На несколько ходов возвращает мёртвое существо к жизни, буйное и неистовое. Потом оно снова умирает. В 90 % случаев оно встаёт на вашу сторону.",
+        "Calm Village": "Тихая деревня",
+        "Camp": "Лагерь",
+        "Can I get you anything else?": "Принести вам что-нибудь ещё?",
+        "Casts Caster's Level number of icicles doing 1d8 + the caster's experience level in damage to random enemy targets.": "Выпускает в случайных врагов столько сосулек, каков уровень заклинателя. Каждая наносит 1d8 урона плюс уровень опыта заклинателя.",
+        "Casts Caster's Level number of icicles doing 1d8 in damage to random enemy targets.": "Выпускает в случайных врагов столько сосулек, каков уровень заклинателя. Каждая наносит 1d8 урона.",
+        "Casts Caster's Level number of icicles doing 2d8 in damage to random enemy targets.": "Выпускает в случайных врагов столько сосулек, каков уровень заклинателя. Каждая наносит 2d8 урона.",
+        "Causes fear on target for one turn.": "Наводит на цель страх на один ход.",
+        "Chance Temple": "Храм Случая",
+        "Choose your leadership style in combat. This is just for descriptions, and should match the personality of [CreatureNow.Name]": "[CreatureNow.Name], каким командиром вы будете в бою? Это меняет только описания и должно подходить к характеру героя.",
+        "Claw Attack": "Удар когтями",
+        "Claws": "Когти",
+        "Cold Claws": "Ледяные когти",
+        "Continuation strikes [CreatureA.Name].": "«Продолжение» действует на цель: [CreatureA.Name].",
+        "Cracked Scorpion Egg": "Разбитое яйцо скорпиона",
+        "Creates a fabulous bejewelled chest.  If opened, it explodes for 2d10 damage. There's a 5% chance that the box will leave real gold coins behind.": "Создаёт роскошный сундук, усыпанный драгоценными камнями. Если его открыть, он взорвётся и нанесёт 2d10 урона. С вероятностью 5 % от него останутся настоящие золотые монеты.",
+        "Creates a fabulous bejewelled chest.  If opened, it explodes for 2d10+5 damage. There's a 5% chance that the box will leave real gold coins behind.": "Создаёт роскошный сундук, усыпанный драгоценными камнями. Если его открыть, он взорвётся и нанесёт 2d10+5 урона. С вероятностью 5 % от него останутся настоящие золотые монеты.",
+        "Creates a vision of a love goddess. All males must roll vs. lust or stand mesmerized. Party members need not roll. Duration is equal to Caster's Experience Level.": "Создаёт видение богини любви. Все мужчины, кроме членов партии, проходят проверку похоти, иначе застывают, как зачарованные. Действует столько ходов, каков уровень опыта заклинателя.",
+        "Creates illusion that may fool sentient beings into inaction. Target stays inactive until it makes a saving throw or 20 turns pass.": "Создаёт видение, которое обманывает разумных существ, и они застывают на месте. Цель бездействует, пока не пройдёт проверку или пока не минует 20 ходов.",
+        "Creative Cursing": "Изощрённая брань",
+        "Daran's Trick Box only works against sentient beings.": "«Шкатулка Дарана с секретом» действует только на разумных существ.",
+        "Dark Cave": "Тёмная пещера",
+        "Desolation strikes [CreatureA.Name]": "«Опустошение» поражает цель: [CreatureA.Name]",
+        "Destroys a single undead who is not a higher experience level than the caster. Caster gains the target's health prior to destruction.": "Уничтожает одного мертвеца, если его уровень опыта не выше, чем у заклинателя. Здоровье, которое у него оставалось, переходит к заклинателю.",
+        "Diplomacy and music abilities that enable you to engage all levels of society. +1 Intelligence each time you increase this skilll.": "Дипломатия и музыка открывают вам двери в любое общество. +1 к интеллекту за каждое повышение навыка.",
+        "Do you have any additional supplies?": "Есть ли у вас припасы в дорогу?",
+        "Do you have any weapons to sell?": "Вы продаёте оружие?",
+        "Do you wish to enter the Temple?": "Войти в храм?",
+        "Do you wish to enter?": "Войти?",
+        "Do you wish to leave this adventure and return to the Main Menu?": "Закончить это приключение и вернуться в главное меню?",
+        "Do you wish to leave?": "Выйти?",
+        "Does an amount in damage to a target based on the Caster's available gold. A percent of the Caster's gold will be consumed when this spell is cast.": "Урон зависит от того, сколько золота у заклинателя. Часть этого золота заклинание забирает.",
+        "Double Strength": "Двойная сила",
+        "Doubles target's strength for 5 turns.": "Удваивает силу цели на 5 ходов.",
+        "Down Staircase": "Лестница вниз",
+        "Down Staricase": "Лестница вниз",
+        "Drains 1d4 points of Strength and Agility each round for 1d6 turns. The effect is cumulative.": "Каждый ход отнимает 1d4 силы и ловкости. Длится 1d6 ходов, потери складываются.",
+        "Drains 2d4 points of Strength and Agility each round for 1d6 turns. The effect is cumulative.": "Каждый ход отнимает 2d4 силы и ловкости. Длится 1d6 ходов, потери складываются.",
+        "Drains 3d4 points of Strength and Agility each round for 1d6 turns. The effect is cumulative.": "Каждый ход отнимает 3d4 силы и ловкости. Длится 1d6 ходов, потери складываются.",
+        "Dream ether seeps in....": "Просачивается эфир снов…",
+        "Dreamwealth strikes [CreatureA.Name]": "«Богатство снов» поражает цель: [CreatureA.Name]",
+        "Dual weapon mode is off": "Бой двумя руками выключен",
+        "Each Party member gains [Local.TextA] Experience Points!": "Каждый в партии получает очки опыта: [Local.TextA]!",
+        "Each turn, target becomes extremely vulnerable to various attacks, eventually crippling and even killing the creature. Increases in effectiveness with Caster's Experience Level.": "С каждым ходом цель становится всё уязвимее для разных атак. Болезнь калечит её, а то и убивает. Чем выше уровень опыта заклинателя, тем сильнее действие.",
+        "Earth ether seeps in....": "Просачивается эфир земли…",
+        "Enables you to wield 2 one-handed weapons at the same time.  The 2nd weapon costs no action points and has a +2 to hit per skill level.\r\n\r\nUse the skill to designate the secondary weapon.  This lasts until you unequip the primary weapon.": "Позволяет сражаться, держа по оружию в каждой руке. Удар вторым не тратит очков действия и получает +2 к попаданию за каждый уровень навыка.\r\n\r\nПримените навык, чтобы назначить второе оружие. Оно остаётся вторым, пока вы не снимете основное.",
+        "Energy builds in the Thunder Urgoteth....": "Грозовой урготет накапливает энергию…",
+        "Enter the dark cave?": "Войти в тёмную пещеру?",
+        "Enter?": "Войти?",
+        "Eterniium ether seeps in....": "Просачивается эфир этерниума…",
+        "Exit to Main Menu": "Выход в главное меню",
+        "Explain why you're here": "Объяснить, зачем вы здесь",
+        "Failed Roll: A [Local.IntegerA] means [CreatureNow.Name] believes in the illusion.": "Неудача: выпало [Local.IntegerA]. [CreatureNow.Name] верит видению.",
+        "Fang Attack": "Удар клыками",
+        "Fang Bite": "Укус",
+        "Fangs": "Клыки",
+        "Fangs Attack": "Удар клыками",
+        "Feint and jab at a short range enemy.  Inflicts target with -2 Defense for 1 turn, uses 14 AP.": "Обманный выпад против врага рядом. Снижает его защиту на 2 на 1 ход, тратит 14 очков действия.",
+        "Feint. [ItemA.Name] attack.": "Обманный выпад. Атака: [ItemA.Name].",
+        "Fire Attack": "Удар огнём",
+        "Fire ether seeps in....": "Просачивается эфир огня…",
+        "Fire slowly consumes a single target. First turn, no damage. 2nd 1d4, 3rd 2d4, 4th 3d4, 5th 4d4, and 6th 5d4.": "Огонь медленно пожирает одну цель. В первый ход урона нет, во второй — 1d4, в третий — 2d4, в четвёртый — 3d4, в пятый — 4d4, в шестой — 5d4.",
+        "Fireblast backfires on [CreatureNow.Name]!": "«Огненный взрыв» бьёт по самому заклинателю: [CreatureNow.Name]!",
+        "Firefingers backfires on [CreatureNow.Name]!": "«Огненные пальцы» бьют по самому заклинателю: [CreatureNow.Name]!",
+        "Fish ether seeps in....": "Просачивается эфир рыбы…",
+        "Frenzied Mortis strikes [CreatureA.Name]": "«Исступление смерти» поражает цель: [CreatureA.Name]",
+        "Frezied Mortis only works against the dead": "«Исступление смерти» действует только на мёртвых",
+        "Friar Crick is dressed in flowing robes with a gold clasp about his neck.": "Брат Крик одет в просторную рясу с золотой застёжкой у шеи.",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a axe.": "+2 к попаданию и урону за каждый уровень навыка, когда вы бьёте топором.",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a bow.": "+2 к попаданию и урону за каждый уровень навыка, когда вы стреляете из лука.",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a club.": "+2 к попаданию и урону за каждый уровень навыка, когда вы бьёте дубиной.",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a dagger.": "+2 к попаданию и урону за каждый уровень навыка, когда вы бьёте кинжалом.",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a staff.": "+2 к попаданию и урону за каждый уровень навыка, когда вы бьёте посохом.",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a sword.": "+2 к попаданию и урону за каждый уровень навыка, когда вы бьёте мечом.",
+        "Gaul is the land of thieves and pirates, as well as a few shipwrights.  Their boating expertise, however, tends toward the small and quick sloops and pinnaces, the better to terrorize the merchant marine of other lands. There is no recognized government in Gaul.": "Галлия — земля воров и пиратов, да ещё немногих корабелов. Строят они, впрочем, всё больше маленькие быстрые шлюпы и пинасы: на таких удобнее грабить чужих купцов. Законной власти в Галлии нет.",
+        "Giant Strength fails - strength aura already disrupted": "«Сила великана» не подействовала: аура силы уже нарушена",
+        "Giant Strength strikes [CreatureA.Name]": "«Сила великана» действует на цель: [CreatureA.Name]",
+        "Gives a +1 to defense per skill level. You need 17 agility to reach Adept level, and 21 agility to reach Master level. Max is Master +2.": "+1 к защите за каждый уровень навыка. Чтобы стать умельцем, нужна ловкость 17, чтобы стать мастером — 21. Предел — мастер+2.",
+        "Gives a bonus to Intelligence rolls concerning history and magic. Also gives resistances to mind and evil-based attacks at +10% per Skill Level.": "Даёт прибавку к проверкам интеллекта, когда речь идёт об истории и магии. Ещё повышает сопротивление атакам на разум и атакам зла на 10 % за каждый уровень навыка.",
+        "Gives an enchanted bow to the target.  The bow disappears in 3 turns.": "Даёт цели зачарованный лук. Через 3 хода он исчезает.",
+        "Gives target a +15% per Caster's Skill Level to find and remove traps. The effect lasts for 3 turns.": "Цель на 3 хода получает +15 % за каждый уровень навыка заклинателя к поиску и снятию ловушек.",
+        "Gives you a +20% chance to pick a lock plus an additional 5% per Skill Level.": "+20 % к вероятности вскрыть замок и ещё 5 % за каждый уровень навыка.",
+        "Gives you a 10% chance of 1d8 bonus damage. As you increase levels, the damage bonus increases.": "С вероятностью 10 % удар наносит на 1d8 урона больше. С уровнем навыка прибавка к урону растёт.",
+        "Grim Resolve": "Мрачная решимость",
+        "Hardiness strikes [CreatureA.Name]": "«Выносливость» действует на цель: [CreatureA.Name]",
+        "Heats up metal armor (chain or plate mail) to an unbearable level. Enemies suffers 4d4 damage and attempts to shed armor until it is off or cools down.": "Нестерпимо раскаляет металлический доспех, кольчужный или латный. Враг получает 4d4 урона и пытается сбросить доспех, пока не снимет его или пока тот не остынет.",
+        "Heats up metal armor (chain or plate mail) to an unbearable level. Enemies suffers 4d8 damage and attempts to shed armor until it is off or cools down.": "Нестерпимо раскаляет металлический доспех, кольчужный или латный. Враг получает 4d8 урона и пытается сбросить доспех, пока не снимет его или пока тот не остынет.",
+        "Herbert laughed loudly as we entered his establishment. \"Anything you want, half price!\" he said.": "Когда мы вошли в лавку, Герберт громко засмеялся. «Берите что хотите, всё за полцены!» — сказал он.",
+        "Herbert said, \"How wonderful to see you, my friends!\"": "Герберт сказал: «Как чудесно видеть вас, друзья мои!»",
+        "Herbert smiled and welcomed us back.": "Герберт улыбнулся: он снова был нам рад.",
+        "Herbert the Merchant": "Торговец Герберт",
+        "Heroic Resolve strikes [CreatureA.Name]": "«Героическая решимость» действует на цель: [CreatureA.Name]",
+        "Heroism": "Героизм",
+        "Hooked Claw": "Крючковатый коготь",
+        "Horns": "Рога",
+        "Hotmetal strikes [CreatureA.Name]": "«Раскалённый металл» поражает цель: [CreatureA.Name]",
+        "Huge Fangs Attack": "Удар огромными клыками",
+        "Huge Fist": "Огромный кулак",
+        "I'll show you who's calm, snarls the Captain.  Let's cut these islanders up, boys!": "«Я вам покажу спокойствие! — рычит капитан. — Руби этих островитян, ребята!»",
+        "In the center of the room, there was a blackened pool of dried blood.": "Посреди комнаты чернела лужа засохшей крови.",
+        "In the center of this room is a small black box covered with dust.": "Посреди комнаты стоит маленький чёрный ящик, покрытый пылью.",
+        "In the center of this room there were many deep cuts and slices as if someone (or something) had tried to dig through the stones.": "Посреди комнаты камни были изрезаны глубокими бороздами, будто кто-то (или что-то) пытался прокопать их насквозь.",
+        "In the center of this room was a large circle of hewn stones stacked three high. As we drew close to it and peered over, we could make out a pool of brackish water perhaps ten feet down.": "Посреди комнаты было большое кольцо из тёсаных камней, сложенных в три ряда. Мы подошли, заглянули через край и футах в десяти внизу разглядели солоноватую воду.",
+        "In this room has a small bed, a series of shelves containing several books, and a collection of curious looking potions in cloudy glass flasks....": "В этой комнате были узкая кровать, полки с несколькими книгами и набор любопытных зелий в мутных стеклянных флягах…",
+        "Increased strength and endurance. +1 Strength each time you increase this skill.": "Больше силы и выносливости. +1 к силе за каждое повышение навыка.",
+        "Increases target's defense number by 1 (making them harder to hit) for every Skill Level of Caster. Lasts 1d4+1 turns.": "Повышает защиту цели на 1 за каждый уровень навыка заклинателя, и попасть по ней труднее. Действует 1d4+1 ходов.",
+        "Increases target's defense number by 2 (making them harder to hit) for every Skill Level of Caster. Lasts 1d4+1 turns.": "Повышает защиту цели на 2 за каждый уровень навыка заклинателя, и попасть по ней труднее. Действует 1d4+1 ходов.",
+        "Increases target's defense number by 3 + the skill level of the caster. Lasts 2d4+1 turns.": "Повышает защиту цели на 3 плюс уровень навыка заклинателя. Действует 2d4+1 ходов.",
+        "Increases your party's energy by 2d6 for 2 turns.": "Даёт вашей партии 2d6 очков действия на 2 хода.",
+        "Increases your party's energy by 3d6 for 4 turns.": "Даёт вашей партии 3d6 очков действия на 4 хода.",
+        "Insect ether seeps in....": "Просачивается эфир насекомого…",
+        "Inside, [CreatureNow.Name] finds a glittering Scorpion Gem!": "Внутри [CreatureNow.Name] находит сверкающий самоцвет скорпиона!",
+        "Insult the Foe": "Оскорбления врага",
+        "Insult, feint and jab at a short range enemy.  Inflicts target with -3 Defense for 1 turn, uses 12 AP.  Additional skill levels reduce this AP cost.": "Оскорбление и обманный выпад против врага рядом. Снижает его защиту на 3 на 1 ход, тратит 12 очков действия. С уровнем навыка тратит меньше.",
+        "Islanders is the land of giant people. Those from Big Isle are usually blacksmiths, those of the Bit Isle are tend to be jewellers. Despite their horrific appearance, they can create items of surprising delicacy and beauty.  Islanders are not friendly or communicative to acquaintances.": "Острова — земля великанов. Жители Большого острова чаще всего кузнецы, жители Малого — ювелиры. При своей устрашающей внешности они создают вещи удивительной тонкости и красоты. С чужими островитяне неприветливы и неразговорчивы.",
+        "It's about time to get some rest. You may choose to set up camp any time during the next few turns. You may also choose to press on through the night, but you may suffer occasional combat penalties.": "Пора бы отдохнуть. Лагерь можно разбить в любой из ближайших ходов. Можно идти и дальше, всю ночь, но тогда в бою вас иногда ждут штрафы.",
+        "It's about time to get some rest. You may choose to set up camp any time. You may also choose to press on, but you may suffer occasional combat penalties.": "Пора бы отдохнуть. Лагерь можно разбить в любое время. Можно идти и дальше, но тогда в бою вас иногда ждут штрафы.",
+        "Johan stood expectantly, his hands clasped behind her back. May I help you?": "Йохан выжидающе стоял, сцепив руки за спиной. Чем могу помочь?",
+        "Johan stood with a broad smile. \"May I help you again?\" he said.": "Йохан стоял с широкой улыбкой. «Чем ещё могу помочь?» — спросил он.",
+        "Johan stood with a broad smile. \"Welcome!\" he said.": "Йохан стоял с широкой улыбкой. «Добро пожаловать!» — сказал он.",
+        "Johan the Merchant": "Торговец Йохан",
+        "JumpFire strikes [CreatureA.Name]": "«Прыгающий огонь» поражает цель: [CreatureA.Name]",
+        "Kills one short range target. This spell does not work against animals or the undead.": "Убивает одну цель вблизи. Не действует на животных и нежить.",
+        "Kyparissia is the land of scientists and explorers, hard-headed men and women who are legendary for their rudeness, or \"blunt honesty\" if you are kind. They feud with the Argosans, who are of dissimilar temperment.": "Кипариссия — земля учёных и первооткрывателей, упрямых мужчин и женщин. Их грубость вошла в легенды, хотя по доброте её можно назвать прямотой. С аргосцами, людьми совсем другого нрава, они враждуют.",
+        "Large furs lie about the floor in this area. Half eatten loaves of bread, rotted slabs of meat, and broken casks litter the floor.": "На полу разбросаны большие шкуры. Вокруг валяются недоеденные караваи, гнилые куски мяса и разбитые бочонки.",
+        "Leave": "Уйти",
+        "Lightning bolts strike chosen targets each turn, doing 2d4 damage per Caster's Level. Lasts 4 Turns.": "Каждый ход молнии бьют по выбранным целям: 2d4 урона за каждый уровень заклинателя. Длится 4 хода.",
+        "Lightning bolts strike chosen targets each turn, draining all their mana and doing 1d4 per Caster's Level in damage. Also adds random Runes to pool. Lasts 4 Turns.": "Каждый ход молнии бьют по выбранным целям, выжигают всю их ману и наносят 1d4 урона за каждый уровень заклинателя. Ещё они добавляют в запас случайные руны. Длится 4 хода.",
+        "Lightning bolts strike chosen targets each turn, draining all their mana and doing 2d4 per Caster's Level in damage. Also adds random Runes to pool. Lasts 4 Turns.": "Каждый ход молнии бьют по выбранным целям, выжигают всю их ману и наносят 2d4 урона за каждый уровень заклинателя. Ещё они добавляют в запас случайные руны. Длится 4 хода.",
+        "Magestorm strikes [CreatureA.Name]": "«Буря магов» поражает цель: [CreatureA.Name]",
+        "Man ether seeps in....": "Просачивается эфир человека…",
+        "Map1": "Карта 1",
+        "May (15% per Experience Level) cause target to drop item in hand.  Does 5 damage for each skill level of the spellcaster.": "Цель может выронить то, что держит в руке: 15 % за каждый уровень опыта. Наносит 5 урона за каждый уровень навыка заклинателя.",
+        "May (15% per Experience Level) cause target to drop item in hand.  Does 8 damage for each skill level of the spellcaster.": "Цель может выронить то, что держит в руке: 15 % за каждый уровень опыта. Наносит 8 урона за каждый уровень навыка заклинателя.",
+        "May (15% per Experience Level) cause target to drop item in hand.  Does 9 damage for each skill level of the spellcaster.": "Цель может выронить то, что держит в руке: 15 % за каждый уровень опыта. Наносит 9 урона за каждый уровень навыка заклинателя.",
+        "Mesmerized by a vision of great wealth -- needs a Greed Roll [Local.IntegerB]+ to break the spell.": "Видение богатства зачаровывает. Чтобы разрушить чары, проверка алчности должна дать [Local.IntegerB] или больше.",
+        "Mesmerized by a vision of great wealth [CreatureNow.Name] needs a Greed Roll [Local.IntegerB]+ to break the spell.": "[CreatureNow.Name] видит несметные богатства. Чтобы разрушить чары, проверка алчности должна дать [Local.IntegerB] или больше.",
+        "Miss": "Промах",
+        "Moon ether seeps in....": "Просачивается эфир луны…",
+        "Narrow Pass": "Узкий проход",
+        "Nectar ether seeps in....": "Просачивается эфир нектара…",
+        "Nightmare strikes [CreatureA.Name]": "«Кошмар» поражает цель: [CreatureA.Name]",
+        "No one has 1,000 GP to offer!": "Ни у кого нет 1000 зм!",
+        "No one has 200 GP to offer!": "Ни у кого нет 200 зм!",
+        "No one has 50 GP to offer!": "Ни у кого нет 50 зм!",
+        "No one has 75 GP to offer!": "Ни у кого нет 75 зм!",
+        "No, but maybe later.": "Нет, может быть, позже.",
+        "Not enough Action Points.": "Не хватает очков действия.",
+        "Nothing else happens. [CreatureA.Name] doesn't feel any different.": "Больше ничего не происходит. [CreatureA.Name] не чувствует никаких перемен.",
+        "Nothing had distrubed this room for centuries, and a thin layer of accumulated dust scattered beneath our feet as we entered. The dust covered everything: floor, furnishings, a small empty forge and a tiny locked chest fastened to the top of a table in the middle.": "Веками ничто не тревожило эту комнату, и, когда мы вошли, тонкий слой пыли взметнулся у нас из-под ног. Пыль покрывала всё: пол, мебель, маленький пустой горн и крошечный запертый сундучок, прикреплённый к столу посередине.",
+        "Nothing happens after [CreatureTarget.Name] downs the bitter brew.": "[CreatureTarget.Name] залпом выпивает горькое варево. Ничего не происходит.",
+        "Object cast upon turns into a pint of ale. The ale has magical powers of a random amount --- sometimes good, sometimes bad --- it all looks the same.": "Превращает предмет в пинту эля. Эль выходит волшебным, но силу его не угадать: бывает хорошим, бывает дурным, а с виду всегда одинаков.",
+        "Obliterates target in a column of fire.": "Сжигает цель в столпе огня.",
+        "Oil ether seeps in....": "Просачивается эфир масла…",
+        "Once per day, you can raise your combat abilities to rare excellence for several turns. You can use it more often based on your Skill Level.": "Раз в день вы можете на несколько ходов поднять своё боевое мастерство до редких высот. С уровнем навыка это можно делать чаще.",
+        "Out of a small hole in the corner, several more rats spill out...": "Из маленькой дыры в углу высыпают ещё несколько крыс…",
+        "Out of the Wumpus' mouth crawls the slime covered body of [CreatureA.Name].": "Из пасти вампуса выползает тело, покрытое слизью. Это [CreatureA.Name].",
+        "Out of thin air, a pulsing globe appears above [CreatureNow.Name] and all turn in anguish, beholding the terrible beauty.": "[CreatureNow.Name] призывает из воздуха пульсирующую сферу, и все корчатся в муках при виде её ужасной красоты.",
+        "Pain helps [CreatureNow.Name] shed the vision of Dreamwealth": "[CreatureNow.Name] от боли стряхивает с себя видение богатства",
+        "Party is protected from damage effects from evil, sharp, and fire-based attacks. Last a number of turns equal to 1d4 X Caster's Skill Level": "Защищает партию от урона злом, острым оружием и огнём. Действует столько ходов: 1d4 × уровень навыка заклинателя.",
+        "Party is protected from damage effects from evil, sharp, and fire-based attacks. Last a number of turns equal to 3d4 X Caster's Skill Level": "Защищает партию от урона злом, острым оружием и огнём. Действует столько ходов: 3d4 × уровень навыка заклинателя.",
+        "Party is protected from damage effects from evil, sharp, and fire-based attacks. Last a number of turns equal to 4d4 X Caster's Skill Level": "Защищает партию от урона злом, острым оружием и огнём. Действует столько ходов: 4d4 × уровень навыка заклинателя.",
+        "Party members within 2 spaces of Caster get a -2 to Defense. Any monster coming within 2 spaces of Caster must save vs. will or run in fear. Lasts 2 turns per Skill Level of Caster.": "Защита членов партии не дальше 2 клеток от заклинателя падает на 2. Чудовище, которое подошло к заклинателю на 2 клетки, проходит проверку воли, иначе бежит в страхе. Действует 2 хода за каждый уровень навыка заклинателя.",
+        "Pincer Attack": "Удар клешнёй",
+        "Pincers": "Клешни",
+        "Poison Stinger Attack": "Удар ядовитым жалом",
+        "Premanently gain 10 Health each time you increase this Skill. Maximum is Master +1.": "Каждое повышение навыка навсегда добавляет 10 здоровья. Предел — мастер+1.",
+        "Radiant Glory doesn't affect [CreatureA.Name] at all": "На [CreatureA.Name:acc] «Сияющая слава» совсем не действует",
+        "Rally your companions, giving them bonuses to attack and damage rolls.": "Воодушевляет ваших спутников: они получают прибавки к броскам атаки и урона.",
+        "Razor Fangs Attack": "Удар острыми как бритва клыками",
+        "Regular Caverns I": "Обычные пещеры I",
+        "Regular Dungeon I": "Обычное подземелье I",
+        "Removes Poison, Curses and Fear from target Creature.": "Снимает с цели яд, проклятия и страх.",
+        "Restores 1d8 Health to the weakest Monster in the Encounter.": "Возвращает 1d8 здоровья самому слабому из чудовищ.",
+        "Revelspell": "Чары разгула",
+        "Righteous Anger strikes [CreatureA.Name]": "«Праведный гнев» действует на цель: [CreatureA.Name]",
+        "Rolled [Local.IntegerA] (+[Local.IntegerB])": "Бросок: [Local.IntegerA] (+[Local.IntegerB])",
+        "Rolling 10 above a target's defense gives does more than double damage for you.  As you increase levels, the damage bonus increases and fatalities occur more often.": "Если бросок атаки на 10 выше защиты цели, вы наносите больше двойного урона. С уровнем навыка прибавка к урону растёт, а смертельные удары случаются чаще.",
+        "Roster": "Персонажи",
+        "Several large barrels line the walls of this area. A sickening sweet smell wafts through the air.": "Вдоль стен стоят большие бочки. В воздухе разлит тошнотворно-сладкий запах.",
+        "Short range attack that may have extra effects beyond damage.  Martial arts attacks only require 7 action points. You cannot wear armor or have anything in hand while using martial arts.": "Удар вблизи, который может не только ранить, но и подействовать на врага иначе. Тратит всего 7 очков действия. Нельзя носить доспехи и держать что-нибудь в руках.",
+        "Short range living target gains at least 2d6 + 3 X Caster's Skill Level to health.": "Живая цель вблизи получает здоровье: не меньше 2d6 + 3 × уровень навыка заклинателя.",
+        "Show the Writ of Passage from the Mayor": "Показать подорожную от бургомистра",
+        "Skandar is a land of great sweeping plains. This is also a land of entertainers, horse tricks, circus performers and the like. Fiddler's Bay has a particularly large concentration of artistic types. Skandar is ruled by Emperor Suthnic's sister, Elanor.": "Скандар — край бескрайних равнин. Здесь живут лицедеи, наездники-трюкачи, циркачи и прочий подобный люд. Особенно много артистов в Заливе Скрипача. Правит Скандаром Эланор, сестра императора Сатника.",
+        "Snapping Fangs": "Щёлкающие клыки",
+        "Space ether seeps in....": "Просачивается эфир космоса…",
+        "Special abilities in tumbling and jumping. +1 Agility each time you increase this Skilll.": "Умение кувыркаться и прыгать. +1 к ловкости за каждое повышение навыка.",
+        "Spellcaster's current health will return in 4 turns.  This occurs if you gain or lose health in the meantime, but not if you die.": "Через 4 хода здоровье заклинателя станет таким, как сейчас, прибавится оно за это время или убавится. Если заклинатель погибнет, заклинание не поможет.",
+        "Spellcasting is not possible while equipped with a helm.": "В шлеме колдовать нельзя.",
+        "Spellcasting is not possible while equipped with a shield.": "Со щитом в руке колдовать нельзя.",
+        "Stinger Attack": "Удар жалом",
+        "Stone Fist Attack": "Удар каменным кулаком",
+        "Stricken Soul strikes [CreatureA.Name]": "«Сражённая душа» поражает цель: [CreatureA.Name]",
+        "Success roll of [Local.IntegerA], so the illusion fades.": "Успех: выпало [Local.IntegerA]. Видение рассеивается.",
+        "Summons a djinni (a genie with magical abilities) to fight for you.": "Призывает джинна, который владеет магией. Он сражается за вас.",
+        "Summons an evil Stone Golem.": "Призывает злого каменного голема.",
+        "Sun ether seeps in....": "Просачивается эфир солнца…",
+        "Sybyl's Dance strikes [CreatureA.Name]": "«Танец Сивиллы» поражает цель: [CreatureA.Name]",
+        "Sybyl's Dance strikes [CreatureTarget.Name]": "«Танец Сивиллы» поражает цель: [CreatureTarget.Name]",
+        "Takes a random item from target and gives it to you. Chance of success is based on Caster's Level. Only one chance per Target Creature.": "Забирает у цели случайную вещь и отдаёт вам. Вероятность успеха зависит от уровня заклинателя. На каждую цель только одна попытка.",
+        "Talanta is a harsh, barren land of unpredictable climes, and as such, serves as a perfect training ground for the Myth Walkers who live there.  Their ranks grow from unwanted orphans recruited from other lands, who must undergo a sterilization and purification ceremory upon becoming a Myth Walker.": "Таланта — суровый бесплодный край с непредсказуемой погодой, и потому нет лучшего места для закалки Странников мифов, которые там живут. Их ряды пополняют никому не нужные сироты из других земель. Вступая в братство, они проходят обряд оскопления и очищения.",
+        "Target automatically succeeds on the next two attack rolls.": "Тот, на кого наложено заклинание, обязательно попадёт двумя следующими ударами.",
+        "Target believes he is dead, but is in a unnatural slumber dreaming of great wealth. They lay prone for 3 turns.": "Цель верит, что умерла, а на самом деле спит неестественным сном и грезит о несметных богатствах. Она лежит без движения 3 хода.",
+        "Target feels momentary empathic link with caster, who gains 1d8 X target's Experience Level in health while target is damaged the same amount. Lesser effects if target is not the opposite sex.": "Цель на миг чувствует душевную связь с заклинателем. Он получает здоровье, 1d8 × уровень опыта цели, а цель теряет столько же. Если они одного пола, заклинание слабее.",
+        "Target feels momentary empathic link with caster, who gains 3d4 X target's Experience Level in health while target is damaged the same amount. Lesser effects if target is not the opposite sex.": "Цель на миг чувствует душевную связь с заклинателем. Он получает здоровье, 3d4 × уровень опыта цели, а цель теряет столько же. Если они одного пола, заклинание слабее.",
+        "Target feels momentary empathic link with caster, who gains 3d8 X target's Experience Level in health while target is damaged the same amount. Lesser effects if target is not the opposite sex.": "Цель на миг чувствует душевную связь с заклинателем. Он получает здоровье, 3d8 × уровень опыта цели, а цель теряет столько же. Если они одного пола, заклинание слабее.",
+        "Target gains +10 to energy and +10 to damage. Target may become irrational, however (10% chance each turn). Lasts 1d6+1 turns.": "Цель получает +10 к очкам действия и +10 к урону, но каждый ход с вероятностью 10 % теряет рассудок. Действует 1d6+1 ходов.",
+        "Target gains +15 to energy and +15 to damage. Target may become irrational, however (10% chance each turn). Lasts 1d6+1 turns.": "Цель получает +15 к очкам действия и +15 к урону, но каждый ход с вероятностью 10 % теряет рассудок. Действует 1d6+1 ходов.",
+        "Target gets -2 on to hit rolls or misses turn. Also has a chance of causing the target to drop their weapon. Lasts 3 turns.": "Цель получает -2 к попаданию или пропускает ход. Ещё она может выронить оружие. Действует 3 хода.",
+        "Target gets -5 on to hit rolls or misses turn. Also has a chance of causing the target to drop his weapon. Lasts 3 turns.": "Цель получает -5 к попаданию или пропускает ход. Ещё она может выронить оружие. Действует 3 хода.",
+        "Target gets -5 on to hit rolls or misses turn. Also has a chance of causing the target to drop their weapon. Lasts 3 turns.": "Цель получает -5 к попаданию или пропускает ход. Ещё она может выронить оружие. Действует 3 хода.",
+        "Target has a 90% chance of +1d10 damage bonus, but a 30% chance -2 to attacks. Lasts for a number of turns equal to Caster's Experience Level.": "С вероятностью 90 % цель наносит на 1d10 урона больше, но с вероятностью 30 % получает -2 к атаке. Действует столько ходов, каков уровень опыта заклинателя.",
+        "Target has a 90% chance of +1d10+6 damage bonus, but a 30% chance -2 to attacks. Lasts for a number of turns equal to Caster's Experience Level.": "С вероятностью 90 % цель наносит на 1d10+6 урона больше, но с вероятностью 30 % получает -2 к атаке. Действует столько ходов, каков уровень опыта заклинателя.",
+        "Target has a 90% chance of +2d10 damage bonus, but a 30% chance -2 to attacks. Lasts for a number of turns equal to Caster's Experience Level.": "С вероятностью 90 % цель наносит на 2d10 урона больше, но с вероятностью 30 % получает -2 к атаке. Действует столько ходов, каков уровень опыта заклинателя.",
+        "Target is already agitated.": "Цель уже разозлена.",
+        "Target is scared senseless of a longtime nightmare incarnate. Target cannot move for 2 turns. This illusion only affects intelligent enemies.": "Цель видит наяву свой давний кошмар и цепенеет от ужаса на 2 хода. Видение действует только на разумных врагов.",
+        "Target must be close.": "Цель должна быть рядом.",
+        "Target regains 1d10 health per skill level. Can be used 6 times per day.": "Цель восстанавливает 1d10 здоровья за каждый уровень навыка. Можно применять 6 раз в день.",
+        "Target suffers 1d10+4 fire damage, but the range is only 3 spaces. This spell has a 10% chance of backfiring upon the caster.": "Цель получает 1d10+4 урона огнём, но заклинание достаёт лишь на 3 клетки. С вероятностью 10 % оно бьёт по самому заклинателю.",
+        "Target suffers 2d8 fire damage for 1 turn.  This blanket of flame gets its name from its habit of \"jumping\" randomly from target to target.": "Цель 1 ход горит и получает 2d8 урона. Это покрывало пламени прыгает с одной цели на другую, отсюда и название.",
+        "Target suffers 3d8 fire damage for 1 turn.  This blanket of flame gets its name from its habit of \"jumping\" randomly from target to target.": "Цель 1 ход горит и получает 3d8 урона. Это покрывало пламени прыгает с одной цели на другую, отсюда и название.",
+        "Target suffers 4d10+4 fire damage.  This spell has a 3% chance of backfiring upon the caster.": "Цель получает 4d10+4 урона огнём. С вероятностью 3 % заклинание бьёт по самому заклинателю.",
+        "Target suffers fits of spastic movement resulting in a penalty of 1d6 to their Agility. The duration increases with the Caster's Skill Level.": "Цель дёргается в судорогах и теряет 1d6 ловкости. Чем выше уровень навыка заклинателя, тем дольше.",
+        "Target suffers fits of spastic movement resulting in a penalty of 1d6+3 to their Agility. The duration increases with the Caster's Skill Level.": "Цель дёргается в судорогах и теряет 1d6+3 ловкости. Чем выше уровень навыка заклинателя, тем дольше.",
+        "Target suffers fits of spastic movement resulting in a penalty of 2d6 to their Agility. The duration increases with the Caster's Skill Level.": "Цель дёргается в судорогах и теряет 2d6 ловкости. Чем выше уровень навыка заклинателя, тем дольше.",
+        "Targets believe they are invulnerable for 4 turns. They waste time with posing and short range attacks get a +3 against them.": "Цели на 4 хода верят, что неуязвимы, и тратят время на позёрство. Атаки вблизи получают против них +3.",
+        "Targets believe they are invulnerable for 4 turns. They waste time with posing and short range attacks get a +5 against them.": "Цели на 4 хода верят, что неуязвимы, и тратят время на позёрство. Атаки вблизи получают против них +5.",
+        "Targets believe they are invulnerable for 4 turns. They waste time with posing and short range attacks get a +6 against them.": "Цели на 4 хода верят, что неуязвимы, и тратят время на позёрство. Атаки вблизи получают против них +6.",
+        "Targets believe they have been betrayed by their friends and may decide to seek revenge. This delusion lasts 2 turns.": "Цели верят, что друзья их предали, и могут решить отомстить. Наваждение длится 2 хода.",
+        "Teeth Attack": "Удар зубами",
+        "Tell the Captain to calm down": "Посоветовать капитану успокоиться",
+        "Terrible Fangs Attack": "Удар ужасными клыками",
+        "The Argosans are mystical monks who reject the legends of the Enlightened Age.  They have their own ideas about the relics and writing of that bygone time.  Their blue-green skin tone comes from ingesting strange powders and potions in ceremonial rites.": "Аргосцы — монахи-мистики, отвергающие легенды Просвещённой эпохи. О реликвиях и письменах того далёкого времени у них своё мнение. Кожа у них сине-зелёная: во время обрядов они принимают странные порошки и зелья.",
+        "The Bone Wand and the Iron Wand snap together with a subtle click.": "Костяная и железная палочки с тихим щелчком соединяются.",
+        "The Boogin screams, \"Ahhh-yeeeeieee!\" and charges!": "Бугин вопит: «А-а-а-и-и-и-и!» — и бросается вперёд!",
+        "The Boogin whirls in a mad frenzy and lashes out....": "Бугин кружится в безумном исступлении и бьёт…",
+        "The Brass Wand and the Wooden Wand snap together with a subtle click.": "Латунная и деревянная палочки с тихим щелчком соединяются.",
+        "The Captain cut us off and told us that he didn't care.  He told us that his men would cut us to ribbons unless we had a good reason for being here.": "Капитан оборвал нас: ему всё равно. Если у нас нет веской причины здесь находиться, сказал он, его люди изрубят нас на куски.",
+        "The Captain of the Kingsmen looked us over with a sneer.": "Капитан королевских стражей с усмешкой оглядел нас.",
+        "The Captain refused and demanded to know our business.": "Капитан отказал и потребовал объяснить, что нам нужно.",
+        "The Coventous Eye has no target": "«Завистливому глазу» не на что смотреть",
+        "The Djinni disappears in a puff of smoke!": "Джинн исчезает в клубах дыма!",
+        "The Djinni will not release the [ItemNow.Name].": "Джинн не выпускает из рук [ItemNow.Name:acc].",
+        "The Eagle Lizard howls in frenzy and attacks again": "Орлиный ящер неистово воет и нападает снова",
+        "The Ebon Blade leaps back into your hand, laughing wickedly.": "Эбеновый клинок со злобным смехом прыгает обратно вам в руку.",
+        "The Eye of Nuros glows greenish-blue": "Око Нуроса светится зеленовато-синим",
+        "The Ghou stands and stares at nothing, its mouth agape.": "Вурдалак стоит, разинув пасть, и смотрит в пустоту.",
+        "The Ghoul groans and grasps the air.": "Вурдалак стонет и хватает когтями воздух.",
+        "The Ghoul hisses and snarls.": "Вурдалак шипит и скалится.",
+        "The Ghoul moans and growls.": "Вурдалак стонет и рычит.",
+        "The Ghoul's cold claws dig deep into the flesh of [CreatureTarget.Name].": "[CreatureTarget.Name] вскрикивает: ледяные когти вурдалака глубоко впиваются в плоть.",
+        "The Globe of Desire pulsates, causing anguish to all.": "Сфера желания пульсирует и терзает всех вокруг.",
+        "The Kivex points his finger at [CreatureTarget.Name]": "Кивекс указывает пальцем на [CreatureTarget.Name:acc]",
+        "The Northlands is a place of rangers, hunters, and trackers--masters of the forest. Northlanders have a reputation of being untrustworthy and eccentric.  Of course, they are hired still when Royalty go on hunting expeditions. The Northlands is run by a council of Elders.": "Северные земли — край следопытов, охотников и звероловов, знатоков леса. Северяне слывут людьми ненадёжными и чудаковатыми. Впрочем, когда знать собирается на охоту, нанимают всё равно их. Правит Северными землями совет старейшин.",
+        "The Raider lifts his shield high and bangs his sword. \"Wrath kill hate destroy!!!\" it screaches.": "Налётчик высоко поднимает щит и колотит по нему мечом. «Гнев убить ненависть крушить!!!» — визжит он.",
+        "The Troll growls and gains [Local.ByteA] health.": "Тролль рычит и восстанавливает здоровье: +[Local.ByteA].",
+        "The Urgoteth explodes in a shower of energy!": "Урготет взрывается ливнем энергии!",
+        "The Wraith's eyes glow a deep red. Roll to see if [CreatureTarget.Name] runs in fear.": "Глаза призрака горят тёмно-красным. Бросьте кости: [CreatureTarget.Name] устоит или побежит в страхе?",
+        "The Wumpus opens its maw to an incredible size and slurps up [CreatureTarget.Name] in one swift move. It then licks its chops and grins wide.": "Вампус невероятно широко разевает пасть и одним быстрым движением заглатывает [CreatureTarget.Name:acc]. Потом облизывается и расплывается в ухмылке.",
+        "The Wumpus screeches and runs out the nearest exit toward [EncounterTarget.Name].": "Вампус визжит и убегает через ближайший выход. Он бежит туда: [EncounterTarget.Name].",
+        "The Zurish are fishermen, merchant sailors, and master ship builders. Physically, they are stocky, short, and muscular. They are critical to the transport of goods all over the realm.": "Зурцы — рыбаки, торговые моряки и превосходные корабелы. Они приземистые, невысокие и мускулистые. Без них не обойтись, когда нужно доставить товары в любой уголок державы.",
+        "The [CreatureA.Name] has nothing to steal.": "[CreatureA.Name]: красть нечего.",
+        "The [CreatureNow.Name] wounds are healing....": "[CreatureNow.Name]: раны затягиваются…",
+        "The [ItemA.Name] magically transforms into [Local.IntegerA] Gold Pieces!": "Волшебство! [ItemA.Name] превращается в золото: [Local.IntegerA] зм!",
+        "The [ItemC.Name] is the secondary weapon.": "Второе оружие: [ItemC.Name].",
+        "The [ItemNow.Name] fits snuggly with the [ItemTarget.Name].": "[ItemNow.Name] и [ItemTarget.Name] плотно подходят друг к другу.",
+        "The ability to estimate the true value of an item. Accuracy increases as the Skill increases.": "Умение определять истинную цену вещи. Чем выше навык, тем точнее оценка.",
+        "The air burns and crackles with fiery energy": "Воздух горит и трещит от жара",
+        "The book's clasp holds it tightly shut. But in your mind, you hear the words of an old man: ''Tell me! Tell me!'' he says.": "Застёжка не даёт книге открыться. Но в голове у вас звучит голос старика: «Скажи мне! Скажи мне!»",
+        "The box is filled with a stack of parchment,  torn pages from a book perhaps.  Each page is filled with the arcane scribbles of some long forgotten language. On the box lid someone has etched in the words: \"The Box of Rules.\"": "В ящике лежит стопка пергамента — похоже, вырванные из книги страницы. Каждая исписана загадочными каракулями на давно забытом языке. На крышке кто-то выцарапал: «Ящик правил».",
+        "The captain looked at the writ, then back at us.  That's fine, he chortled, handling us a silver key.  You go into that hell hole and see what you can find.  Don't expect us to shed any tears over your carcasses.": "Капитан посмотрел на подорожную, потом снова на нас. «Ладно, — хохотнул он и протянул нам серебряный ключ. — Ступайте в эту адскую дыру, поглядите, что там найдёте. Только не ждите, что мы станем лить слёзы над вашими трупами».",
+        "The chest explodes!": "Сундук взрывается!",
+        "The floor here is covered with bits of straw and twigs. In the middle of the room are several large green eggs.": "Пол здесь усыпан соломой и прутиками. Посреди комнаты лежат несколько крупных зелёных яиц.",
+        "The floor here is covered with bits of straw and twigs. In the middle of the room are several large green eggs. Hovering near the egg is a very large Eagle Lizard. Momma is home!": "Пол здесь усыпан соломой и прутиками. Посреди комнаты лежат несколько крупных зелёных яиц. Над ними парит огромный орлиный ящер. Мамаша дома!",
+        "The floor here is covered with slime and half-digested pieces of muck.": "Пол здесь покрыт слизью и полупереваренными объедками.",
+        "The floor here is lightly covered with a peculiar green dust.": "Пол здесь припорошён странной зелёной пылью.",
+        "The gem was a dull in color, looking none too valuable.": "Самоцвет был тусклым и выглядел не слишком дорогим.",
+        "The health of [CreatureTarget.Name] increases to [Local.IntegerA]": "[CreatureTarget.Name]: здоровье теперь [Local.IntegerA]",
+        "The huge eye heaves, wobbles and splits in two!": "Огромный глаз вздымается, дрожит и делится надвое!",
+        "The interior of this area was littered with rubble, broken glass, spintered wood from what looked like a series of shelves. An asortment of glass vials and bottles had cast their contents about the room forming bizzare patterns on the floor.": "Всё здесь было усыпано обломками, битым стеклом и щепками — похоже, от полок. Из склянок и бутылок вылилось содержимое, и на полу остались причудливые узоры.",
+        "The large impressive staff is banded with gold and brass. It is cold to the touch and tingles the fingers.": "Большой внушительный посох, окованный золотом и латунью. Он холодный на ощупь, от него покалывает пальцы.",
+        "The large impressive staff is banded with gold and brass. It is cold to the touch and tingles the fingers. On one end is the number": "Большой внушительный посох, окованный золотом и латунью. Он холодный на ощупь, от него покалывает пальцы. На одном конце горит число",
+        "The large impressive staff is banded with gold and brass. There's a big number ZERO in red letters on one end.": "Большой внушительный посох, окованный золотом и латунью. На одном конце большими красными буквами написано: НОЛЬ.",
+        "The major power in the world of Rune, the Jafra High Court--ruled by Emperor Suthnic IV-- exacts tribute from most of the other regions.  Their commercial and political interests, infighting, and machinations are second to none.  The Emperor's intensely loyal personal army is known as the Kingsmen.": "Джафра — главная сила в мире Руны. Её Высокий двор во главе с императором Сатником IV взимает дань почти со всех остальных земель. В торговых и политических интригах, распрях и кознях ему нет равных. Личное войско императора беззаветно ему предано, этих воинов зовут королевскими стражами.",
+        "The martial arts attack inflicts [Local.IntegerB] extra damage on [CreatureTarget.Name]": "Боевые искусства: [CreatureTarget.Name] получает ещё [Local.IntegerB] урона",
+        "The martial arts skill stuns [CreatureTarget.Name] briefly.": "Приём ненадолго оглушает [CreatureTarget.Name:acc].",
+        "The pages are tattered and worn.": "Страницы истрёпаны и потёрты.",
+        "The pages in the box describe in detail the basics of adventuring, exploring and treasure hunting. As you read it aloud, everyone in your party is over come with that ''ah ha'' feeling.": "На страницах подробно рассказано, с чего начинать, если хочешь искать приключения, исследовать новые места и находить сокровища. Вы читаете вслух, и каждого в партии осеняет: «Ах вот оно что!»",
+        "The pages in this book are filled with arcane scribbles of some long forgotten language.": "Страницы этой книги исписаны загадочными каракулями на давно забытом языке.",
+        "The party is exhausted. You may choose to set up camp any time during the next few turns. You may also choose to press on through the night, but you will often suffer extreme combat penalties.": "Партия выбилась из сил. Лагерь можно разбить в любой из ближайших ходов. Можно идти и дальше, всю ночь, но в бою вас часто ждут тяжёлые штрафы.",
+        "The party is exhausted. You may choose to set up camp any time from this point forward. You may also choose to press on, but you will often suffer extreme combat penalties.": "Партия выбилась из сил. С этой минуты лагерь можно разбить в любое время. Можно идти и дальше, но в бою вас часто ждут тяжёлые штрафы.",
+        "The shadows howl around [CreatureNow.Name]": "[CreatureNow.Name]: вокруг воют тени",
+        "The skeleton attacks again": "Скелет нападает снова",
+        "The staff blasts into a million pieces!": "Посох разлетается на миллион осколков!",
+        "The staff flashes blue and intones: ''You gain [Local.IntegerA] in Health!''": "Посох вспыхивает синим и нараспев произносит: «Здоровье +[Local.IntegerA]!»",
+        "The staff flashes to light at both ends, then dims again. You stagger from some strange weakness....": "Оба конца посоха вспыхивают и снова гаснут. Вы пошатываетесь от странной слабости…",
+        "The staff pops and crackles and you feel strangely stronger than ever!": "Посох щёлкает и трещит, и вы вдруг чувствуете небывалую силу!",
+        "The staff showers sparks in the air which form into a flashing sign. It reads ''You've gained [Local.ByteA] skill points!''": "Посох рассыпает искры, и они складываются в мерцающую надпись: «Очки навыков: +[Local.ByteA]!»",
+        "The staff spins violently in your hand. Smoke billows out one end! You notice the number on it has changed.": "Посох бешено вертится у вас в руке. Из одного конца валит дым! Вы замечаете, что число на нём изменилось.",
+        "The staff spins violently in your hand. You notice the number on it has changed.": "Посох бешено вертится у вас в руке. Вы замечаете, что число на нём изменилось.",
+        "The staff vibrates and drops out of your hand.": "Посох дрожит и выпадает у вас из руки.",
+        "The target is too close for a charge.": "Цель слишком близко для натиска.",
+        "The thin rod is made entirely of iron. It has tiny inscription on it: \"Snap Wand Company (Part B)\"": "Тонкий прут целиком из железа. На нём крошечная надпись: «Сборные палочки и Ко (часть Б)».",
+        "The two wands stamp together with a loud crack. Sparks fly out and around your hand....": "Две палочки с громким треском соединяются. Искры летят во все стороны и сыплются вам на руку…",
+        "The voice says, ''No! No! You fool!'' And the book flings itself out of your hands.": "Голос говорит: «Нет! Нет! Глупец!» — и книга вырывается у вас из рук.",
+        "The voice says, ''Very well! Very well! The book then crumbles into dust.": "Голос говорит: «Очень хорошо! Очень хорошо!» — и книга рассыпается в пыль.",
+        "The wand vibrates and drops out of your hand.": "Палочка дрожит и выпадает у вас из руки.",
+        "The wand vibrates and fades in color.": "Палочка дрожит и блёкнет.",
+        "There were several medium sized holes near the cavern floor. And the sounds of scrapping and chattering could be heard coming from somewhere deep within....": "У самого пола пещеры было несколько нор. Откуда-то из глубины доносились скрежет и стрекотание…",
+        "There's nothing inside this egg.": "В этом яйце ничего нет.",
+        "This area had the air of death --- the stentch was of rotting flesh. In the center of the room, there was a blackened pool of dried blood.": "Здесь веяло смертью: стоял смрад гниющей плоти. Посреди комнаты чернела лужа засохшей крови.",
+        "This backpack is made of soft, durable leather.": "Рюкзак из мягкой прочной кожи.",
+        "This bottle of amber ale bubbles and steams. Smells mighty fine!": "Янтарный эль в бутылке пузырится и дымится. Пахнет превосходно!",
+        "This bottle of red ale has a hopsy smell. Might be tasty.": "Красный эль в бутылке пахнет хмелем. Может, и вкусный.",
+        "This dagger has a long slender blade wrapped in arcane runes.": "Кинжал с длинным тонким клинком, который обвивают магические руны.",
+        "This egg can easily be cracked open. Would [CreatureNow.Name] like to do so?": "Это яйцо легко разбить. [CreatureNow.Name], хотите попробовать?",
+        "This filthy place has broken bottles, empty beer mugs and splintered kegs of some unknown (and long gone) liquid. The only thing left in the rubble is a few stoppered bottles.": "В этом грязном месте валяются битые бутылки, пустые пивные кружки и расколотые бочонки из-под неизвестной, давно вытекшей жидкости. Среди мусора уцелело лишь несколько закупоренных бутылок.",
+        "This flask contains a purplish liquid which bubbles lightly.": "Фляга с фиолетовой жидкостью, в которой поднимаются пузырьки.",
+        "This flask contains an amber fluid.": "Фляга с янтарной жидкостью.",
+        "This gem glistens brightly.": "Этот самоцвет ярко сверкает.",
+        "This golden gong is the special desk top model. Not too large, but threatening and shiny. Good for starting conversations. You notice on the base an inscription: \"Light and Darkness\".": "Этот золотой гонг — особая настольная модель. Не слишком большой, зато грозный и блестящий. С ним легко завязать разговор. На подставке вы замечаете надпись: «Свет и тьма».",
+        "This gong is fixed to the ground with some clever method that eludes you. It couldn't be glue of any strength. Nor could it be tiny insects hanging on for dear life.": "Гонг прикреплён к полу каким-то хитрым способом, который вам не разгадать. Это точно не клей, даже самый сильный. И не крошечные насекомые, которые вцепились изо всех сил.",
+        "This is a good starting point for any adventure. It includes a small village with shops, an inn, a temple, a wizard's tower and various buildings. It also has several good caves and link points for further adventures.": "Отсюда хорошо начинать любое приключение. Здесь есть небольшая деревня с лавками, постоялым двором, храмом, башней волшебника и другими домами, а ещё несколько неплохих пещер и дороги к новым приключениям.",
+        "This is a melodic stringed instrument.": "Струнный инструмент с мелодичным звуком.",
+        "This is a small silver dagger with a wickedly sharp blade.": "Маленький серебряный кинжал с дьявольски острым клинком.",
+        "This item looks like two rods combined together:  one of brass, the other of wood. And it has a tiny inscription on it: \"Snap Wand Company (Part F)\"": "Похоже на две соединённые палочки: одна из латуни, другая из дерева. На них крошечная надпись: «Сборные палочки и Ко (часть Е)».",
+        "This item looks like two rods combined together: one of bone, the other of iron. There is a tiny inscription on it: \"Snap Wand Company (Part E)\"": "Похоже на две соединённые палочки: одна из кости, другая из железа. На них крошечная надпись: «Сборные палочки и Ко (часть Д)».",
+        "This large, heavy shield absorbs 100% damage on shield hits.": "Большой тяжёлый щит. Если удар пришёлся в щит, он поглощает весь урон.",
+        "This long blade dagger has a snake head carved into the handle.": "Кинжал с длинным клинком, на рукояти вырезана змеиная голова.",
+        "This looks like a common wooden rod. Funny how it's called a Mallet Handle. It could be anything. You could stir soup with it, too.": "С виду обычная деревянная палка. Забавно, что она называется рукоятью молота. Она может быть чем угодно. Ею и суп мешать можно.",
+        "This mallet has an inscription on the handle. Strange that you didn't notice it before. It reads: \"Light and Darkness\".": "На рукояти молота есть надпись. Странно, что раньше вы её не замечали. Она гласит: «Свет и тьма».",
+        "This mask is carved out of obsidian. It is surprisingly light and durable.": "Маска, вырезанная из обсидиана. Она удивительно лёгкая и прочная.",
+        "This parchment has a strange symbol on it.": "На этом пергаменте начертан странный знак.",
+        "This room had a thick black carpet of grayish-black fungus, Spores billowed through the air, collecing on our armor, clothes and skin.": "Пол этой комнаты устилал толстый ковёр серо-чёрного грибка. Споры клубились в воздухе и оседали на наших доспехах, одежде и коже.",
+        "This room is adorned with tapestries and paintings. But the most interesting artifact is a small gong standing in the middle of the floor.": "Эта комната украшена гобеленами и картинами. Но интереснее всего небольшой гонг, который стоит посередине.",
+        "This room is covered in bits of broken glass. You see deep claw marks all over the rotted floor. The air is thick with a wretched stench.": "Комната усыпана битым стеклом. На гнилом полу повсюду глубокие следы когтей. В воздухе стоит мерзкая вонь.",
+        "This room is covered in blood. You see deep claw marks all over the rotted floor. The air is thick with a wretched stench.": "Комната залита кровью. На гнилом полу повсюду глубокие следы когтей. В воздухе стоит мерзкая вонь.",
+        "This room is covered in filth. You see deep claw marks all over the rotted floor. The air is thick with a wretched stench.": "Комната вся в грязи. На гнилом полу повсюду глубокие следы когтей. В воздухе стоит мерзкая вонь.",
+        "This room is covered in muck. You see deep claw marks all over the rotted floor. The air is thick with a wretched stench.": "Комната утопает в нечистотах. На гнилом полу повсюду глубокие следы когтей. В воздухе стоит мерзкая вонь.",
+        "This room is covered in slime. You see deep claw marks all over the rotted floor. The air is thick with a wretched stench.": "Комната покрыта слизью. На гнилом полу повсюду глубокие следы когтей. В воздухе стоит мерзкая вонь.",
+        "This room is covered in splintered bones. You see deep claw marks all over the rotted floor. The air is thick with a wretched stench.": "Комната усыпана расколотыми костями. На гнилом полу повсюду глубокие следы когтей. В воздухе стоит мерзкая вонь.",
+        "This room is dry and dull. But in the center of the floor stands a man dressed in flat tan robes. He looks none too pleased.": "В этой комнате сухо и скучно. Но посередине стоит человек в простых песочных одеждах, и вид у него недовольный.",
+        "This room was easy to recognize as a blacksmith's chamber. An anvil near a forge in the corner appeared well-worn, but the forge itself was too clean to have seen much work. Other tools were hung neatly on the walls, stored in chests, or strategically placed about the room.": "В этой комнате легко было узнать кузницу. Наковальня в углу у горна казалась изношенной, но сам горн был слишком чист: работали в нём нечасто. Остальные инструменты аккуратно висели на стенах, лежали в сундуках или были разложены по комнате там, где они нужнее.",
+        "This skill allows you to cast spells of Greed. Hallmarks include treasure detection and recovery, cleverness, and illusions of grandeur.": "Позволяет творить чары алчности. Их суть — поиск и добыча сокровищ, хитрость и мания величия.",
+        "This skill allows you to cast spells of Lust. Hallmarks include enticing deceptions and enlisting aid from others.": "Позволяет творить чары похоти. Их суть — соблазн, обман и помощь, добытая у других.",
+        "This skill allows you to cast spells of Pride. Hallmarks include bravery, intimidation, and increased ability.": "Позволяет творить чары гордыни. Их суть — храбрость, устрашение и рост способностей.",
+        "This skill allows you to cast spells of Revelry. Hallmarks include healing, distraction, and immunities.": "Позволяет творить чары разгула. Их суть — исцеление, отвлечение и невосприимчивость.",
+        "This skill allows you to cast spells of Wrath. Hallmarks include elemental fire, direct damage, and rage.": "Позволяет творить чары гнева. Их суть — стихия огня, прямой урон и ярость.",
+        "This skill alows you to cast spells of Lunacy. Hallmarks include loss of senses, necromancy, and madness.": "Позволяет творить чары безумия. Их суть — помрачение чувств, некромантия и помешательство.",
+        "This small brass blade has a small sun enscribed in the hilt.": "Короткий латунный клинок, на рукояти выгравировано маленькое солнце.",
+        "This strage bottle of ale swirls with bubbles. It's difficult to tell if it's meant to be drunk or used as a cleaner.": "В этой странной бутылке эль бурлит пузырьками. Трудно понять, пить его или чистить им посуду.",
+        "This sword feels ice cold in your hand.": "Этот меч холодит руку, как лёд.",
+        "This thin rod is made of brass. It has tiny inscription on it: \"Snap Wand Company (Part C)\"": "Тонкий прут из латуни. На нём крошечная надпись: «Сборные палочки и Ко (часть В)».",
+        "This thin stick is made of some kind of bone-like material. It has a tiny inscription on it: \"Snap Wand Company (Part A)\"": "Тонкая палочка из чего-то похожего на кость. На ней крошечная надпись: «Сборные палочки и Ко (часть А)».",
+        "This thin wooden rod is very light and polished to a high gloss. It has a tiny inscription on it: \"Snap Wand Company (Part D)\"": "Тонкая деревянная палочка, очень лёгкая и отполированная до блеска. На ней крошечная надпись: «Сборные палочки и Ко (часть Г)».",
+        "This war-banding, clannish, crazed pack of heavily tattooed marauders does not answer to anyone.  They hate the Emperor, and do not pay tribute.  If it weren't the water's role as a natural buffer between Morea and Jafra, they'd have wiped each other out.": "Морейцы — воинственная безумная орда налётчиков, которые держатся кланами и с головы до ног покрыты татуировками. Они не подчиняются никому, ненавидят императора и не платят дани. Если бы Морею и Джафру не разделяла вода, они давно стёрли бы друг друга с лица земли.",
+        "Three times per day,  Bardsong gives +5 AP to all other party members for 3 turns. Extra skill levels enable you to bardsong more often. Performing Bardsong requires you to carry a musical instrument (but you don't need to put it in hand).": "Трижды в день песнь барда даёт всем остальным членам партии +5 очков действия на 3 хода. Чем выше навык, тем чаще можно петь. Чтобы исполнить песнь, нужно иметь при себе музыкальный инструмент, но брать его в руки не обязательно.",
+        "Time ether seeps in....": "Просачивается эфир времени…",
+        "Turns random item in room into gold. The amount is roughly equal to the value of the item.": "Превращает случайную вещь в комнате в золото. Его будет примерно столько, сколько стоит вещь.",
+        "Tusk Attack": "Удар клыками",
+        "Twilight ether seeps in....": "Просачивается эфир сумерек…",
+        "Up Staircase": "Лестница наверх",
+        "Up Staricase Out": "Лестница наверх, к выходу",
+        "Using a sword, you may disarm attackers when they miss with a melee weapon.  At Novice rating, the chance is 20%, and it increases 5% per Skill Level.": "С мечом в руках вы можете обезоружить врага, который промахнулся в ближнем бою. У новичка вероятность 20 %, с каждым уровнем навыка она растёт на 5 %.",
+        "War Cry": "Боевой клич",
+        "Water ether seeps in....": "Просачивается эфир воды…",
+        "We came to a room that contained little more than a handful of benches, tables and a few shields.": "Мы пришли в комнату, где не было почти ничего, кроме нескольких скамей, столов и щитов.",
+        "We came upon a room that contained a broken bench, a table and little else.": "Мы вошли в комнату, где были сломанная скамья, стол и почти ничего больше.",
+        "We came upon a room that contained a broken bench, a table and little else. In fact, the room could easily be ignored if not for the trio of armed guards that rose from the benches to meet us.": "Мы вошли в комнату, где были сломанная скамья, стол и почти ничего больше. Её можно было бы и не заметить, если бы навстречу нам со скамей не поднялись трое вооружённых стражников.",
+        "We kicked up a storm of dust that temporarily clouded the room's contents. But as it settled, we could see shelf after shelf of books and a table so cluttered with ancient parchment that at no place was there less than a hand's breath deep. On each parchment were scribbles in some strange, spidery alphabet completely foreign to any of us.": "Мы подняли тучу пыли, и на время она скрыла всё вокруг. А когда пыль осела, мы увидели бесконечные полки с книгами и стол, заваленный древними пергаментами: нигде слой не был тоньше ладони. Каждый пергамент был исписан странными паучьими буквами, которых никто из нас не знал.",
+        "We'll donate 1,000 GP for a raise dead incantation.": "Мы пожертвуем 1000 зм за воскрешение мёртвых.",
+        "We'll donate 200 GP for 100% healing.": "Мы пожертвуем 200 зм за исцеление на 100 %.",
+        "We'll donate 50 GP for 50% healing.": "Мы пожертвуем 50 зм за исцеление на 50 %.",
+        "We'll donate 75 GP for 75% healing.": "Мы пожертвуем 75 зм за исцеление на 75 %.",
+        "Weapons racks, decorative shields, and intricate tapestries picturing battles and feats of arms hung on all the walls of this room. A thin layer of loose dirt on the floor covered tightly packed earth.": "На стенах этой комнаты висели стойки с оружием, парадные щиты и искусные гобелены с битвами и ратными подвигами. Плотно утоптанную землю на полу покрывал тонкий слой рыхлой грязи.",
+        "What do you have in the way of armor?": "Какие у вас есть доспехи?",
+        "What else can I do for you?": "Что ещё нужно?",
+        "What else may I do for you?": "Что ещё я могу для вас сделать?",
+        "When you strike a killing blow with a short range weapon, you get an additional attack if another foe is close by.": "Если вы добили врага оружием ближнего боя, а рядом есть ещё один, вы получаете дополнительный удар.",
+        "Whirlwind attack [CreatureA.Name]": "Вихрь ударов задевает цель: [CreatureA.Name]",
+        "Whispy shadows surround [CreatureA.Name].": "[CreatureA.Name]: вокруг сгущаются зыбкие тени.",
+        "With a flash, a bottle of [ItemA.Name] appears.": "Вспышка — и появляется бутылка: [ItemA.Name].",
+        "With your skill, you may bind the wounds of the dying as long as their health is above [Local.IntegerA]. [CreatureA.Name] has [CreatureA.Health] health.": "Вашего умения хватает, чтобы спасти умирающего, если его здоровье выше [Local.IntegerA]. [CreatureA.Name]: здоровье [CreatureA.Health].",
+        "Wizardry is a combat skill that requires 5 action points to use.": "«Волшебство» — боевой навык, он тратит 5 очков действия.",
+        "Would you like anything else?": "Желаете что-нибудь ещё?",
+        "Writ of Passage": "Подорожная",
+        "Xal is a sparsely populated mountainous region of assassins, miners, and hermits. An enormous, intricate, never-mapped web of tunnels run through the mountains.  Xal is ruled by close-knit clans of associated families, each run by a matriarch.": "Ксал — малолюдный горный край убийц, рудокопов и отшельников. Горы пронизаны огромной запутанной сетью туннелей, которую никто никогда не наносил на карту. Правят Ксалом сплочённые кланы родственных семей, и во главе каждого стоит женщина.",
+        "Yes, but be careful.": "Да, но осторожно.",
+        "You and your friends are now healed.": "Вы и ваши друзья исцелены.",
+        "You are already focusing as a heroic warrior.": "Вы уже сражаетесь как герой.",
+        "You are unaffected by bow attacks.": "Выстрелы из лука вам не страшны.",
+        "You bind the wounds of [CreatureA.Name]. You can administer Revive [Local.IntegerA] more times today.": "Вы перевязываете раны: [CreatureA.Name]. Осталось применений «Воскрешения» на сегодня: [Local.IntegerA].",
+        "You bind the wounds of [CreatureA.Name]. You can administer Revive one more time today.": "Вы перевязываете раны: [CreatureA.Name]. Сегодня «Воскрешение» можно применить ещё один раз.",
+        "You bind the wounds of [CreatureA.Name]. You cannot Revive anyone until tomorrow.": "Вы перевязываете раны: [CreatureA.Name]. До завтра воскрешать больше нельзя.",
+        "You can bring dead party members back to life. Your effectiveness and number of times per day increases with your Skill Level.": "Вы можете возвращать к жизни погибших членов партии. С уровнем навыка вы делаете это успешнее и чаще.",
+        "You can only use Athleticism [Local.IntegerA] times per day.  You've reached the limit.": "Навык «Атлетика» на сегодня исчерпан. Применений в день: [Local.IntegerA].",
+        "You can only use Bardsong [Local.IntegerA] times per day. You've reached the limit.": "Навык «Песнь барда» на сегодня исчерпан. Применений в день: [Local.IntegerA].",
+        "You can only use Heroism [TriggerNow.SkillLevel] times per day.  You've reached the limit.": "Навык «Героизм» на сегодня исчерпан. Применений в день: [TriggerNow.SkillLevel].",
+        "You can only use Leadership [TriggerNow.SkillLevel] times per day. You've reached the limit.": "Навык «Лидерство» на сегодня исчерпан. Применений в день: [TriggerNow.SkillLevel].",
+        "You can only use Revive [TriggerNow.SkillLevel] times per day. You've reached the limit.": "Навык «Воскрешение» на сегодня исчерпан. Применений в день: [TriggerNow.SkillLevel].",
+        "You cannot camp during combat. Perhaps you could, but you'd be rather dead before you woke up.": "Во время боя лагерь не разбить. То есть можно, но проснуться вам уже не придётся.",
+        "You cannot raise the Battle Armor skill above level 4.  Try spending your skill points elsewhere.": "Навык «Боевой доспех» нельзя поднять выше 4-го уровня. Потратьте очки навыков на что-нибудь другое.",
+        "You cannot raise this Skill any higher than Master +1.": "Этот навык нельзя поднять выше мастера+1.",
+        "You cannot raise this Skill any higher than Master +2.": "Этот навык нельзя поднять выше мастера+2.",
+        "You cannot raise this Skill any higher than Master +5.": "Этот навык нельзя поднять выше мастера+5.",
+        "You cannot raise this Skill any higher than Master +6.": "Этот навык нельзя поднять выше мастера+6.",
+        "You cannot raise this Skill any higher than Master.": "Этот навык нельзя поднять выше мастера.",
+        "You cannot use Martial Arts while weaing armor.": "Боевые искусства не применить в доспехах.",
+        "You cannot use Martial Arts with anything in hand.": "Для боевых искусств руки должны быть пусты.",
+        "You cannot use Wizardry again until tomorrow.": "До завтра навык «Волшебство» больше не применить.",
+        "You cannot use a 2nd weapon while a shield is equipped.": "Нельзя взять второе оружие, пока в руке щит.",
+        "You cannot use your Healing Hands skill any more today.": "Сегодня навык «Целящие руки» больше не применить.",
+        "You do not possess a muscial instrument of sufficient quality for bardsong": "У вас нет музыкального инструмента, достойного песни барда",
+        "You failed at snagging some extra loot from the [CreatureA.Name]. There's no possible way you can succeed again.": "[CreatureA.Name]: поживиться не удалось. Второй попытки не будет.",
+        "You gained 1 new spell!": "Вы освоили новое заклинание!",
+        "You gained 2 new spells!": "Вы освоили 2 новых заклинания!",
+        "You gained 3 new spells!": "Вы освоили 3 новых заклинания!",
+        "You have a 15% chance of damaging more than one opponent with a short range attack.": "С вероятностью 15 % удар вблизи задевает не одного врага, а нескольких.",
+        "You have a bonus 10% chance of finding and removing chance per Skill Level.": "За каждый уровень навыка — ещё 10 % вероятности найти и снять ловушку.",
+        "You hear a snick and a needle dripping with deadly poison pierces your rather slow hand.": "Слышен щелчок, и игла, с которой капает смертельный яд, вонзается в вашу не слишком проворную руку.",
+        "You hear a snick and a needle dripping with deadly poison springs out, narrowly misses your quick hand.": "Слышен щелчок, и выскакивает игла, с которой капает смертельный яд. Вы едва успеваете отдёрнуть руку.",
+        "You must carry another one-handed melee weapon to use the Ambidex skill.": "Для навыка «Двурукость» нужно ещё одно одноручное оружие ближнего боя.",
+        "You must have a dagger in hand to backstab.": "Для удара в спину нужен кинжал в руке.",
+        "You must have a melee weapon equipped before designating a secondary melee weapon.": "Прежде чем выбрать второе оружие, возьмите в руку основное оружие ближнего боя.",
+        "You need at least 10 ActionPoints to attempt a backstab.": "Для удара в спину нужно не меньше 10 очков действия.",
+        "You need at least an Agility of 17 to further this skill.": "Чтобы развить этот навык дальше, нужна ловкость не меньше 17.",
+        "You need at least an Agility of 21 to further this skill.": "Чтобы развить этот навык дальше, нужна ловкость не меньше 21.",
+        "You set up a rotating night watch. The bedrolls come out....": "Вы распределяете ночные дежурства и расстилаете спальные мешки…",
+        "You whack the gong with the mallet and it rings with a surprisingly lound clang.": "Вы бьёте в гонг молотом, и он звенит на удивление громко.",
+        "You're out of Action Points!": "У вас кончились очки действия!",
+        "You're out of range!": "Слишком далеко!",
+        "Your party receives 2000 Experience Points!": "Ваша партия получает 2000 очков опыта!",
+        "Your slumber is rudely interrupted by the watchman. Strange beasts are active, and you may be attacked soon.": "Ваш сон грубо прерывает часовой. Вокруг бродят странные звери, и скоро на вас могут напасть.",
+        "Your targeted hostile spells are +5% harder per skill level to save against for every opponent in this combat.": "Всем противникам в этом бою труднее устоять против ваших враждебных заклинаний с целью: на 5 % за каждый уровень навыка.",
+        "[CreatureA.Name] can now has an uncanny ability to detect and remove traps.": "[CreatureA.Name] обретает сверхъестественное чутьё на ловушки.",
+        "[CreatureA.Name] collapses to the ground": "[CreatureA.Name] падает замертво",
+        "[CreatureA.Name] does not have any curse, poison or fear upon them.": "[CreatureA.Name] не страдает ни от проклятия, ни от яда, ни от страха.",
+        "[CreatureA.Name] dreams of wealth untold": "[CreatureA.Name] грезит о несметных богатствах",
+        "[CreatureA.Name] drinks the strange oil....": "[CreatureA.Name] пьёт странное масло…",
+        "[CreatureA.Name] gains [Local.IntegerB] health.": "[CreatureA.Name]: здоровье +[Local.IntegerB].",
+        "[CreatureA.Name] is cured of all poison, curse and fear.": "[CreatureA.Name] больше не чувствует ни яда, ни проклятия, ни страха.",
+        "[CreatureA.Name] is unaffected by Finger of Death": "На [CreatureA.Name:acc] «Перст смерти» не действует",
+        "[CreatureA.Name] pays no attention to the phantasm": "[CreatureA.Name] не обращает на призрака внимания",
+        "[CreatureA.Name] regains [Local.IntegerC] health.": "[CreatureA.Name]: здоровье +[Local.IntegerC].",
+        "[CreatureA.Name] regains full health.": "[CreatureA.Name] полностью восстанавливает здоровье.",
+        "[CreatureA.Name] screams in pain, dropping its [ItemA.Name].": "[CreatureA.Name] кричит от боли и роняет [ItemA.Name:acc].",
+        "[CreatureA.Name] sees spots before": "[CreatureA.Name]: перед глазами плывут пятна",
+        "[CreatureA.Name] shrieks and keels over": "[CreatureA.Name] вскрикивает и валится с ног",
+        "[CreatureA.Name] struck by Smolder": "«Тление» поражает цель: [CreatureA.Name]",
+        "[CreatureA.Name] suffers [Local.IntegerC] damage.": "[CreatureA.Name] получает [Local.IntegerC] урона.",
+        "[CreatureA.Name] suffers a brief spasm, but drops nothing.": "[CreatureA.Name] вздрагивает от короткой судороги, но ничего не роняет.",
+        "[CreatureA.Name] winces in pain, dropping the [ItemA.Name].": "[CreatureA.Name] морщится от боли и роняет [ItemA.Name:acc].",
+        "[CreatureNow.Name] averts his eyes": "[CreatureNow.Name] отводит глаза",
+        "[CreatureNow.Name] charges forth...": "[CreatureNow.Name] бросается в натиск…",
+        "[CreatureNow.Name] contorts in pain (-[Local.IntegerA] Agility)": "[CreatureNow.Name] корчится от боли (ловкость -[Local.IntegerA])",
+        "[CreatureNow.Name] convulses in diseased pain": "[CreatureNow.Name] корчится от боли и болезни",
+        "[CreatureNow.Name] coughs and hacks, looking very pale.": "[CreatureNow.Name] бледнеет и заходится кашлем.",
+        "[CreatureNow.Name] doesn't feel well.": "[CreatureNow.Name] чувствует себя неважно.",
+        "[CreatureNow.Name] drains [Local.IntegerA] health from [CreatureA.Name].": "[CreatureNow.Name] вытягивает [Local.IntegerA] здоровья. Жертва: [CreatureA.Name].",
+        "[CreatureNow.Name] estimates the [ItemA.Count] [ItemA.Name]s are worth [Local.IntegerA].": "[CreatureNow.Name] прикидывает цену: [ItemA.Name], [ItemA.Count] шт. — [Local.IntegerA].",
+        "[CreatureNow.Name] estimates the [ItemA.Name] is worth [Local.IntegerA].": "[CreatureNow.Name] прикидывает цену: [ItemA.Name] — [Local.IntegerA].",
+        "[CreatureNow.Name] fails to shed armor": "[CreatureNow.Name] не может сбросить доспех",
+        "[CreatureNow.Name] falls downs and doesn't move": "[CreatureNow.Name] падает и не шевелится",
+        "[CreatureNow.Name] falls to the ground, inert": "[CreatureNow.Name] падает и лежит без движения",
+        "[CreatureNow.Name] feels sluggish...": "[CreatureNow.Name] едва волочит ноги…",
+        "[CreatureNow.Name] feels strong as a giant": "[CreatureNow.Name] чувствует в себе силу великана",
+        "[CreatureNow.Name] feels very ill....": "[CreatureNow.Name] чувствует себя очень плохо…",
+        "[CreatureNow.Name] finds the [ItemNow.Name] very tasty.": "[CreatureNow.Name] с удовольствием съедает [ItemNow.Name:acc].",
+        "[CreatureNow.Name] focuses on fighting as a heroic warrior.": "[CreatureNow.Name] собирается с духом, чтобы сражаться как герой.",
+        "[CreatureNow.Name] has a renewed sense of hope.": "[CreatureNow.Name] вновь обретает надежду.",
+        "[CreatureNow.Name] health is restored to  [Local.IntegerA].": "[CreatureNow.Name]: здоровье снова [Local.IntegerA].",
+        "[CreatureNow.Name] hits [CreatureTarget.Name] with its tail!": "[CreatureNow.Name] бьёт [CreatureTarget.Name:acc] хвостом!",
+        "[CreatureNow.Name] inflicts a fatal blow!": "[CreatureNow.Name] наносит смертельный удар!",
+        "[CreatureNow.Name] is exhausted": "[CreatureNow.Name] без сил",
+        "[CreatureNow.Name] is filled with anger": "[CreatureNow.Name] кипит от гнева",
+        "[CreatureNow.Name] is smashing his head against the ground.": "[CreatureNow.Name] бьётся головой о землю.",
+        "[CreatureNow.Name] is swingy wildly": "[CreatureNow.Name] дико размахивает оружием",
+        "[CreatureNow.Name] is tired": "[CreatureNow.Name] чувствует усталость",
+        "[CreatureNow.Name] is unafraid of the shadows": "[CreatureNow.Name] не боится теней",
+        "[CreatureNow.Name] is woozy and disoriented": "[CreatureNow.Name] шатается и ничего не соображает",
+        "[CreatureNow.Name] laughs hysterically and drops all equipment and supplies.": "[CreatureNow.Name] истерически хохочет и бросает все свои вещи.",
+        "[CreatureNow.Name] looks around in confusion...": "[CreatureNow.Name] растерянно озирается…",
+        "[CreatureNow.Name] loses [Local.IntegerA] in gold.": "[CreatureNow.Name] теряет золото: [Local.IntegerA] зм.",
+        "[CreatureNow.Name] lunges wildly at [Local.TextA]": "[CreatureNow.Name] бросается на [Local.TextA:acc]",
+        "[CreatureNow.Name] magicaly lifts the [ItemA.Name] from the [CreatureA.Name].": "[CreatureNow.Name] волшебством крадёт [ItemA.Name:acc]. Прежний хозяин: [CreatureA.Name].",
+        "[CreatureNow.Name] needs to roll vs. Agility to see if a trap is avoided....": "Ловушка! [CreatureNow.Name] проходит проверку ловкости, чтобы её избежать…",
+        "[CreatureNow.Name] pays no attention to the apparition": "[CreatureNow.Name] не обращает на видение внимания",
+        "[CreatureNow.Name] plays an inspiring tune.": "[CreatureNow.Name] играет вдохновляющую мелодию.",
+        "[CreatureNow.Name] projects a zen competence that inspires confidence in fellow warriors": "[CreatureNow.Name] излучает спокойную уверенность, и она передаётся соратникам",
+        "[CreatureNow.Name] raises [CreatureNow.PronounHisHer] hands into the air and chants dark words.": "[CreatureNow.Name] воздевает руки и произносит тёмные слова.",
+        "[CreatureNow.Name] regains composure": "[CreatureNow.Name] приходит в себя",
+        "[CreatureNow.Name] seems groggy.": "[CreatureNow.Name] едва стоит на ногах.",
+        "[CreatureNow.Name] sees a vision of Eros.  To resist her, he must make a Lust roll ([Local.IntegerB] or more).\r\n\r\nThe Lust roll is [Local.IntegerA]": "[CreatureNow.Name] видит богиню любви. Чтобы устоять, нужно пройти проверку похоти: [Local.IntegerB] или больше.\r\n\r\nВыпало: [Local.IntegerA]",
+        "[CreatureNow.Name] senses something amiss....": "[CreatureNow.Name] чувствует неладное…",
+        "[CreatureNow.Name] shouts a gutteral war cry, pumping a fist into the air": "[CreatureNow.Name] издаёт гортанный боевой клич и вскидывает кулак",
+        "[CreatureNow.Name] sits down and howls for a moment.": "[CreatureNow.Name] садится и воет.",
+        "[CreatureNow.Name] slowly burns": "[CreatureNow.Name] медленно горит",
+        "[CreatureNow.Name] smashes [CreatureTarget.Name] with a telling blow.": "[CreatureNow.Name] сокрушает [CreatureTarget.Name:acc] мощным ударом.",
+        "[CreatureNow.Name] snarls vile insults at the [CreatureA.Name]": "[CreatureNow.Name] осыпает [CreatureA.Name:acc] грязными оскорблениями",
+        "[CreatureNow.Name] strikes a few attack poses, absurdly pleased": "[CreatureNow.Name] с нелепо довольным видом принимает боевые позы",
+        "[CreatureNow.Name] successfully disbelieves in the illusionary chest.": "[CreatureNow.Name] не верит в призрачный сундук.",
+        "[CreatureNow.Name] successfully sheds [ItemA.Name]": "[CreatureNow.Name] сбрасывает [ItemA.Name:acc]",
+        "[CreatureNow.Name] suffers [Local.IntegerC] damage.": "[CreatureNow.Name] получает [Local.IntegerC] урона.",
+        "[CreatureNow.Name] swears in obscene, profane epithets": "[CreatureNow.Name] изрыгает отборную непристойную брань",
+        "[CreatureNow.Name] watches Eros with a loving, gentle gaze": "[CreatureNow.Name] не сводит с богини нежного влюблённого взгляда",
+        "[CreatureNow.Name] whirls about in a frenzy!": "[CreatureNow.Name] неистово кружится!",
+        "[CreatureNow.Name] winces in pain from the snake poison.": "[CreatureNow.Name] морщится от боли: действует змеиный яд.",
+        "[CreatureNow.Name]'s [ItemNow.Name] sticks to the Golem's body!": "[CreatureNow.Name] не может отнять оружие: [ItemNow.Name] прилипает к телу голема!",
+        "[CreatureTarget.Name] feels better": "[CreatureTarget.Name] чувствует себя лучше",
+        "[CreatureTarget.Name] feels better.": "[CreatureTarget.Name] чувствует себя лучше.",
+        "[CreatureTarget.Name] gains magical power.": "[CreatureTarget.Name] обретает магическую силу.",
+        "[CreatureTarget.Name] is completely restored to full health.": "[CreatureTarget.Name] полностью восстанавливает здоровье.",
+        "[CreatureTarget.Name] is cured of all poison!": "[CreatureTarget.Name] больше не страдает от яда!",
+        "[CreatureTarget.Name] stands firm.": "[CreatureTarget.Name] стоит твёрдо.",
+        "[CreatureTarget.Name] turns deathly pale, eyes wide with fear!": "[CreatureTarget.Name] бледнеет как смерть, глаза широко раскрыты от страха!",
+        "[CreatureTarget.Name] winces in pain!": "[CreatureTarget.Name] морщится от боли!",
+        "[CreatureTarget.Name]'s ears ring with pain as the [ItemNow.Name] strikes home!": "[ItemNow.Name] попадает точно в цель, и [CreatureTarget.Name] слышит звон в ушах!",
+        "[ItemA.Name] glows orange-red": "[ItemA.Name]: металл раскаляется докрасна",
+        "[ItemNow.Name] Attack...": "Атака: [ItemNow.Name]…",
+        "[Local.TextA] feels an icy blast...": "[Local.TextA] чувствует ледяной удар…",
+        "[Local.TextA] is has been uncursed!": "Проклятие снято: [Local.TextA]!",
+        "attack2": "attack2",
+        "axe": "axe",
+        "bow": "bow",
+        "chain": "chain",
+        "claws": "когти",
+        "club": "club",
+        "dagger": "dagger",
+        "don the cape": "don the cape",
+        "don the cape!": "don the cape!",
+        "fangs": "клыки",
+        "helm": "helm",
+        "in glowing red.": "красного цвета.",
+        "partyexhausted": "partyexhausted",
+        "partysleepy": "partysleepy",
+        "plate": "plate",
+        "secondweapon": "secondweapon",
+        "shield": "shield",
+        "smashno": "smashno",
+        "staff": "staff",
+        "sword": "sword",
+        "yeswhackhim": "yeswhackhim"
+    },
+    "names": {
+        "+2 to Attack / +1d10 to Damage": "+2 к попаданию, +1d10 к урону",
+        "+2 to Attack / +1d10+6 to Damage": "+2 к попаданию, +1d10+6 к урону",
+        "+2 to Attack / +1d20 to Damage": "+2 к попаданию, +1d20 к урону",
+        "+3 against if short range": "Уязвимость вблизи: +3",
+        "+5 against if short range": "Уязвимость вблизи: +5",
+        "+6 against if short range": "Уязвимость вблизи: +6",
+        "-2 to Defense": "-2 к защите",
+        "-2 to hit": "-2 к попаданию",
+        "-5 to hit": "-5 к попаданию",
+        "1d4 Accumulate": "Тление: нарастает на 1d4",
+        "1d4 Damage to all Creatures": "1d4 урона всем",
+        "1d4+2 Damage to all Creatures": "1d4+2 урона всем",
+        "3d4 Damage to all Creatures": "3d4 урона всем",
+        "Acrobatics": {
+            "nom": "Акробатика",
+            "acc": "акробатику"
+        },
+        "Aether Palace": {
+            "nom": "Эфирный дворец",
+            "acc": "эфирный дворец"
+        },
+        "Agility Penalty": "Штраф к ловкости",
+        "Albascon Poison": "Яд альбасконской змеи",
+        "Albascon Snake": {
+            "nom": "Альбасконская змея",
+            "acc": "альбасконскую змею"
+        },
+        "Alchemist's Room": "Комната алхимика",
+        "Amber Ale": {
+            "nom": "Янтарный эль",
+            "acc": "янтарный эль"
+        },
+        "Ambidex": {
+            "nom": "Двурукость",
+            "acc": "двурукость"
+        },
+        "Andoria": "Андория",
+        "Animal Skins": {
+            "nom": "Звериные шкуры",
+            "acc": "звериные шкуры"
+        },
+        "Appraise": {
+            "nom": "Оценка",
+            "acc": "оценку"
+        },
+        "Arcane Lore": {
+            "nom": "Тайное знание",
+            "acc": "тайное знание"
+        },
+        "Argos": "Аргос",
+        "Athleticism": {
+            "nom": "Атлетика",
+            "acc": "атлетику"
+        },
+        "Axe": {
+            "nom": "Топор",
+            "acc": "топор"
+        },
+        "Axe Cleaver": {
+            "nom": "Топор-тесак",
+            "acc": "топор-тесак"
+        },
+        "Backpack": {
+            "nom": "Рюкзак",
+            "acc": "рюкзак"
+        },
+        "Backstab": {
+            "nom": "Удар в спину",
+            "acc": "удар в спину"
+        },
+        "Bard Song": "Песнь барда",
+        "Bardsong": {
+            "nom": "Песнь барда",
+            "acc": "песнь барда"
+        },
+        "Barrel": {
+            "nom": "Бочка",
+            "acc": "бочку"
+        },
+        "Battle Armor": {
+            "nom": "Боевой доспех",
+            "acc": "боевой доспех"
+        },
+        "Bernard the Smith": {
+            "nom": "Кузнец Бернард",
+            "acc": "кузнеца Бернарда"
+        },
+        "Berserk": "Неистовство",
+        "Betrayal": {
+            "nom": "Предательство",
+            "acc": "предательство"
+        },
+        "Black Bear": {
+            "nom": "Чёрный медведь",
+            "acc": "чёрного медведя"
+        },
+        "Black Book": {
+            "nom": "Чёрная книга",
+            "acc": "чёрную книгу"
+        },
+        "Black Box": {
+            "nom": "Чёрный ящик",
+            "acc": "чёрный ящик"
+        },
+        "Black Gem": {
+            "nom": "Чёрный самоцвет",
+            "acc": "чёрный самоцвет"
+        },
+        "Blacksmith's Room": "Комната кузнеца",
+        "Bloodshield": {
+            "nom": "Кровавый щит",
+            "acc": "кровавый щит"
+        },
+        "Body Building": {
+            "nom": "Закалка тела",
+            "acc": "закалку тела"
+        },
+        "Bone Iron Wand": {
+            "nom": "Железная палочка с костью",
+            "acc": "железную палочку с костью"
+        },
+        "Bone Wand": {
+            "nom": "Костяная палочка",
+            "acc": "костяную палочку"
+        },
+        "Boogin Brute": {
+            "nom": "Бугин-громила",
+            "acc": "бугина-громилу"
+        },
+        "Boogin Freak": {
+            "nom": "Бугин-урод",
+            "acc": "бугина-урода"
+        },
+        "Boogin Needler": {
+            "nom": "Бугин-игольщик",
+            "acc": "бугина-игольщика"
+        },
+        "Boogin Raider": {
+            "nom": "Бугин-налётчик",
+            "acc": "бугина-налётчика"
+        },
+        "Boogin Ruffian": {
+            "nom": "Бугин-головорез",
+            "acc": "бугина-головореза"
+        },
+        "Boogin Thug": {
+            "nom": "Бугин-бандит",
+            "acc": "бугина-бандита"
+        },
+        "Book of Stealing": {
+            "nom": "Книга воровства",
+            "acc": "книгу воровства"
+        },
+        "Bottle": {
+            "nom": "Бутылка",
+            "acc": "бутылку"
+        },
+        "Bow": {
+            "nom": "Лук",
+            "acc": "лук"
+        },
+        "Brass Wand": {
+            "nom": "Латунная палочка",
+            "acc": "латунную палочку"
+        },
+        "Brass Wooden Wand": {
+            "nom": "Деревянная палочка с латунью",
+            "acc": "деревянную палочку с латунью"
+        },
+        "Bravado Delusion": {
+            "nom": "Пустая бравада",
+            "acc": "пустую браваду"
+        },
+        "Bread": {
+            "nom": "Хлеб",
+            "acc": "хлеб"
+        },
+        "Broad Axe": {
+            "nom": "Широкий топор",
+            "acc": "широкий топор"
+        },
+        "Brood Sword": {
+            "nom": "Меч выводка",
+            "acc": "меч выводка"
+        },
+        "Brown Bear": {
+            "nom": "Бурый медведь",
+            "acc": "бурого медведя"
+        },
+        "Buckler Shield": {
+            "nom": "Баклер",
+            "acc": "баклер"
+        },
+        "Camp": {
+            "nom": "Лагерь",
+            "acc": "лагерь"
+        },
+        "Chain Mail Armor": {
+            "nom": "Кольчуга",
+            "acc": "кольчугу"
+        },
+        "Charge": {
+            "nom": "Натиск",
+            "acc": "натиск"
+        },
+        "Clay Golem": {
+            "nom": "Глиняный голем",
+            "acc": "глиняного голема"
+        },
+        "Cleave": {
+            "nom": "Рассечение",
+            "acc": "рассечение"
+        },
+        "Cleaving Spear": {
+            "nom": "Рубящее копьё",
+            "acc": "рубящее копьё"
+        },
+        "Cloak": {
+            "nom": "Плащ",
+            "acc": "плащ"
+        },
+        "Club": {
+            "nom": "Дубина",
+            "acc": "дубину"
+        },
+        "Continuation": {
+            "nom": "Продолжение",
+            "acc": "продолжение"
+        },
+        "Copper Coin": {
+            "nom": "Медная монета",
+            "acc": "медную монету"
+        },
+        "Covetous Eye": {
+            "nom": "Завистливый глаз",
+            "acc": "завистливый глаз"
+        },
+        "Critical Strike": {
+            "nom": "Критический удар",
+            "acc": "критический удар"
+        },
+        "Curved Sabre": {
+            "nom": "Кривая сабля",
+            "acc": "кривую саблю"
+        },
+        "Dagger": {
+            "nom": "Кинжал",
+            "acc": "кинжал"
+        },
+        "Dagger of the Serpent": {
+            "nom": "Змеиный кинжал",
+            "acc": "змеиный кинжал"
+        },
+        "Daran's Trick Box": {
+            "nom": "Шкатулка Дарана с секретом",
+            "acc": "шкатулку Дарана с секретом"
+        },
+        "Dark Acolyte": {
+            "nom": "Тёмный послушник",
+            "acc": "тёмного послушника"
+        },
+        "Dark Axeman": {
+            "nom": "Тёмный секироносец",
+            "acc": "тёмного секироносца"
+        },
+        "Dark Fear": {
+            "nom": "Тёмный страх",
+            "acc": "тёмный страх"
+        },
+        "Darkling Ghoul": {
+            "nom": "Сумрачный вурдалак",
+            "acc": "сумрачного вурдалака"
+        },
+        "Dart": {
+            "nom": "Дротик",
+            "acc": "дротик"
+        },
+        "Dead": "Мнимая смерть",
+        "Deflect Arrow": {
+            "nom": "Отражение стрел",
+            "acc": "отражение стрел"
+        },
+        "Desolation": {
+            "nom": "Опустошение",
+            "acc": "опустошение"
+        },
+        "Disease": {
+            "nom": "Болезнь",
+            "acc": "болезнь"
+        },
+        "Distract": {
+            "nom": "Отвлечение",
+            "acc": "отвлечение"
+        },
+        "Divine Bow": {
+            "nom": "Божественный лук",
+            "acc": "божественный лук"
+        },
+        "Dm": "Рассказчик",
+        "Double Strength": "Двойная сила",
+        "Drain Strength and Agility": "Упадок силы и ловкости",
+        "Dread Dagger": {
+            "nom": "Кинжал ужаса",
+            "acc": "кинжал ужаса"
+        },
+        "Dreamwealth": {
+            "nom": "Богатство снов",
+            "acc": "богатство снов"
+        },
+        "Dune Hound": {
+            "nom": "Песчаная гончая",
+            "acc": "песчаную гончую"
+        },
+        "Dune Master": {
+            "nom": "Хозяин дюн",
+            "acc": "хозяина дюн"
+        },
+        "Eagle Lizard": {
+            "nom": "Орлиный ящер",
+            "acc": "орлиного ящера"
+        },
+        "Eagle Lizard Egg": {
+            "nom": "Яйцо орлиного ящера",
+            "acc": "яйцо орлиного ящера"
+        },
+        "Ebon Hound": {
+            "nom": "Эбеновая гончая",
+            "acc": "эбеновую гончую"
+        },
+        "Ebon Sword": {
+            "nom": "Эбеновый меч",
+            "acc": "эбеновый меч"
+        },
+        "Enchanted Scepter": {
+            "nom": "Зачарованный скипетр",
+            "acc": "зачарованный скипетр"
+        },
+        "Energy Boost": "Прилив энергии",
+        "Energy boost": "Прилив энергии",
+        "Enhance Traps Detect/Remove": "Чутьё на ловушки",
+        "Eros Appears": "Явление Эроса",
+        "Essence Touch": {
+            "nom": "Касание сущности",
+            "acc": "касание сущности"
+        },
+        "Eternia": "Этерния",
+        "Ether Bow": {
+            "nom": "Эфирный лук",
+            "acc": "эфирный лук"
+        },
+        "Evasion": {
+            "nom": "Уклонение",
+            "acc": "уклонение"
+        },
+        "Exhausted": "Изнеможение",
+        "Extra Action Points": "Больше очков действия",
+        "Eye of Nuros": {
+            "nom": "Око Нуроса",
+            "acc": "око Нуроса"
+        },
+        "False Eros": {
+            "nom": "Ложный Эрос",
+            "acc": "Ложного Эроса"
+        },
+        "Fear": "Страх",
+        "Fencing": {
+            "nom": "Фехтование",
+            "acc": "фехтование"
+        },
+        "Ferick": {
+            "nom": "Ферик",
+            "acc": "Ферика"
+        },
+        "Fine Arts": {
+            "nom": "Изящные искусства",
+            "acc": "изящные искусства"
+        },
+        "Finger of Death": {
+            "nom": "Перст смерти",
+            "acc": "перст смерти"
+        },
+        "Fire Phase": {
+            "nom": "Огненная фаза",
+            "acc": "огненную фазу"
+        },
+        "Fireblast": {
+            "nom": "Огненный взрыв",
+            "acc": "огненный взрыв"
+        },
+        "Firefingers": {
+            "nom": "Огненные пальцы",
+            "acc": "огненные пальцы"
+        },
+        "Five Finger Discount": {
+            "nom": "Ловкость рук",
+            "acc": "ловкость рук"
+        },
+        "Flask of Oil": {
+            "nom": "Фляга масла",
+            "acc": "флягу масла"
+        },
+        "Fountain Room": "Комната с фонтаном",
+        "Freeze": "Оцепенение",
+        "FreezeCreatureNow": "Оцепенение",
+        "Frenzied Mortis": {
+            "nom": "Исступление смерти",
+            "acc": "исступление смерти"
+        },
+        "Friar Crick": {
+            "nom": "Брат Крик",
+            "acc": "брата Крика"
+        },
+        "Fur Armor": {
+            "nom": "Меховой доспех",
+            "acc": "меховой доспех"
+        },
+        "Gaul": "Галлия",
+        "Gem": {
+            "nom": "Самоцвет",
+            "acc": "самоцвет"
+        },
+        "Ghoul": {
+            "nom": "Вурдалак",
+            "acc": "вурдалака"
+        },
+        "Giant Club": {
+            "nom": "Огромная дубина",
+            "acc": "огромную дубину"
+        },
+        "Giant Rat": {
+            "nom": "Гигантская крыса",
+            "acc": "гигантскую крысу"
+        },
+        "Giant Scorpion": {
+            "nom": "Гигантский скорпион",
+            "acc": "гигантского скорпиона"
+        },
+        "Giant Strength": {
+            "nom": "Сила великана",
+            "acc": "силу великана"
+        },
+        "Globe of Desire": {
+            "nom": "Сфера желания",
+            "acc": "сферу желания"
+        },
+        "Gold Coin": {
+            "nom": "Золотая монета",
+            "acc": "золотую монету"
+        },
+        "Gold Piece": {
+            "nom": "Золотой",
+            "acc": "золотой"
+        },
+        "Golden Ale": {
+            "nom": "Золотой эль",
+            "acc": "золотой эль"
+        },
+        "Gong": {
+            "nom": "Гонг",
+            "acc": "гонг"
+        },
+        "Greed Wizard": {
+            "nom": "Маг алчности",
+            "acc": "мага алчности"
+        },
+        "Greedspell": {
+            "nom": "Чары алчности",
+            "acc": "чары алчности"
+        },
+        "Grey Boogin": {
+            "nom": "Серый бугин",
+            "acc": "серого бугина"
+        },
+        "Griffin Bear": {
+            "nom": "Грифомедведь",
+            "acc": "грифомедведя"
+        },
+        "Grumback's Mask": {
+            "nom": "Маска Грамбэка",
+            "acc": "маску Грамбэка"
+        },
+        "Grumble the Giant": {
+            "nom": "Великан Грамбл",
+            "acc": "великана Грамбла"
+        },
+        "Guard Room": "Караульная",
+        "Hammer": {
+            "nom": "Молот",
+            "acc": "молот"
+        },
+        "Hand Axe": {
+            "nom": "Ручной топор",
+            "acc": "ручной топор"
+        },
+        "Harasaur": {
+            "nom": "Харазавр",
+            "acc": "харазавра"
+        },
+        "Hard Axe": {
+            "nom": "Крепкий топор",
+            "acc": "крепкий топор"
+        },
+        "Hardiness": {
+            "nom": "Выносливость",
+            "acc": "выносливость"
+        },
+        "Hatchet": {
+            "nom": "Топорик",
+            "acc": "топорик"
+        },
+        "Hatchet Bird": {
+            "nom": "Птица-топор",
+            "acc": "птицу-топор"
+        },
+        "Hawk Hook": {
+            "nom": "Ястребиный крюк",
+            "acc": "ястребиный крюк"
+        },
+        "HealAMonster": {
+            "nom": "Лечение чудовища",
+            "acc": "лечение чудовища"
+        },
+        "Healer's Quarters": "Покои целителя",
+        "Healing Hands": {
+            "nom": "Целящие руки",
+            "acc": "целящие руки"
+        },
+        "Healing Potion": {
+            "nom": "Зелье лечения",
+            "acc": "зелье лечения"
+        },
+        "Health": {
+            "nom": "Здоровье",
+            "acc": "здоровье"
+        },
+        "Heavy Mace": {
+            "nom": "Тяжёлая булава",
+            "acc": "тяжёлую булаву"
+        },
+        "Helm": {
+            "nom": "Шлем",
+            "acc": "шлем"
+        },
+        "Herbalist's Laboratory": "Лаборатория травника",
+        "Herbert the Merchant": {
+            "nom": "Торговец Герберт",
+            "acc": "торговца Герберта"
+        },
+        "Heroic Resolve": {
+            "nom": "Героическая решимость",
+            "acc": "героическую решимость"
+        },
+        "Heroism": {
+            "nom": "Героизм",
+            "acc": "героизм"
+        },
+        "Holistic Healing": {
+            "nom": "Целительство",
+            "acc": "целительство"
+        },
+        "Hot Armor": "Раскалённый доспех",
+        "Hotmetal": {
+            "nom": "Раскалённый металл",
+            "acc": "раскалённый металл"
+        },
+        "Huge Mace": {
+            "nom": "Огромная булава",
+            "acc": "огромную булаву"
+        },
+        "Ice Storm": {
+            "nom": "Ледяная буря",
+            "acc": "ледяную бурю"
+        },
+        "In Range Scare": "Страх теней",
+        "Infatuation": {
+            "nom": "Влюблённость",
+            "acc": "влюблённость"
+        },
+        "Iron Shield": {
+            "nom": "Железный щит",
+            "acc": "железный щит"
+        },
+        "Iron Wand": {
+            "nom": "Железная палочка",
+            "acc": "железную палочку"
+        },
+        "Islander": {
+            "nom": "Островитянин",
+            "acc": "островитянина"
+        },
+        "Item1": {
+            "nom": "Предмет",
+            "acc": "предмет"
+        },
+        "Jafra": "Джафра",
+        "Jeweller's Room": "Комната ювелира",
+        "Johan the Merchant": {
+            "nom": "Торговец Йохан",
+            "acc": "торговца Йохана"
+        },
+        "Jumpfire": {
+            "nom": "Прыгающий огонь",
+            "acc": "прыгающий огонь"
+        },
+        "King Eye of Nuros": {
+            "nom": "Королевское око Нуроса",
+            "acc": "королевское око Нуроса"
+        },
+        "King Lizardman": {
+            "nom": "Король ящеролюдов",
+            "acc": "короля ящеролюдов"
+        },
+        "King Scorpion": {
+            "nom": "Король скорпионов",
+            "acc": "короля скорпионов"
+        },
+        "King Scorpion Poison": "Яд короля скорпионов",
+        "Kingsman Swordsman": {
+            "nom": "Королевский мечник",
+            "acc": "королевского мечника"
+        },
+        "Kingsmen Captain": {
+            "nom": "Капитан королевской стражи",
+            "acc": "капитана королевской стражи"
+        },
+        "Kivex": {
+            "nom": "Кивекс",
+            "acc": "кивекса"
+        },
+        "Kivex Elder": {
+            "nom": "Старейшина кивексов",
+            "acc": "старейшину кивексов"
+        },
+        "Kyparissia": "Кипариссия",
+        "Large Club": {
+            "nom": "Большая дубина",
+            "acc": "большую дубину"
+        },
+        "Large Gem": {
+            "nom": "Большой самоцвет",
+            "acc": "большой самоцвет"
+        },
+        "Large Shield": {
+            "nom": "Большой щит",
+            "acc": "большой щит"
+        },
+        "Leadership": {
+            "nom": "Лидерство",
+            "acc": "лидерство"
+        },
+        "Leather Armor": {
+            "nom": "Кожаный доспех",
+            "acc": "кожаный доспех"
+        },
+        "Lesser Djinni": {
+            "nom": "Младший джинн",
+            "acc": "младшего джинна"
+        },
+        "Lizardman": {
+            "nom": "Ящеролюд",
+            "acc": "ящеролюда"
+        },
+        "Long Arrow": {
+            "nom": "Длинная стрела",
+            "acc": "длинную стрелу"
+        },
+        "Long Bow": {
+            "nom": "Длинный лук",
+            "acc": "длинный лук"
+        },
+        "Long Sword": {
+            "nom": "Длинный меч",
+            "acc": "длинный меч"
+        },
+        "Long War Bow": {
+            "nom": "Длинный боевой лук",
+            "acc": "длинный боевой лук"
+        },
+        "Lord Oyzqa's Dagger": {
+            "nom": "Кинжал лорда Ойзки",
+            "acc": "кинжал лорда Ойзки"
+        },
+        "Lump of Cheese": {
+            "nom": "Кусок сыра",
+            "acc": "кусок сыра"
+        },
+        "Lunacy Wizard": {
+            "nom": "Маг безумия",
+            "acc": "мага безумия"
+        },
+        "Lunar Eclipse": {
+            "nom": "Лунное затмение",
+            "acc": "лунное затмение"
+        },
+        "Lunaspell": {
+            "nom": "Чары безумия",
+            "acc": "чары безумия"
+        },
+        "Lust Wizard": {
+            "nom": "Маг похоти",
+            "acc": "мага похоти"
+        },
+        "LustLunacy Wizard": {
+            "nom": "Маг похоти и безумия",
+            "acc": "мага похоти и безумия"
+        },
+        "Lustspell": {
+            "nom": "Чары похоти",
+            "acc": "чары похоти"
+        },
+        "Lute": {
+            "nom": "Лютня",
+            "acc": "лютню"
+        },
+        "Mad Rush": {
+            "nom": "Безумный рывок",
+            "acc": "безумный рывок"
+        },
+        "Magestorm": {
+            "nom": "Буря магов",
+            "acc": "бурю магов"
+        },
+        "Magnificent Gem": {
+            "nom": "Великолепный самоцвет",
+            "acc": "великолепный самоцвет"
+        },
+        "MakeSkeleton": {
+            "nom": "Скелет",
+            "acc": "скелет"
+        },
+        "Mallet Handle": {
+            "nom": "Рукоять молота",
+            "acc": "рукоять молота"
+        },
+        "Mallet Head": {
+            "nom": "Боёк молота",
+            "acc": "боёк молота"
+        },
+        "Mallet of Light and Darkness": {
+            "nom": "Молот света и тьмы",
+            "acc": "молот света и тьмы"
+        },
+        "Martial Arts": {
+            "nom": "Боевые искусства",
+            "acc": "боевые искусства"
+        },
+        "Midas Murder": {
+            "nom": "Убийство Мидаса",
+            "acc": "убийство Мидаса"
+        },
+        "MildPoison": "Слабый яд",
+        "Minotaur": {
+            "nom": "Минотавр",
+            "acc": "минотавра"
+        },
+        "Minus to Defense": "Выносливость",
+        "Moebis Demon": {
+            "nom": "Демон Мёбиса",
+            "acc": "демона Мёбиса"
+        },
+        "Mok Axeman": {
+            "nom": "Мок-секироносец",
+            "acc": "мока-секироносца"
+        },
+        "Mok Shaman": {
+            "nom": "Мок-шаман",
+            "acc": "мока-шамана"
+        },
+        "Mok Spearman": {
+            "nom": "Мок-копейщик",
+            "acc": "мока-копейщика"
+        },
+        "Mok Warrior": {
+            "nom": "Мок-воин",
+            "acc": "мока-воина"
+        },
+        "Morea": "Морея",
+        "Morning Dagger": {
+            "nom": "Утренний кинжал",
+            "acc": "утренний кинжал"
+        },
+        "Morning Star": {
+            "nom": "Моргенштерн",
+            "acc": "моргенштерн"
+        },
+        "Mother Eagle Lizard": {
+            "nom": "Мать орлиных ящеров",
+            "acc": "мать орлиных ящеров"
+        },
+        "Mummy": {
+            "nom": "Мумия",
+            "acc": "мумию"
+        },
+        "Nightmare": {
+            "nom": "Кошмар",
+            "acc": "кошмар"
+        },
+        "Nod Staff of Wonder": {
+            "nom": "Посох чудес Нода",
+            "acc": "посох чудес Нода"
+        },
+        "Northlander": {
+            "nom": "Северянин",
+            "acc": "северянина"
+        },
+        "Numbfinger": {
+            "nom": "Онемевшие пальцы",
+            "acc": "онемевшие пальцы"
+        },
+        "Oracle Room": "Комната оракула",
+        "PC": {
+            "nom": "Персонаж",
+            "acc": "персонажа"
+        },
+        "Parchment": {
+            "nom": "Пергамент",
+            "acc": "пергамент"
+        },
+        "Perfect Hit": {
+            "nom": "Безупречный удар",
+            "acc": "безупречный удар"
+        },
+        "Phase Self": {
+            "nom": "Сдвиг фазы",
+            "acc": "сдвиг фазы"
+        },
+        "Pick Locks": {
+            "nom": "Взлом замков",
+            "acc": "взлом замков"
+        },
+        "Platnium Piece": {
+            "nom": "Платиновая монета",
+            "acc": "платиновую монету"
+        },
+        "Poison Frog": {
+            "nom": "Ядовитая жаба",
+            "acc": "ядовитую жабу"
+        },
+        "Posing": "Позёрство",
+        "Potion": {
+            "nom": "Зелье",
+            "acc": "зелье"
+        },
+        "Pride Wizard": {
+            "nom": "Маг гордыни",
+            "acc": "мага гордыни"
+        },
+        "PrideGreed Wizard": {
+            "nom": "Маг гордыни и алчности",
+            "acc": "мага гордыни и алчности"
+        },
+        "Pridespell": {
+            "nom": "Чары гордыни",
+            "acc": "чары гордыни"
+        },
+        "Quarter Staff": {
+            "nom": "Боевой шест",
+            "acc": "боевой шест"
+        },
+        "Quiver": {
+            "nom": "Колчан",
+            "acc": "колчан"
+        },
+        "Radiant Glory": {
+            "nom": "Сияющая слава",
+            "acc": "сияющую славу"
+        },
+        "Rally": {
+            "nom": "Сплочение",
+            "acc": "сплочение"
+        },
+        "Random Junk": {
+            "nom": "Случайный хлам",
+            "acc": "случайный хлам"
+        },
+        "Random Treasure": {
+            "nom": "Случайное сокровище",
+            "acc": "случайное сокровище"
+        },
+        "Random Weapon": {
+            "nom": "Случайное оружие",
+            "acc": "случайное оружие"
+        },
+        "Red Ale": {
+            "nom": "Красный эль",
+            "acc": "красный эль"
+        },
+        "Remove Traps": {
+            "nom": "Снятие ловушек",
+            "acc": "снятие ловушек"
+        },
+        "Revelry Wizard": {
+            "nom": "Маг разгула",
+            "acc": "мага разгула"
+        },
+        "Revelspell": {
+            "nom": "Чары разгула",
+            "acc": "чары разгула"
+        },
+        "Revive": {
+            "nom": "Воскрешение",
+            "acc": "воскрешение"
+        },
+        "Righteous Anger": {
+            "nom": "Праведный гнев",
+            "acc": "праведный гнев"
+        },
+        "Rock": {
+            "nom": "Камень",
+            "acc": "камень"
+        },
+        "Rock Rattler": {
+            "nom": "Каменная гремучка",
+            "acc": "каменную гремучку"
+        },
+        "Rod": {
+            "nom": "Жезл",
+            "acc": "жезл"
+        },
+        "Roll Your Own Wizard": {
+            "nom": "Маг на любой вкус",
+            "acc": "мага на любой вкус"
+        },
+        "Rotten Wooden Shield": {
+            "nom": "Гнилой деревянный щит",
+            "acc": "гнилой деревянный щит"
+        },
+        "Round Shield": {
+            "nom": "Круглый щит",
+            "acc": "круглый щит"
+        },
+        "Rusted Long Sword": {
+            "nom": "Ржавый длинный меч",
+            "acc": "ржавый длинный меч"
+        },
+        "Scale Armor": {
+            "nom": "Чешуйчатый доспех",
+            "acc": "чешуйчатый доспех"
+        },
+        "Scorching Suns": {
+            "nom": "Палящие солнца",
+            "acc": "палящие солнца"
+        },
+        "Scorpion Egg": {
+            "nom": "Яйцо скорпиона",
+            "acc": "яйцо скорпиона"
+        },
+        "Scorpion Gem": {
+            "nom": "Самоцвет скорпиона",
+            "acc": "самоцвет скорпиона"
+        },
+        "Scorpion Poison": "Яд скорпиона",
+        "Scribe's Quarters": "Покои писца",
+        "Severe Poison": "Сильный яд",
+        "Shadowguard": {
+            "nom": "Страж теней",
+            "acc": "стража теней"
+        },
+        "Shield": {
+            "nom": "Щит",
+            "acc": "щит"
+        },
+        "Short Arrow": {
+            "nom": "Короткая стрела",
+            "acc": "короткую стрелу"
+        },
+        "Short Bow": {
+            "nom": "Короткий лук",
+            "acc": "короткий лук"
+        },
+        "Short Sword": {
+            "nom": "Короткий меч",
+            "acc": "короткий меч"
+        },
+        "Silver Key": {
+            "nom": "Серебряный ключ",
+            "acc": "серебряный ключ"
+        },
+        "Silversmith's Room": "Комната серебряных дел мастера",
+        "Skandar": "Скандар",
+        "Skeleton Axeman": {
+            "nom": "Скелет-секироносец",
+            "acc": "скелета-секироносца"
+        },
+        "Skeleton Beast": {
+            "nom": "Скелет-зверь",
+            "acc": "скелета-зверя"
+        },
+        "Skeleton Duelist": {
+            "nom": "Скелет-дуэлянт",
+            "acc": "скелета-дуэлянта"
+        },
+        "Skeleton Duellist": {
+            "nom": "Скелет-дуэлянт",
+            "acc": "скелета-дуэлянта"
+        },
+        "Skeleton Fighter": {
+            "nom": "Скелет-боец",
+            "acc": "скелета-бойца"
+        },
+        "Skeleton Guard": {
+            "nom": "Скелет-страж",
+            "acc": "скелета-стража"
+        },
+        "Skeleton Swordsman": {
+            "nom": "Скелет-мечник",
+            "acc": "скелета-мечника"
+        },
+        "Skeleton Warrior": {
+            "nom": "Скелет-воин",
+            "acc": "скелета-воина"
+        },
+        "Sleepy or Exhausted": "Сонливость или изнеможение",
+        "Slow Death": "Медленная смерть",
+        "Small Bag": {
+            "nom": "Мешочек",
+            "acc": "мешочек"
+        },
+        "Smoke Boogin": {
+            "nom": "Дымный бугин",
+            "acc": "дымного бугина"
+        },
+        "Smolder": {
+            "nom": "Тление",
+            "acc": "тление"
+        },
+        "Snake Poison": "Змеиный яд",
+        "Snap Trap": {
+            "nom": "Капкан",
+            "acc": "капкан"
+        },
+        "Sorcery": {
+            "nom": "Колдовство",
+            "acc": "колдовство"
+        },
+        "Spear": {
+            "nom": "Копьё",
+            "acc": "копьё"
+        },
+        "Spiked Club": {
+            "nom": "Шипастая дубина",
+            "acc": "шипастую дубину"
+        },
+        "Spinel Gem": {
+            "nom": "Шпинель",
+            "acc": "шпинель"
+        },
+        "Spring Lock Poison": "Отравленная игла в замке",
+        "Staff": {
+            "nom": "Посох",
+            "acc": "посох"
+        },
+        "Steel Mite": {
+            "nom": "Стальной клещ",
+            "acc": "стального клеща"
+        },
+        "Steel Shield": {
+            "nom": "Стальной щит",
+            "acc": "стальной щит"
+        },
+        "Steel Sword": {
+            "nom": "Стальной меч",
+            "acc": "стальной меч"
+        },
+        "Stone Golem": {
+            "nom": "Каменный голем",
+            "acc": "каменного голема"
+        },
+        "Storeroom": "Кладовая",
+        "Stricken Soul": {
+            "nom": "Сражённая душа",
+            "acc": "сражённую душу"
+        },
+        "Summon Djinni": {
+            "nom": "Вызов джинна",
+            "acc": "вызов джинна"
+        },
+        "Summon Stone Golem": {
+            "nom": "Вызов каменного голема",
+            "acc": "вызов каменного голема"
+        },
+        "Swamp Creature": {
+            "nom": "Болотная тварь",
+            "acc": "болотная тварь"
+        },
+        "Swamp Dragon": {
+            "nom": "Болотный дракон",
+            "acc": "болотного дракона"
+        },
+        "Swamp Hulk": {
+            "nom": "Болотная громадина",
+            "acc": "болотную громадину"
+        },
+        "Sword": {
+            "nom": "Меч",
+            "acc": "меч"
+        },
+        "Sybyl's Dance": {
+            "nom": "Танец Сивиллы",
+            "acc": "танец Сивиллы"
+        },
+        "Talanta": "Таланта",
+        "Taunt": {
+            "nom": "Насмешка",
+            "acc": "насмешку"
+        },
+        "The Isles": "Острова",
+        "The Northlands": "Северные земли",
+        "The large impressive staff is banded with gold and brass. It is cold to the touch and tingles the fingers. On one end is the number * in glowing red.": "Большой внушительный посох, окованный золотом и латунью. Он холодный на ощупь, от него покалывает пальцы. На одном конце горит красным число *.",
+        "Thought Loss": {
+            "nom": "Потеря мысли",
+            "acc": "потерю мысли"
+        },
+        "Thunder Hulk": {
+            "nom": "Грозовая громадина",
+            "acc": "грозовую громадину"
+        },
+        "Thunder Urgoteth": {
+            "nom": "Грозовой урготет",
+            "acc": "грозового урготета"
+        },
+        "Training Room": "Комната для упражнений",
+        "Transmute to Ale": {
+            "nom": "Превращение в эль",
+            "acc": "превращение в эль"
+        },
+        "Treasure": {
+            "nom": "Сокровище",
+            "acc": "сокровище"
+        },
+        "Tree Frog": {
+            "nom": "Древесная лягушка",
+            "acc": "древесную лягушку"
+        },
+        "Troll": {
+            "nom": "Тролль",
+            "acc": "тролля"
+        },
+        "Unthinking Fury": {
+            "nom": "Слепая ярость",
+            "acc": "слепую ярость"
+        },
+        "Urgoteth": {
+            "nom": "Урготет",
+            "acc": "урготета"
+        },
+        "Very Tired": "Сильная усталость",
+        "Vulnerables Each Turn": "Болезнь: слабость каждый ход",
+        "War Axe": {
+            "nom": "Боевой топор",
+            "acc": "боевой топор"
+        },
+        "Weapon (Axe)": {
+            "nom": "Оружие (топор)",
+            "acc": "оружие (топор)"
+        },
+        "Weapon (Sword)": {
+            "nom": "Оружие (меч)",
+            "acc": "оружие (меч)"
+        },
+        "Well Room": "Комната с колодцем",
+        "Whip": {
+            "nom": "Кнут",
+            "acc": "кнут"
+        },
+        "Whirlwind": {
+            "nom": "Вихрь",
+            "acc": "вихрь"
+        },
+        "White Gem": {
+            "nom": "Белый самоцвет",
+            "acc": "белый самоцвет"
+        },
+        "Wild Boar": {
+            "nom": "Дикий кабан",
+            "acc": "дикого кабана"
+        },
+        "Wind of Hope": {
+            "nom": "Ветер надежды",
+            "acc": "ветер надежды"
+        },
+        "Wizardry": {
+            "nom": "Волшебство",
+            "acc": "волшебство"
+        },
+        "Wooden Box": {
+            "nom": "Деревянная шкатулка",
+            "acc": "деревянную шкатулку"
+        },
+        "Wooden Chest": {
+            "nom": "Деревянный сундук",
+            "acc": "деревянный сундук"
+        },
+        "Wooden Rod": {
+            "nom": "Деревянный жезл",
+            "acc": "деревянный жезл"
+        },
+        "Wooden Shield": {
+            "nom": "Деревянный щит",
+            "acc": "деревянный щит"
+        },
+        "Wooden Staff": {
+            "nom": "Деревянный посох",
+            "acc": "деревянный посох"
+        },
+        "Wooden Wand": {
+            "nom": "Деревянная палочка",
+            "acc": "деревянную палочку"
+        },
+        "Wraith": {
+            "nom": "Призрак",
+            "acc": "призрака"
+        },
+        "Wrath Wizard": {
+            "nom": "Маг гнева",
+            "acc": "мага гнева"
+        },
+        "Wrathspell": {
+            "nom": "Чары гнева",
+            "acc": "чары гнева"
+        },
+        "Wumpus": {
+            "nom": "Вампус",
+            "acc": "вампуса"
+        },
+        "Wumpus Tracks 1 (Filth)": "Следы вампуса 1 (грязь)",
+        "Wumpus Tracks 2 (Blood)": "Следы вампуса 2 (кровь)",
+        "Wumpus Tracks 3 (Bones)": "Следы вампуса 3 (кости)",
+        "Wumpus Tracks 4 (Glass)": "Следы вампуса 4 (стекло)",
+        "Wumpus Tracks 5 (Slime)": "Следы вампуса 5 (слизь)",
+        "Wumpus Tracks 6 (Muck)": "Следы вампуса 6 (нечистоты)",
+        "Xal": "Ксал",
+        "Zur": "Зур",
+        "crazy stuff (bad)": "Помрачение рассудка",
+        "dm": "Рассказчик",
+        "frozen": "Оцепенение",
+        "hit point return": "Возврат здоровья",
+        "jumpfire damage": "Прыгающий огонь",
+        "moon protection": "Лунная защита",
+        "rock": {
+            "nom": "Камень",
+            "acc": "камень"
+        },
+        "roll for lost turn": "Грёзы о богатстве",
+        "sap saw": "Потеря мысли",
+        "successful to hit": "Героическая решимость"
+    },
+    "answers": {
+        "teach me": [
+            "Научи меня",
+            "Научите меня",
+            "Учи меня"
+        ]
+    }
+}

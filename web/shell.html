@@ -1,0 +1,103 @@
+<!doctype html>
+<!-- The page around the game: shows the download and explains failures. SDL sizes the canvas. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OpenRuneSword</title>
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #000; }
+    canvas { display: block; outline: none; }
+    #overlay {
+        position: fixed; inset: 0; padding: 24px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 16px; text-align: center; font: 18px/1.5 system-ui, sans-serif;
+        color: #d6b25e; background: #1c212b;
+    }
+    #overlay[hidden] { display: none; }
+    #progress { width: min(320px, 80vw); accent-color: #d6b25e; }
+    #details { max-width: 70ch; font-size: 14px; overflow-wrap: anywhere; color: #9aa3b5; }
+</style>
+</head>
+<body>
+<!-- The canvas needs a parent of its own. SDL 3.4.22 hides its neighbours, and then fails to put
+     the canvas back in front of a hidden one (Emscripten_SetWindowFillDocument). -->
+<div><canvas id="canvas" tabindex="-1"></canvas></div>
+<div id="overlay" role="status">
+    <div id="message"></div>
+    <progress id="progress" value="0"></progress>
+    <div id="details"></div>
+</div>
+<script>
+    // Phrases of the page. They come from assets/l10n, see cmake/WebPage.cmake.
+    const strings = @ORS_PAGE_STRINGS@;
+
+    // ?lang=ru in the address, then the languages of the browser. The game itself remembers
+    // the language of the address, and without one takes the language it was last played in.
+    // ?tome=The Hunt begins this tome without the menu, ?seed=1 gives the same dice every time.
+    const address = new URLSearchParams(location.search);
+    const asked = address.get('lang');
+    const language = [asked, ...navigator.languages]
+        .map((name) => (name ?? '').slice(0, 2).toLowerCase())
+        .find((name) => name in strings) ?? 'en';
+    document.documentElement.lang = language;
+
+    const overlay = document.getElementById('overlay');
+    const message = document.getElementById('message');
+    const progress = document.getElementById('progress');
+    let failed = false;
+
+    function showProgress(part) {
+        if (failed) return; // the rest of the files may still be on the way
+        progress.value = part;
+        message.textContent =
+            strings[language]['web.loading'].replace('{percent}', Math.round(part * 100));
+    }
+
+    function showError(details) {
+        if (failed) return; // the first error is the cause, the rest are consequences
+        failed = true;
+        message.textContent = strings[language]['web.failed'];
+        document.getElementById('details').textContent = details;
+        progress.hidden = true;
+        document.body.append(overlay); // SDL has moved everything except the canvas out of sight
+        overlay.hidden = false;
+    }
+
+    // Capturing also catches files that could not be loaded, such errors do not bubble.
+    window.addEventListener('error',
+        (event) => showError(event.message ?? `Cannot load ${event.target.src}`), true);
+    window.addEventListener('unhandledrejection', (event) => showError(String(event.reason)));
+
+    var Module = {
+        canvas: document.getElementById('canvas'),
+        arguments: ['lang', 'tome', 'seed', 'script'].filter((name) => address.get(name))
+            .flatMap((name) => [`--${name}`, address.get(name)])
+            .concat(matchMedia('(pointer: coarse)').matches ? ['--touch'] : []),
+        // ?script=walk.txt: the robot plays what is written in this file, see src/app/robot.h.
+        preRun: [() => {
+            const script = address.get('script');
+            if (!script) return;
+            addRunDependency(script);
+            fetch(script).then((answer) => answer.text()).then((text) => {
+                FS.writeFile(script, text);
+                removeRunDependency(script);
+            });
+        }],
+        showError, // called by src/app/fatal_error.cpp
+        setStatus(text) {
+            const bytes = /\((\d+)\/(\d+)\)/.exec(text); // "Downloading data... (received/total)"
+            if (bytes) showProgress(bytes[1] / bytes[2]);
+        },
+        postRun: () => { overlay.hidden = !failed; },
+        onAbort: (reason) => showError(String(reason)),
+        onExit: (code) => { if (code !== 0) showError(`Exit code ${code}`); },
+    };
+
+    Module.canvas.addEventListener('contextmenu', (event) => event.preventDefault());
+    showProgress(0);
+</script>
+{{{ SCRIPT }}}
+</body>
+</html>

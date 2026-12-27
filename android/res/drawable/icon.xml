@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For systems before Android 8 that do not cut icons themselves. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval"><solid android:color="@color/icon_back" /></shape>
+    </item>
+    <item android:drawable="@drawable/icon_front" />
+</layer-list>

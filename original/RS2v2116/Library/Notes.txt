@@ -1,0 +1,1 @@
+This folder holds all the Library Files. These files are used during random Tome creation by the Tome Wizard.

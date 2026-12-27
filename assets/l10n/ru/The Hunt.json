@@ -1,0 +1,688 @@
+{
+    "text": {
+        "'Use this seer stone to find her.'  She gives you a small violet gem.": "«Её поможет найти этот камень провидицы». Она даёт вам маленький фиолетовый самоцвет.",
+        "'You gain a boon for helping me,' she says, handing you a small box.": "«Вот вам награда за помощь», — говорит она и протягивает вам маленькую шкатулку.",
+        "* [CreatureNow.Name] suffers [Local.IntegerA] poison damage *": "* [CreatureNow.Name]: урон от яда [Local.IntegerA] *",
+        "4000": "4000",
+        "500": "500",
+        "A blue flash engulfs the undead creature. It rattles uncontrollably and falters for a moment --- it's undead life force transfered from it to you.": "Синяя вспышка охватывает мертвеца. Он трясётся, гремит костями и на миг замирает — его сила переходит к вам.",
+        "A chant for St. Zyrix is written on this parchment.  The last part is legible:\r\n\r\n...For the circular ruins we see but the phantasm of the man I create.": "На пергаменте записано песнопение святой Зирикс. Разобрать можно только конец:\r\n\r\n…Ибо в кругу развалин мы видим лишь фантом человека, которого я творю.",
+        "A dim light shines at the top of the stairs. It looks like the way out. Do you want to leave?": "Наверху лестницы брезжит слабый свет. Похоже, там выход. Выйти?",
+        "A fabulous sea of gold coins fill this room in a marvelous fashion.": "Эту комнату чудесным образом заполняет целое море золотых монет.",
+        "A fearsome acid dragon awaits you...": "Вас поджидает страшный кислотный дракон…",
+        "A foul, alchemical stench assaults your nostils.": "В нос бьёт мерзкая алхимическая вонь.",
+        "A group of large, nasty ratlike creatures swarm toward you.": "К вам мчится свора крупных злобных тварей, похожих на крыс.",
+        "A hollow voice emanates from the skull, demanding the 5 words of power and absolution.  Do you wish to attempt a response?": "Глухой голос из черепа требует пять слов силы и отпущения. Попробуете ответить?",
+        "A huge gaping cave leads straight down into unknown depths. Enter?": "Здесь зияет огромная пещера, она уходит отвесно вниз, в неведомые глубины. Войти?",
+        "A large cave leads down into blackness. Enter?": "Большая пещера уходит вниз, в темноту. Войти?",
+        "A large wooden door marks the entrance to the Trader's Friend. Enter?": "Большая деревянная дверь ведёт в лавку «Друг торговца». Войти?",
+        "A mass of boars scamper along the path toward you.": "По тропе навстречу вам несётся стадо кабанов.",
+        "A mass of spiders come scuttling forth...": "Навстречу вам выбегает целая толпа пауков…",
+        "A pack of wild trolls descend upon you, their eyes like fire, their bodies like unhallowed night.": "На вас бросается свора диких троллей. Глаза их — как огонь, тела — как нечестивая ночь.",
+        "A panel slides aside, revealing 3 sharp rack-mounted spikes.  The counter weight drops, sending the spikes whistling toward your group.": "Панель отъезжает в сторону, за ней — стойка с тремя острыми шипами. Противовес падает, и шипы со свистом летят в ваш отряд.",
+        "A pool of black blood lies in the center of this room. Tracks of some clawed creature lead seemingly in all directions.": "Посреди комнаты — лужа чёрной крови. Следы какой-то когтистой твари расходятся, кажется, во все стороны.",
+        "A rotted bag is lying in the clearing here. Several broken bottle are scattered about. A few still hold a small amount of amber liquid.": "На поляне лежит истлевший мешок, вокруг разбросаны разбитые бутылки. В некоторых ещё осталось немного янтарной жидкости.",
+        "A spell no doubt, planted by the Northlanders in this little game of theirs.": "Заклинанием, конечно. Северяне наверняка припрятали его где-то в своей игре.",
+        "A vicious pack of dread wolves attacks...": "На вас нападает свирепая стая жутких волков…",
+        "A wraith materializes...": "Из воздуха возникает призрак…",
+        "Acid Burn!": "Ожог кислотой!",
+        "All enemies will have 50% health.": "У всех врагов будет 50 % здоровья.",
+        "All enemies will have 80% health.": "У всех врагов будет 80 % здоровья.",
+        "All enemies will have their abilities and health boosted a lot. You get a lot of bonus experience in combat.": "Способности и здоровье всех врагов будут намного выше. За бои вы получите намного больше опыта.",
+        "All enemies will have their abilities and health boosted. You get bonus experience in combat.": "Способности и здоровье всех врагов будут выше. За бои вы получите больше опыта.",
+        "All enemies will have their abilities and health slightly boosted. You get a bit of bonus experience in combat.": "Способности и здоровье всех врагов будут немного выше. За бои вы получите чуть больше опыта.",
+        "An exact duplicate of [CreatureB.Name] steps out of the pool....": "Из бассейна выходит точный двойник: [CreatureB.Name]…",
+        "An icy mist swirls about this room, spiraling up from the frost covered floor. You grit your teeth from the cold, but something far worse than a chill causes your spine to tingle. A huge iron behemoth clanks out from the shadows, its eyes aglow with a deadly fire.": "По комнате клубится ледяной туман, спиралями поднимаясь с заиндевелого пола. Вы стискиваете зубы от холода, но мурашки по спине бегут вовсе не от него. Из тени с лязгом выходит огромный железный исполин, и глаза его горят смертоносным огнём.",
+        "Ancient Coin": "Древняя монета",
+        "Anything else you'd like?": "Желаете что-нибудь ещё?",
+        "As the dread wolf dies, its evil spirit billows out in clouds around its body.": "Жуткий волк умирает, и его злой дух клубами вырывается из тела.",
+        "As you read the chant, a faint glow envelops [Local.TextA], who has acquired the blessing of Saint Zyrix.": "Звучит песнопение, разливается слабое сияние, и [Local.TextA] получает благословение святой Зирикс.",
+        "Ask if he has anything to buy or sell.": "Спросить, чем он торгует.",
+        "At the last moment, you think better of putting your arm into acid": "В последний миг вы решаете, что совать руку в кислоту — плохая мысль",
+        "Blessing of St. Zyrix": "Благословение святой Зирикс",
+        "Brutal": "Жестокая",
+        "But all is not lost. One quest still remains. That you know of.": "Но ещё не всё потеряно. Осталось одно задание. Из тех, что вам известны.",
+        "But all is not lost. Two quests still remain. At least two, that is....": "Но ещё не всё потеряно. Остались два задания. По крайней мере два…",
+        "By gazing into the skull, you learn the inner most secrets of your own heart.": "Вы вглядываетесь в череп и узнаёте сокровенные тайны собственного сердца.",
+        "Dark Short Cut": "Тёмный лаз",
+        "Deadly Fangs": "Смертоносные клыки",
+        "Delver's Hole": "Нора Копателя",
+        "Delver's Level 1": "Нора Копателя, уровень 1",
+        "Delver's Level 2": "Нора Копателя, уровень 2",
+        "Delver's Level 3": "Нора Копателя, уровень 3",
+        "Delver's Level 4": "Нора Копателя, уровень 4",
+        "Delver's Level 5": "Нора Копателя, уровень 5",
+        "Den of Disease": "Логово болезни",
+        "Digging with [ItemNow.Name].": "Вы копаете землю. Инструмент: [ItemNow.Name].",
+        "During the hunt, this magic lantern will project a vision when another team does something noteworthy, so you can tell when time is growing short.": "Во время охоты этот волшебный фонарь будет показывать видения, когда другая команда сделает что-нибудь важное. Так вы узнаете, что времени остаётся мало.",
+        "EntryPoint2": "Вход 2",
+        "Excellent work on recovering the Rod of Rulership. Each party member gains 2000 experience.": "Отличная работа: Жезл Власти ваш! Каждый в партии получает 2000 очков опыта.",
+        "Excellent work on recovering the blessing. Each party member gains 2000 experience.": "Отличная работа: благословение получено! Каждый в партии получает 2000 очков опыта.",
+        "Exit Hole": "Выход из норы",
+        "Exit Out": "Выход наружу",
+        "For your fine work in recovering the ancient coin, each party member gains 4000 experience points.": "За прекрасную работу и найденную древнюю монету каждый в партии получает 4000 очков опыта.",
+        "From her hooded visage, a soft voice croaks: 'Find a way to kill or banish the seer bitch.  You look as though you could do the deed.  I will reward you with power.'": "Из-под капюшона доносится тихий скрипучий голос: «Найдите способ убить или изгнать эту дрянь, провидицу. Похоже, вам это по силам. В награду я дам вам могущество».",
+        "FrontDoor": "Входная дверь",
+        "Gives a +1 to defenser per skill level. You need 17 agility to reach Adept level, and 21 agility to reach Master level. Max is Master +2.": "+1 к защите за каждый уровень навыка. Чтобы стать умельцем, нужна ловкость 17, чтобы стать мастером — 21. Предел — мастер+2.",
+        "Hard": "Трудная",
+        "Head": "Head",
+        "Her face is hidden by a hood.  \"I'll tell you the same thing I told the others. I am spirit linked to a horrible hag.  Banish her and I shall give you the spell to find that coin.\"": "Её лицо скрыто капюшоном. «Скажу вам то же, что и другим. Мой дух связан с ужасной каргой. Изгоните её, и я дам вам заклинание, чтобы найти ту монету».",
+        "Hidden among the grass and shrubs is a small hole, perhaps big enough to squirm down into. Enter?": "В траве и кустах скрыта небольшая дыра. Пожалуй, в неё можно протиснуться. Спуститься?",
+        "Hole Down": "Дыра вниз",
+        "Hole Up": "Дыра вверх",
+        "How do we banish the hag?": "Как изгнать каргу?",
+        "How do we banish the seer?": "Как изгнать провидицу?",
+        "I'm your dungeon master. Have a seat. Let's see what we're playing... 'The Hunt' by Crosscut Games.": "Я ваш рассказчик. Садитесь. Посмотрим, во что мы играем… «Охота» от Crosscut Games.",
+        "I've no idea.  She is most likely in a prison such as mine, somewhere in this Northlander constucted playland.": "Понятия не имею. Скорее всего, в такой же темнице, как моя, где-то на этой площадке для игр, которую построили северяне.",
+        "If you want to take another crack at it sometime, this adventure is replayable, as maps and items get scattered about a bit.": "Захотите попробовать ещё раз — его можно пройти снова: карты и вещи каждый раз немного меняются.",
+        "In the Northlands, there are two types of creatures: the hunter and the hunted. If you would be the former, leave your friends and customs on the coast, and fall back on the Northlander ways entirely. It is possible, starting at this level, to live rather than die.": "В Северных землях есть два рода созданий: охотники и добыча. Хотите быть охотниками — оставьте друзей и свои обычаи на побережье и живите так, как живут северяне. С вашим уровнем здесь уже можно выжить, а не погибнуть.",
+        "In the rules for the contest, each kingdom may put up to 6 members on a team if they are native, 4 if they were mercenaries. You are mercenaries for the giants, so you'll be at a disadvantage if you encounter another party on the hunt. Participants are not supposed to fight with each other, but it has been known to happen.": "По правилам каждое королевство выставляет команду: до шести человек, если это свои, и до четырёх, если наёмники. Вы наёмники великанов, поэтому при встрече с чужой командой перевес будет не на вашей стороне. Участникам не положено драться друг с другом, но такое случается.",
+        "Interlopers must die.": "Чужаки должны умереть.",
+        "Iron Fist Attack": "Удар железным кулаком",
+        "It occurs to you that removing a shrine artifact might not be worth the possible repercussions.": "Вам приходит в голову: стоит ли уносить реликвию из святилища? Последствия могут обойтись дороже.",
+        "It's a small grey-black box with a surface like glass, only harder.  No one can identify the material.": "Маленькая чёрно-серая шкатулка. Поверхность как стекло, только твёрже. Никто не может сказать, что это за материал.",
+        "It's a spell capable of sending a dark arts practitioner to the Abyssal plane.  It's powerful and ancient magic, so it's probably contained on a scroll or wand.": "Нужно заклинание, которое отправляет тёмных колдуний в Бездну. Это могучая древняя магия, так что искать её надо в свитке или в палочке.",
+        "It's not subtle.": "Изяществом не отличается.",
+        "Kids": "Детская",
+        "Leave the Trader's Friend?": "Уйти из лавки «Друг торговца»?",
+        "Lumbering out from the shadows is a large lizard-like creature. It growls deeply as thick ooze drips from its massive jaw.": "Из тени тяжело выступает большая тварь, похожая на ящерицу. Она глухо рычит, а с могучей челюсти капает густая слизь.",
+        "Made of the finest leather, this quiver emanates a faint bluish dweomer.  It bears the imperial Jaffran seal.": "Колчан из тончайшей кожи. От него исходит слабое голубоватое сияние чар. На нём имперская печать Джафры.",
+        "Merchants": "Торговцы",
+        "Mild": "Лёгкая",
+        "Morga's Crypt": "Склеп Морги",
+        "Morga's Crypt Entrance": "Вход в склеп Морги",
+        "Nasty": "Беспощадная",
+        "Need a modified intelligence roll from [CreatureNow.Name] You need a [Local.IntegerA] or less to succeed.": "[CreatureNow.Name] проходит проверку интеллекта с поправками. Нужно [Local.IntegerA] или меньше.",
+        "Night Howl Attack": "Ночной вой",
+        "No one looks.": "Никто.",
+        "No.  We'll try later.": "Нет. Попробуем позже.",
+        "No... the damnable seer still lives.": "Нет… проклятая провидица ещё жива.",
+        "No... the hag still lives.": "Нет… карга ещё жива.",
+        "Normal": "Обычная",
+        "Normal should provide a worthy challenge.": "Обычная сложность — достойное испытание.",
+        "Northlander monks run the contest, choosing the setting in secrecy and working years to fill it with traps and fiends. This year, they have selected the wastes of Northlands.": "Состязание устраивают монахи-северяне. Место они выбирают втайне и годами заполняют его ловушками и чудовищами. В этом году они выбрали пустоши Северных земель.",
+        "Nothing happens": "Ничего не происходит",
+        "Nothing happens when you sound a note.": "Вы трубите в рог, но ничего не происходит.",
+        "One particular gold coin begins glowing. [CreatureNow.Name] picks it up.": "Одна из золотых монет начинает светиться. [CreatureNow.Name] поднимает её.",
+        "Provides 30% protection from cold-based attacks.": "Даёт 30 % защиты от холода.",
+        "Ravenous hatchet birds descend upon you.": "На вас набрасываются прожорливые птицы-топоры.",
+        "Rod of Rulership": "Жезл Власти",
+        "Ruins of some long forgotten crypt lie in a heap here. Enter?": "Здесь лежат развалины давно забытого склепа. Войти?",
+        "Say the fifth word.": "Назовите пятое слово.",
+        "Say the first word.": "Назовите первое слово.",
+        "Say the fourth word.": "Назовите четвёртое слово.",
+        "Say the second word.": "Назовите второе слово.",
+        "Say the third word.": "Назовите третье слово.",
+        "Secret Passage #1": "Тайный ход № 1",
+        "Secret Passage #2": "Тайный ход № 2",
+        "Several brightly colored frogs scamper to a fro, in front of the cave entrance.": "У входа в пещеру скачут туда-сюда несколько ярких жаб.",
+        "Several subhuman thugs assault you...": "На вас нападают несколько бандитов нечеловеческого вида…",
+        "She is an evil little minx who deserves to die.  At least I comprehend virtue's existence, if not its practice.": "Она маленькая злобная плутовка и заслуживает смерти. Я хотя бы понимаю, что добродетель существует, пусть и не следую ей.",
+        "She is far more dangerous and crafty than I.  Banish me, and she will plough a blade into your backs as soon as it's turned.  You won't care about coin trinkets any longer then, will you?": "Она куда опаснее и хитрее меня. Изгоните меня — и стоит вам отвернуться, как она всадит вам нож в спину. Тогда вам уже будет не до монеток, верно?",
+        "Smash the orb": "Разбить сферу",
+        "Spatters of dried blood cover the floor in this area.": "Пол забрызган засохшей кровью.",
+        "Take the stairs down?": "Спуститься по лестнице?",
+        "Tell him you know the password": "Сказать, что вы знаете пароль",
+        "The Earth Elemental punches with is rock fist.": "Земляной элементаль бьёт каменным кулаком.",
+        "The Golem's sign says, 'Choose a difficulty setting for this tome.'": "На табличке голема написано: «Выберите сложность этого тома».",
+        "The Harasaur Acid eats away at the [ItemA.Name] doing [Local.IntegerA] in damage to [CreatureNow.Name]!": "Кислота харазавра разъедает [ItemA.Name:acc]. [CreatureNow.Name] получает [Local.IntegerA] урона!",
+        "The Hunt": "Охота",
+        "The Orungo swings its fist": "Орунго бьёт кулаком",
+        "The Start": "Начало",
+        "The air is thick and hot in this rocky den. Dried stains of blackened ooze combine with dozens of gnawed yellowed bones on the dirt floor.": "В этом каменном логове душно и жарко. Земляной пол усеян обглоданными пожелтевшими костями и пятнами засохшей чёрной слизи.",
+        "The air is thick and hot in this rocky den. Dried stains of blackened ooze combine with dozens of gnawed yellowed bones on the dirt floor. A hideous creature with yellow eyes stairs at you. A snarl ripples across is fanged maw as it crouches down in fierce defiance.": "В этом каменном логове душно и жарко. Земляной пол усеян обглоданными пожелтевшими костями и пятнами засохшей чёрной слизи. На вас смотрит отвратительная тварь с жёлтыми глазами. Её клыкастая пасть кривится в рычании, она припадает к земле и готовится к схватке.",
+        "The armor merchant turned to us and smiled. \"Anything I can help you with?\"": "Торговец доспехами повернулся к нам и улыбнулся. «Чем могу помочь?»",
+        "The blessing of St. Zyrix is the second quest of the hunt.": "Вторая цель охоты — благословение святой Зирикс.",
+        "The chest is half burried in dirt and rock. You'll need something to dig with to get it out.": "Шкатулка наполовину засыпана землёй и камнями. Чтобы её достать, нужно чем-то копать.",
+        "The dark wolf tears away with its teeth": "Тёмный волк рвёт зубами",
+        "The faint smell of sulphur strikes you as a Hedge Wizard and his cronies advance.": "Чуть пахнет серой: на вас надвигается бродячий колдун со своими приспешниками.",
+        "The foul spirit essense does [Local.IntegerA] damage to [CreatureA.Name]": "[CreatureA.Name] получает [Local.IntegerA] урона от мерзкого духа",
+        "The goal of the first quest is the Rod of Rulership.": "Первая цель охоты — Жезл Власти.",
+        "The golem tells you not to return.": "Голем велит вам не возвращаться.",
+        "The guildmaster, as usual, simply tells you to stay alert. Then he adds a few comments..": "Глава гильдии, как обычно, советует только одно: держать ухо востро. Потом добавляет ещё кое-что…",
+        "The hag bows and you feel a tingling sensation in your head.": "Карга кланяется, и у вас начинает покалывать в голове.",
+        "The hag leaves.": "Карга уходит.",
+        "The illusionary ancient gold coins vanish": "Призрачные древние золотые монеты исчезают",
+        "The magical [CreatureA.Name] staggers and vanishes under your assault.": "[CreatureA.Name], порождение магии, шатается под вашим натиском и исчезает.",
+        "The merchants are talking amongst themselves about local matters.": "Торговцы обсуждают между собой местные дела.",
+        "The mysterious ancient coin is the third and last quest of the hunt.": "Третья и последняя цель охоты — таинственная древняя монета.",
+        "The one you're trying to recover, dolt!  This accursed game that keeps me prisoner here, to have my fate decided by ragtag swashbucklers... (she trails off with mumbled cursing).": "О той, которую вы ищете, болваны! Проклятая игра держит меня здесь в плену, а судьбу мою решает всякий сброд с мечами… (дальше слышны лишь невнятные проклятия).",
+        "The orb does nothing here.": "Здесь от шара нет никакого толку.",
+        "The potion merchant turned to us and smiled. \"Anything I can help you with?\"": "Торговец зельями повернулся к нам и улыбнулся. «Чем могу помочь?»",
+        "The rod slowly rises toward you, up through the acid pool. For a moment, [CreatureNow.Name] lets the acid drip from the rod, and then sweeps it into heavy cloth towels.": "Жезл медленно поднимается к вам из кислоты. [CreatureNow.Name] ждёт, пока кислота стечёт, и закутывает жезл в плотную ткань.",
+        "The runes on first line of this scroll indicate that the \"shrine object shall rise.\"": "Руны в первой строке свитка гласят: «Предмет из святилища да вознесётся».",
+        "The scout is waiting as you apparate before him. He tells you that part 2 has begun, with the blessing of Saint Zyrix being the ultimate prize.": "Вы появляетесь прямо перед проводником: он уже ждёт. Он говорит, что началась вторая часть и главная награда в ней — благословение святой Зирикс.",
+        "The scroll sparks a bit, but nothing happens": "Свиток чуть искрится, но ничего не происходит",
+        "The seer bows and you feel a tingling sensation in your head.": "Провидица кланяется, и у вас начинает покалывать в голове.",
+        "The seer stone pulsates with energy": "Камень провидицы пульсирует от переполняющей его силы",
+        "The sign read: \"Return here to change the difficulty level.\"": "На табличке написано: «Вернитесь сюда, если захотите изменить сложность».",
+        "The skull glows for a moment, then fires a beam of greenish light at you.": "Череп на миг вспыхивает и бьёт в вас лучом зеленоватого света.",
+        "The skull glows for a moment, then swings aside to reveal a niche in the wall.  Inside, you see a chunk of ore.": "Череп на миг вспыхивает и отходит в сторону. За ним ниша, а в ней лежит кусок руды.",
+        "The spikes strike [CreatureA.Name] for [Local.IntegerA] damage.": "Шипы ранят [CreatureA.Name:acc]: [Local.IntegerA] урона.",
+        "The stairs over there lead to your next adventure.": "Вон та лестница ведёт к вашему следующему приключению.",
+        "The strange doppleganger dissolves into a fizzing pool of slime.": "Странный двойник растекается шипящей лужей слизи.",
+        "The strange metal of its blade is uncommonly light.": "Странный металл клинка удивительно лёгок.",
+        "The strange pool of water beckons. Who will look into the pool?": "Странная вода манит к себе. Кто заглянет в бассейн?",
+        "The troll language runes on this scroll say \"Catokai\"": "Руны на языке троллей гласят: «Катокай».",
+        "The troll language runes on this scroll say \"Gruummai\"": "Руны на языке троллей гласят: «Груумай».",
+        "The troll language runes on this scroll say \"Quapon\"": "Руны на языке троллей гласят: «Квапон».",
+        "The troll language runes on this scroll say \"Tokrinch\"": "Руны на языке троллей гласят: «Токринч».",
+        "The troll language runes on this scroll say \"Wulfrak\"  Below that, you see \"G-C-T-Q then this squeaker that tells the tale.\"": "Руны на языке троллей гласят: «Вульфрак». Ниже приписано: «Г-Ка-Т-Кв, а за ними этот пискун, который всё и расскажет».",
+        "The walls in this room are marred with long slashes. Its as if a mad warrior with sword in hand tried to dig out. Gashes and crumbling rock mark every wall.": "Стены этой комнаты изрезаны длинными бороздами, словно безумный воин пытался прорубить себе путь мечом. На каждой — глубокие раны и раскрошенный камень.",
+        "The walls of this cavern glisten with a faint luster. To the touch they are cold and wet.": "Стены этой пещеры тускло поблёскивают. На ощупь они холодные и влажные.",
+        "The wand explodes in a blazing shower of sparks and fire!  [CreatureNow.Name] suffers [Local.IntegerA] damage": "Палочка взрывается снопом искр и пламени! [CreatureNow.Name] получает [Local.IntegerA] урона",
+        "The weapon merchant turned to us and smiled. \"Anything I can help you with?\"": "Торговец оружием повернулся к нам и улыбнулся. «Чем могу помочь?»",
+        "There are bloody prints of some clawed creature criss-crossing the dirt floor of this room.": "Земляной пол весь исчерчен кровавыми следами какой-то когтистой твари.",
+        "There are several tools scattered about this area. Most are either broken or rusted. However, one or two may be still be usable.": "Здесь разбросаны инструменты. Почти все сломаны или заржавели, но один или два, может быть, ещё пригодятся.",
+        "There is a horn stuck in the ground here.": "Из земли торчит рог.",
+        "There is a long shaft in the floor, about 2 feet in diameter, filled with a clear, bubbling substance.": "В полу глубокий колодец шириной фута в два. В нём бурлит какая-то прозрачная жидкость.",
+        "There is a long shaft in the floor, filled with bubbling acid.  You see something, perhaps a weapon, immersed at the bottom of the acid.": "В полу глубокий колодец, в нём бурлит кислота. На дне вы замечаете какой-то предмет, возможно, оружие.",
+        "There is a skull emblem affixed to the wall here.  Below it, in troll script, are the words \"All bow before Ummush.\"": "На стене висит эмблема в виде черепа. Под ней надпись рунами троллей: «Склонитесь все перед Уммушем».",
+        "There's a hole above your head here, but it only leads into darkness. Leave?": "Над головой дыра, но за ней только темнота. Выбраться?",
+        "There's a hole above your head here. You can some light outside. Leave?": "Над головой дыра, сквозь неё пробивается свет. Выбраться наружу?",
+        "There's a shallow pool of water in the middle of this dank room. As you step up to it, your reflection seems a bit too life like....": "Посреди этой сырой комнаты — неглубокий бассейн с водой. Вы подходите, и ваше отражение кажется уж слишком живым…",
+        "There's a small, half-burried box in this clearing.": "На этой поляне из земли торчит небольшая шкатулка.",
+        "There's is a skeletal figure sprawled on the floor of this room. It is covered with shredded garmets rotted to the bones. Something glimmers in its clutch.": "На полу распростёрся скелет. На костях висят истлевшие лохмотья. В кулаке у него что-то поблёскивает.",
+        "These arrows are used in crossbows.": "Стрелы для арбалета.",
+        "These coins are old and worn.": "Монеты старые и стёртые.",
+        "This amber liquid when consumed will restore 3d6 health. There are": "Янтарная жидкость. Глоток восстанавливает 3d6 здоровья. Осталось глотков:",
+        "This amber liquid when consumed will restore 3d6 health. There are 8 drinks left.": "Янтарная жидкость. Глоток восстанавливает 3d6 здоровья. Осталось глотков: 8.",
+        "This amber liquid when consumed will restore 3d6 health. There is only one drink left.": "Янтарная жидкость. Глоток восстанавливает 3d6 здоровья. Остался последний глоток.",
+        "This ancient coin is glowing.": "Древняя монета светится.",
+        "This beautiful crown still glimmers from the gold inlaid rim even though it is clearly very old.": "Прекрасная корона. Видно, что она очень старая, но золотая насечка на ободе всё ещё блестит.",
+        "This bottle is empty.": "Бутылка пуста.",
+        "This bow require short arrows.  It fires more quickly than a normal bow, but does less damage.": "Для арбалета нужны короткие стрелы. Он стреляет быстрее обычного лука, но урон наносит меньше.",
+        "This bow requires normal arrows": "Для этого лука нужны обычные стрелы",
+        "This cavernous room is dark and damp. Water drips from the rocky walls and leaks down into large cracks in the floor.": "В этом огромном зале темно и сыро. Вода капает со скалистых стен и утекает в широкие трещины в полу.",
+        "This chest has a brass lock.": "На сундуке латунный замок.",
+        "This flask contains an golden fluid which bubbles and swirls.": "Фляга с золотистой жидкостью, которая пузырится и кружится.",
+        "This flask contains an reddish fluid.  Its bubbling madly, but the energy is waning even as you watch.": "Фляга с красноватой жидкостью. Она бешено бурлит, но сила её слабеет прямо на глазах.",
+        "This gem glistens like a star.": "Этот самоцвет сверкает, как звезда.",
+        "This gem has a slight flaw.": "Самоцвет с небольшим изъяном.",
+        "This heavy chunk of ore seems unremarkable.": "Тяжёлый кусок руды, с виду ничем не примечательный.",
+        "This inferior gem is badly flawed.": "Плохой самоцвет с большим изъяном.",
+        "This is a fine gem of acceptable cut and quality.": "Хороший самоцвет. Огранка и чистота сносные.",
+        "This is a flawless gem with an excellent cut.": "Безупречный самоцвет с превосходной огранкой.",
+        "This is a lantern of foretelling.  Once in a while, it can show visions.": "Это фонарь прорицания. Время от времени он показывает видения.",
+        "This is a mask of Zyrix": "Это маска Зирикс",
+        "This is a small shrine to Zyrix the Quick.": "Это маленькое святилище Зирикс Быстрой.",
+        "This is a small shrine to Zyrix.  A mask of her lies on the floor, carefully arranged to face the East.": "Это маленькое святилище Зирикс. На полу лежит её маска, бережно обращённая лицом к востоку.",
+        "This is an exceptional gem of rare size and lustre.": "Исключительный самоцвет: редкий размер и редкий блеск.",
+        "This is an magical gem that boosts a creature's strength permanently!": "Волшебный самоцвет: он навсегда прибавляет силы!",
+        "This key is inscribed \"Morga Invincible\"": "На ключе выгравировано: «Моргу не победить»",
+        "This large key is engraved with an image of an seer witch.": "Большой ключ. На нём выгравирована ведьма-провидица.",
+        "This large rod is heavily inlaid with veins of precious metals.": "Большой жезл, густо выложенный прожилками драгоценных металлов.",
+        "This leads back to the surface. Do you want to leave?": "Этот ход ведёт обратно на поверхность. Выйти?",
+        "This leather jerkin is exceptionally well-made and glows with a faint silver gleam.": "Кожаная куртка превосходной работы. Она слабо отливает серебром.",
+        "This longsword is abnormally long, even exceeding the length of a two-handed sword.  The strange metal of its blade is uncommonly light.": "Этот меч необычайно длинный, длиннее даже двуручного. Странный металл клинка удивительно лёгок.",
+        "This massive axe has an enchanted eversharp blade.": "Массивная секира с зачарованным лезвием, которое никогда не тупится.",
+        "This multifaceted stone seems unnaturally heavy.": "Многогранный камень. Он кажется неестественно тяжёлым.",
+        "This musical instrument horn doubles as a large pipe.  It is well made.": "Музыкальный рог, который служит ещё и большой курительной трубкой. Хорошая работа.",
+        "This orb is smooth to the touch, and nearly cold.": "Сфера гладкая на ощупь и почти холодная.",
+        "This shield has a golden cross emblazoned on the face.": "На щите изображён золотой крест.",
+        "This skull is from the warrior Vandar, high guard of the first emperor. Legend has it that by looking into it, one can discern the answer of the ages.": "Череп воина Вандара, начальника стражи первого императора. По легенде, тот, кто заглянет в него, узнает ответ на вечный вопрос.",
+        "This skull is from the wizard Fallen, first adviser of the emperor. Legend has it that it has the power to destroy undead.": "Череп волшебника Фаллена, первого советника императора. По легенде, он способен уничтожать нежить.",
+        "This slotted blade has a permanent coat of Gatz poison.": "Клинок с желобком, всегда покрытый ядом гатц.",
+        "This small key is well used.": "Маленький ключ, которым часто пользовались.",
+        "This small shield is light and maneuverable.  It absorbs 75% damage on shield location hits.": "Маленький щит, лёгкий и удобный. Если удар пришёлся в щит, он поглощает 75 % урона.",
+        "This small shovel is perfect for small garden projects, fox-hole preparation or getting at those nagging burried treasures.": "Небольшая лопата. В самый раз, чтобы возиться в саду, рыть окоп или добираться до зарытых сокровищ, которые не дают покоя.",
+        "This staff is worn silky smooth by many, many years of use.": "За долгие-долгие годы посох стёрся до шелковистой гладкости.",
+        "This sturdy helm protects against head shots.": "Прочный шлем. Защищает от ударов по голове.",
+        "This thick brownish-black fur is very heavy.": "Густой чёрно-бурый мех. Очень тяжёлый.",
+        "This wand is inlaid with gold and silver tracings": "Палочка выложена золотыми и серебряными узорами",
+        "This wooden horn is in excellent shape, and seems to be a finely made instrument.  \"Into the Void\" is written in common near the mouthpiece.": "Деревянный рог в прекрасном состоянии, инструмент тонкой работы. У мундштука надпись на общем языке: «В пустоту».",
+        "To use a bow, you must put arrows into your quiver and wear it.": "Чтобы стрелять из лука, положите стрелы в колчан и наденьте его.",
+        "Too bad about not solving the last quest... ah well, better luck next time": "Жаль, что последнее задание не удалось… Ну ничего, в следующий раз повезёт",
+        "Traders Shop": "Лавка торговцев",
+        "Trapper Jungle": "Джунгли зверолова",
+        "Twisted Speare Pub": "Паб «Кривое копьё»",
+        "Two kedici king scorpions scuttle across the floor.  Their high pitched squealing makes them sound almost hungry....": "По полу бегут два короля скорпионов породы кедичи. Они так пронзительно визжат, словно проголодались…",
+        "Two reptilian harosaurs charge out of the trees, looking for fresh meat.": "Из-за деревьев вылетают два харазавра: им хочется свежего мяса.",
+        "Unfortunately, you have been beaten to the Blessing of St. Zyrix by the Argosan team.": "К сожалению, команда аргосцев получила благословение святой Зирикс раньше вас.",
+        "Unfortunately, you have been beaten to the Rod of Rulership by Emperor Suthnic's team.": "К сожалению, команда императора Сатника добралась до Жезла Власти раньше вас.",
+        "Up Staircase #1": "Лестница наверх № 1",
+        "Up Staircase #2": "Лестница наверх № 2",
+        "Very well.  Give the password.": "Хорошо. Назовите пароль.",
+        "We approached the golem that seemed to be their leader.  He told us that without the password, we should not come near.": "Мы подошли к голему, который казался у них главным. Он сказал, что без пароля приближаться нельзя.",
+        "Well, here we've come to the end of the adventure.": "Ну вот, приключение подошло к концу.",
+        "Well, we've come to the end of our little adventure. I need to gather up my books and dice....": "Ну вот, наше маленькое приключение подошло к концу. Пора мне собирать книги и кости…",
+        "What coin are you talking about?": "О какой монете вы говорите?",
+        "Where is the hag?": "Где карга?",
+        "Where is the seer?": "Где провидица?",
+        "Why should we choose to banish the hag instead of you?": "Почему мы должны изгнать каргу, а не вас?",
+        "Why should we choose to banish the seer instead of you?": "Почему мы должны изгнать провидицу, а не вас?",
+        "Wrap the orb back up in cloth and put it in your pack.": "Завернуть сферу обратно в ткань и убрать в рюкзак.",
+        "Yes.": "Да.",
+        "You are correct.  You may enter.": "Верно. Можете войти.",
+        "You are suddenly attacked by some horrible creatures.": "На вас внезапно нападают какие-то жуткие твари.",
+        "You can only use Bardsong [Local.IntegerC] times per day. You've reached the limit.": "Навык «Песнь барда» на сегодня исчерпан. Применений в день: [Local.IntegerC].",
+        "You dig into the pile of gold coins and withdraw a handful.": "Вы запускаете руку в груду золотых монет и достаёте горсть.",
+        "You have a 15% chance of damaging more than opponent with a short range attack.": "С вероятностью 15 % удар вблизи заденет сразу нескольких противников.",
+        "You hear a loud roar echoing through a nearby chamber. The direction is difficult to determine.": "Где-то рядом эхом разносится громкий рёв. Откуда он, понять трудно.",
+        "You lack the battle armor skill.  You may don the armor, but you will suffer a severe action point penalty in combat.": "У вас нет навыка «Боевой доспех». Надеть доспехи можно, но в бою вас ждёт большой штраф к очкам действия.",
+        "You may don the helm, but you will not be able to cast spells while it's worn.": "Шлем надеть можно, но в нём нельзя колдовать.",
+        "You may don the helm, but you will not be able to use martial arts in combat,": "Шлем надеть можно, но в нём не применить боевые искусства.",
+        "You may don the shield, but you will not be able to cast spells while it's worn.": "Щит надеть можно, но с ним нельзя колдовать.",
+        "You may don the shield, but you will not be able to use martial arts in combat,": "Щит надеть можно, но с ним не применить боевые искусства.",
+        "You notice that a small dark spot in the center of the orb. You notice the orb seem fragile. Attempt to break it?": "В центре сферы вы замечаете тёмное пятнышко. Сфера кажется хрупкой. Попробуете разбить её?",
+        "You peer down through the hole, but you can't see any bottom. Descend?": "Вы заглядываете в дыру, но дна не видно. Спуститься?",
+        "You see a woman in oracle's robes here.": "Здесь стоит женщина в одеянии прорицательницы.",
+        "You see an extremely large chest of iron and wood, with a brass keyhole lock securing the lid.": "Вы видите огромный сундук из дерева и железа. Крышка заперта на латунный замок.",
+        "You see an old woman, almost skeletal, dressed in filthy rags.  She bestows a malevolent grin on you.": "Вы видите старуху в грязных лохмотьях, худую, почти как скелет. Она одаривает вас злобной ухмылкой.",
+        "You sense a disquieting stillness in the air.": "В воздухе чувствуется тревожная тишина.",
+        "Your battle armor skill must reach adept level for this armor.  You may don the armor, but you will suffer a severe action point penalty in combat.": "Для этих доспехов нужен навык «Боевой доспех» не ниже умельца. Надеть их можно, но в бою вас ждёт большой штраф к очкам действия.",
+        "Your battle armor skill must reach expert level for this armor.  You may don the armor, but you will suffer a severe action point penalty in combat.": "Для этих доспехов нужен навык «Боевой доспех» не ниже знатока. Надеть их можно, но в бою вас ждёт большой штраф к очкам действия.",
+        "Your battle armor skill must reach master level for this armor.  You may don the armor, but you will suffer a severe action point penalty in combat.": "Для этих доспехов нужен навык «Боевой доспех» не ниже мастера. Надеть их можно, но в бою вас ждёт большой штраф к очкам действия.",
+        "Your group has been brought to its starting point in The Hunt. The guide reports that the other teams are also being started now, but some distance away. He also tells you that you'll be summoned back when a team recovers the rod.": "Ваш отряд привели туда, где для него начинается Охота. Проводник сообщает, что другие команды тоже выходят на старт, но подальше отсюда. И добавляет, что вас призовут обратно, когда одна из команд добудет жезл.",
+        "Your group has gotten the word, from the Riverbottom Guildmaster, to apply yourselves as mercenaries in the service of the Royal Islander Giants. The Giants need warriors to participate in a once a decade contest called The Hunt.": "Глава гильдии Риверботтома велел вашему отряду наняться на службу к королевским великанам Островов. Великанам нужны воины для состязания, которое проводят раз в десять лет. Оно называется Охотой.",
+        "[CreatureA.Name] feels refreshed as [CreatureA.Pronoun_HeShe] drinks the sweet amber liquid.": "[CreatureA.Name] пьёт сладкую янтарную жидкость и чувствует прилив сил.",
+        "[CreatureA.Name] will look.": "Заглянет [CreatureA.Name].",
+        "[CreatureNow.Name]  suffers a tremendous head blow and is stunned for a few turns.": "Страшный удар по голове на несколько ходов оглушает [CreatureNow.Name:acc].",
+        "[CreatureNow.Name] anticipates quite a few gold coins from this treasure.": "[CreatureNow.Name] уже предвкушает, сколько золотых монет принесёт это сокровище.",
+        "[CreatureNow.Name] gestures while chanting the levitation spell.": "[CreatureNow.Name] делает пассы и нараспев читает заклинание левитации.",
+        "[CreatureNow.Name] has cut off the head of the [CreatureTarget.Name]!": "[CreatureNow.Name] одним ударом обезглавливает [CreatureTarget.Name:acc]!",
+        "[CreatureNow.Name] smashes the aquan orb": "[CreatureNow.Name] разбивает акванскую сферу",
+        "[CreatureNow.Name] suffers a severe head blow and gets -1 on attack rolls for 1 turn.": "[CreatureNow.Name] получает сильный удар по голове: -1 к атаке на 1 ход.",
+        "[CreatureNow.Name] suffers a severe head blow and gets a mild penalty on attack rolls for a few turns.": "[CreatureNow.Name] получает сильный удар по голове: небольшой штраф к атаке на несколько ходов.",
+        "[CreatureNow.Name] suffers a skull-splitting head blow, taking [Global.DamageRoll] extra damage, and is stunned for several turns.": "[CreatureNow.Name] получает удар, от которого трещит череп: ещё [Global.DamageRoll] урона и оглушение на несколько ходов.",
+        "[CreatureNow.Name] suffers a tough head blow, but barely escapes further damage.": "[CreatureNow.Name] получает крепкий удар по голове и чудом отделывается испугом.",
+        "[CreatureNow.Name] suffers a tough head blow, but luckily escapes further damage.": "[CreatureNow.Name] получает крепкий удар по голове, но, к счастью, этим всё и кончается.",
+        "[CreatureNow.Name] suffers a tremendous head blow and gets a mild penalty to defense and attack rolls for several turns.": "[CreatureNow.Name] получает страшный удар по голове: небольшой штраф к защите и атаке на несколько ходов.",
+        "[CreatureNow.Name] wanders away, confused...": "[CreatureNow.Name] в растерянности бредёт прочь…",
+        "[CreatureNow.Name]'s  [ItemA.Name] dissolves into a pile of goop and oozes onto the floor.": "[CreatureNow.Name] теряет доспех: [ItemA.Name] превращается в липкую жижу и стекает на пол.",
+        "[CreatureTarget.Name] is diseased!": "[CreatureTarget.Name] подхватывает болезнь!",
+        "[CreatureTarget.Name] is sprayed in the face with the snakes contact venom!": "[CreatureTarget.Name] получает в лицо струю змеиного яда!",
+        "[CreatureTarget.Name] looks around with a shocked, uncertain expression.": "[CreatureTarget.Name] ошеломлённо и растерянно озирается.",
+        "[Local.TextA] exclaims that the lantern is showing a vision.": "[Local.TextA] восклицает: фонарь показывает видение!",
+        "[Local.TextA] has heard that most hunt quests take several days to complete, some as long as 10 days.": "[Local.TextA] говорит: по слухам, на большинство заданий охоты уходит несколько дней, а иногда и все десять.",
+        "[Local.TextA] hopes that the Northlanders haven't brought tougher creatures into the hunt.": "[Local.TextA] надеется, что северяне не завезли на охоту зверей пострашнее.",
+        "[Local.TextA] is startled by the inanimate golem in the corner. The golem is holding a small sign.": "[Local.TextA] вздрагивает: в углу стоит застывший голем. В руках у него табличка.",
+        "[Local.TextA] remarks that the beasts of the hunt will probably get more difficult on later days.": "[Local.TextA] замечает, что с каждым днём звери на охоте, пожалуй, будут всё опаснее.",
+        "[Local.TextA] remarks that the vision seemed to be the Xal group, that perhaps it was showing that they were nearing the goal.": "[Local.TextA] замечает, что в видении, похоже, была команда Ксала. Может быть, она уже близко к цели.",
+        "[Local.TextA] remarks that you should not be above sabotaging the other teams on the hunt": "[Local.TextA] замечает, что на охоте не грех и навредить другим командам.",
+        "[Local.TextA] says another scroll?": "[Local.TextA] говорит: «Ещё один свиток?»",
+        "[Local.TextA] says did one of them drink a potion? Why would that mean that they're getting close to winning?": "[Local.TextA] говорит: «Кто-то из них выпил зелье? И почему это значит, что они близки к победе?»",
+        "[Local.TextA] says that that might be a scroll you need!": "[Local.TextA] говорит, что это, может быть, как раз нужный вам свиток!",
+        "[Local.TextA] says that they must be getting close to the end": "[Local.TextA] говорит, что они, должно быть, уже близко к концу",
+        "[Local.TextA] wonders what they found in that chest.": "[Local.TextA] гадает, что они нашли в том сундуке.",
+        "drinks left.": "шт.",
+        "hag or seer": "карга или провидица",
+        "neck": "neck",
+        "upon donning the mask, you feel a funny, tingling sensation": "Вы надеваете маску и чувствуете забавное покалывание"
+    },
+    "names": {
+        "+1 Club": {
+            "nom": "Дубина +1",
+            "acc": "дубину +1"
+        },
+        "+2 Wooden Staff": {
+            "nom": "Деревянный посох +2",
+            "acc": "деревянный посох +2"
+        },
+        "2-Handed Battle Axe": {
+            "nom": "Двуручная секира",
+            "acc": "двуручную секиру"
+        },
+        "2-Handed Sword": {
+            "nom": "Двуручный меч",
+            "acc": "двуручный меч"
+        },
+        "Acid Dragon": {
+            "nom": "Кислотный дракон",
+            "acc": "кислотного дракона"
+        },
+        "Acid Rat": {
+            "nom": "Кислотная крыса",
+            "acc": "кислотную крысу"
+        },
+        "Amberheal Potion": {
+            "nom": "Янтарное зелье лечения",
+            "acc": "янтарное зелье лечения"
+        },
+        "Amulet Key": {
+            "nom": "Ключ-амулет",
+            "acc": "ключ-амулет"
+        },
+        "Ancient Gold Coin": {
+            "nom": "Древняя золотая монета",
+            "acc": "древнюю золотую монету"
+        },
+        "Ancient Gold Coins": {
+            "nom": "Древние золотые монеты",
+            "acc": "древние золотые монеты"
+        },
+        "Aquan Orb": {
+            "nom": "Акванская сфера",
+            "acc": "акванскую сферу"
+        },
+        "Arachno": "Арахно",
+        "Armor Merchant": {
+            "nom": "Торговец доспехами",
+            "acc": "торговца доспехами"
+        },
+        "Arrow": {
+            "nom": "Стрела",
+            "acc": "стрелу"
+        },
+        "Bane Dagger": {
+            "nom": "Губительный кинжал",
+            "acc": "губительный кинжал"
+        },
+        "Bone Hedger": {
+            "nom": "Костяной колдун",
+            "acc": "костяного колдуна"
+        },
+        "Bone Key": {
+            "nom": "Костяной ключ",
+            "acc": "костяной ключ"
+        },
+        "BurnArmor": "Едкая кислота",
+        "Cathuloo Hedger": {
+            "nom": "Колдун Катулу",
+            "acc": "колдуна Катулу"
+        },
+        "Clever Hedger": {
+            "nom": "Хитрый колдун",
+            "acc": "хитрого колдуна"
+        },
+        "Crazed Hedger": {
+            "nom": "Безумный колдун",
+            "acc": "безумного колдуна"
+        },
+        "Crossbow": {
+            "nom": "Арбалет",
+            "acc": "арбалет"
+        },
+        "Darkover Phantasm": {
+            "nom": "Дарковерский фантом",
+            "acc": "дарковерского фантома"
+        },
+        "Darkover Troll": {
+            "nom": "Дарковерский тролль",
+            "acc": "дарковерского тролля"
+        },
+        "Double Axe": {
+            "nom": "Двойной топор",
+            "acc": "двойной топор"
+        },
+        "Dread Wolf": {
+            "nom": "Жуткий волк",
+            "acc": "жуткого волка"
+        },
+        "Earth Elemental": {
+            "nom": "Земляной элементаль",
+            "acc": "земляного элементаля"
+        },
+        "Ebon Hag": {
+            "nom": "Эбеновая карга",
+            "acc": "эбеновую каргу"
+        },
+        "Elite Illwan": {
+            "nom": "Отборный ильван",
+            "acc": "отборного ильвана"
+        },
+        "Eternium Draught": {
+            "nom": "Настой этерниума",
+            "acc": "настой этерниума"
+        },
+        "Firefoe Plate": {
+            "nom": "Латы огнеборца",
+            "acc": "латы огнеборца"
+        },
+        "Glistening Gem": {
+            "nom": "Сверкающий самоцвет",
+            "acc": "сверкающий самоцвет"
+        },
+        "Glowing Coin": {
+            "nom": "Светящаяся монета",
+            "acc": "светящуюся монету"
+        },
+        "Grasping Hedger": {
+            "nom": "Алчный колдун",
+            "acc": "алчного колдуна"
+        },
+        "Griffon": {
+            "nom": "Грифон",
+            "acc": "грифона"
+        },
+        "Harklon Long Sword": {
+            "nom": "Харклонский длинный меч",
+            "acc": "харклонский длинный меч"
+        },
+        "Harklon Short Sword": {
+            "nom": "Харклонский короткий меч",
+            "acc": "харклонский короткий меч"
+        },
+        "Helm of Drann": {
+            "nom": "Шлем Дранна",
+            "acc": "шлем Дранна"
+        },
+        "Holy Shield": {
+            "nom": "Святой щит",
+            "acc": "святой щит"
+        },
+        "Horn": {
+            "nom": "Рог",
+            "acc": "рог"
+        },
+        "I'm poisoned!": "Отравление",
+        "Illwan": {
+            "nom": "Ильван",
+            "acc": "ильвана"
+        },
+        "Inanimate Golem": {
+            "nom": "Застывший голем",
+            "acc": "застывшего голема"
+        },
+        "Iron Golem": {
+            "nom": "Железный голем",
+            "acc": "железного голема"
+        },
+        "Jafra Champion": {
+            "nom": "Воитель Джафры",
+            "acc": "воителя Джафры"
+        },
+        "Jafra Wizard": {
+            "nom": "Волшебник Джафры",
+            "acc": "волшебника Джафры"
+        },
+        "Key": {
+            "nom": "Ключ",
+            "acc": "ключ"
+        },
+        "Magic Lantern": {
+            "nom": "Волшебный фонарь",
+            "acc": "волшебный фонарь"
+        },
+        "MindSave Restore": "Возврат силы воли",
+        "Morean Beserker": {
+            "nom": "Морейский берсерк",
+            "acc": "морейского берсерка"
+        },
+        "Morean Singer": {
+            "nom": "Морейский певец",
+            "acc": "морейского певца"
+        },
+        "Morga's Bane": {
+            "nom": "Погибель Морги",
+            "acc": "погибель Морги"
+        },
+        "Morga's Crown": {
+            "nom": "Корона Морги",
+            "acc": "корону Морги"
+        },
+        "Morga's Key": {
+            "nom": "Ключ Морги",
+            "acc": "ключ Морги"
+        },
+        "Night Howler": {
+            "nom": "Ночной ревун",
+            "acc": "ночного ревуна"
+        },
+        "Night Howler Pelt": {
+            "nom": "Шкура ночного ревуна",
+            "acc": "шкуру ночного ревуна"
+        },
+        "Night Howler's Disease": "Болезнь ночного ревуна",
+        "Oak Staff": {
+            "nom": "Дубовый посох",
+            "acc": "дубовый посох"
+        },
+        "Oceania Crystal Ball": {
+            "nom": "Хрустальный шар Океании",
+            "acc": "хрустальный шар Океании"
+        },
+        "Orungo": "Орунго",
+        "Paladin Shield": {
+            "nom": "Щит паладина",
+            "acc": "щит паладина"
+        },
+        "Plate Mail Armor": {
+            "nom": "Латный доспех",
+            "acc": "латный доспех"
+        },
+        "Potion Merchant": {
+            "nom": "Торговец зельями",
+            "acc": "торговца зельями"
+        },
+        "Potion of Health": {
+            "nom": "Зелье здоровья",
+            "acc": "зелье здоровья"
+        },
+        "Potion of Restoration": {
+            "nom": "Зелье восстановления",
+            "acc": "зелье восстановления"
+        },
+        "Puffer Horn": {
+            "nom": "Рог-трубка",
+            "acc": "рог-трубку"
+        },
+        "Random Gems": {
+            "nom": "Случайные самоцветы",
+            "acc": "случайные самоцветы"
+        },
+        "Rod of Rulership": {
+            "nom": "Жезл Власти",
+            "acc": "Жезл Власти"
+        },
+        "Royal Quiver": {
+            "nom": "Королевский колчан",
+            "acc": "королевский колчан"
+        },
+        "Scroll": "Свиток",
+        "Seer": {
+            "nom": "Провидица",
+            "acc": "провидицу"
+        },
+        "Seer Stone": {
+            "nom": "Камень провидицы",
+            "acc": "камень провидицы"
+        },
+        "Shovel": {
+            "nom": "Лопата",
+            "acc": "лопату"
+        },
+        "Skull of Maul": {
+            "nom": "Череп Мола",
+            "acc": "череп Мола"
+        },
+        "Skull of Vandar": {
+            "nom": "Череп Вандара",
+            "acc": "череп Вандара"
+        },
+        "Skystar Hedger": {
+            "nom": "Звёздный колдун",
+            "acc": "звёздного колдуна"
+        },
+        "Small Box": {
+            "nom": "Маленькая шкатулка",
+            "acc": "маленькую шкатулку"
+        },
+        "Small Key": {
+            "nom": "Маленький ключ",
+            "acc": "маленький ключ"
+        },
+        "Spikes": "Летящие шипы",
+        "Spirit Lord": {
+            "nom": "Повелитель духов",
+            "acc": "повелителя духов"
+        },
+        "St. Zyrix Parchment": {
+            "nom": "Пергамент святой Зирикс",
+            "acc": "пергамент святой Зирикс"
+        },
+        "Staffsnake": {
+            "nom": "Змея-посох",
+            "acc": "змею-посох"
+        },
+        "Stone of Gruumai": "Камень Груумая",
+        "Swordturner Plate": {
+            "nom": "Латы против мечей",
+            "acc": "латы против мечей"
+        },
+        "Sylvan Leather": {
+            "nom": "Лесной кожаный доспех",
+            "acc": "лесной кожаный доспех"
+        },
+        "This amber liquid when consumed will restore 3d6 health. There are * drinks left.": "Янтарная жидкость. Глоток восстанавливает 3d6 здоровья. Осталось глотков: *.",
+        "Ummush Skull Emblem": "Череп Уммуша",
+        "Vorpal Battle Axe": {
+            "nom": "Секира-головорез",
+            "acc": "секиру-головорез"
+        },
+        "Wand of Sparks": {
+            "nom": "Палочка искр",
+            "acc": "палочку искр"
+        },
+        "Weapon Merchant": {
+            "nom": "Торговец оружием",
+            "acc": "торговца оружием"
+        },
+        "Well of Lost Souls": "Колодец потерянных душ",
+        "Wine Hedger": {
+            "nom": "Винный колдун",
+            "acc": "винного колдуна"
+        },
+        "Xal Archer": {
+            "nom": "Лучник Ксала",
+            "acc": "лучника Ксала"
+        },
+        "Xal Champion": {
+            "nom": "Воитель Ксала",
+            "acc": "воителя Ксала"
+        },
+        "Xal Wizard": {
+            "nom": "Волшебник Ксала",
+            "acc": "волшебника Ксала"
+        },
+        "Zyrix Mask": {
+            "nom": "Маска Зирикс",
+            "acc": "маску Зирикс"
+        },
+        "[CreatureB.Name]": "[CreatureB.Name]",
+        "gm": "Рассказчик",
+        "pc": "Рассказчик",
+        "whoops": "Проклятие маски"
+    },
+    "answers": {
+        "catokai": [
+            "Катокай"
+        ],
+        "grummai": [
+            "Груумай",
+            "Грумай"
+        ],
+        "neverwinter": [
+            "Невервинтер"
+        ],
+        "quapon": [
+            "Квапон"
+        ],
+        "tokrinch": [
+            "Токринч"
+        ],
+        "wulfrak": [
+            "Вульфрак"
+        ]
+    }
+}

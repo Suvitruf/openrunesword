@@ -1,0 +1,220 @@
+# Every push to master is built and tested. If all of it is fine, the programs become a new release,
+# and the web page goes into the branch pages, from which GitHub Pages shows it.
+name: Build
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+# A newer push makes the older one needless.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  LINUX_PACKAGES: >-
+    clang-20 libclang-rt-20-dev clang-format-20 ninja-build xvfb dbus
+    libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxfixes-dev
+    libxi-dev libxss-dev libxtst-dev libxkbcommon-dev libwayland-dev
+    libdecor-0-dev libegl1-mesa-dev libgl1-mesa-dev libgles2-mesa-dev libasound2-dev
+    libpulse-dev libpipewire-0.3-dev libdbus-1-dev libibus-1.0-dev libudev-dev
+    libfribidi-dev
+
+# The systems have numbers: with "latest" the compilers would change by themselves.
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - &sources
+        uses: actions/checkout@v7
+        with:
+          submodules: true
+      - &freetype
+        run: git -C third_party/SDL_ttf submodule update --init --depth 1 external/freetype
+      - &packages
+        run: sudo apt-get update -q && sudo apt-get install -qy $LINUX_PACKAGES
+      # Without a session libdbus loses some memory, and the tests take that for a mistake of ours.
+      - run: dbus-run-session -- xvfb-run -a python3 tools/build.py linux --jobs 4
+      - &log
+        if: failure()
+        shell: bash
+        run: cat build/logs/*.log
+
+  linux:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - *sources
+      - *freetype
+      - *packages
+      - run: xvfb-run -a python3 tools/build.py --release linux --jobs 4
+      - run: |
+          mv ~/build/openrunesword/linux-release/bin OpenRuneSword
+          tar -czf OpenRuneSword-linux.tar.gz OpenRuneSword
+      - uses: actions/upload-artifact@v7
+        with:
+          name: OpenRuneSword-linux
+          path: OpenRuneSword-linux.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+      - *log
+
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    steps:
+      - *sources
+      - *freetype
+      - run: python tools/build.py --release windows --jobs 4
+      - shell: bash
+        run: |
+          mv build/windows-release/bin OpenRuneSword
+          7z a -bso0 OpenRuneSword-windows.zip OpenRuneSword
+      - uses: actions/upload-artifact@v7
+        with:
+          name: OpenRuneSword-windows
+          path: OpenRuneSword-windows.zip
+          if-no-files-found: error
+          compression-level: 0
+      - *log
+
+  web:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      EMSCRIPTEN: 7.0.5 # as in CMakeLists.txt
+    steps:
+      - *sources
+      - *freetype
+      - timeout-minutes: 10 # if the network fails, emsdk waits for ever
+        run: |
+          emsdk=~/emsdk-$EMSCRIPTEN
+          git clone -q --depth 1 --branch "$EMSCRIPTEN" https://github.com/emscripten-core/emsdk "$emsdk"
+          "$emsdk/emsdk" install "$EMSCRIPTEN"
+          "$emsdk/emsdk" activate "$EMSCRIPTEN"
+      # Without a browser the test of the page would be skipped, and nobody would notice.
+      - run: ORS_CHROMIUM=$(which google-chrome) python3 tools/build.py web --jobs 4
+      - run: |
+          mkdir page
+          cd ~/build/openrunesword/web/bin
+          cp index.html index.js index.wasm index.data icon.png LICENSES.txt "$GITHUB_WORKSPACE/page"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: page
+          path: page
+          if-no-files-found: error
+      - *log
+
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      KEY: ${{ secrets.ANDROID_KEY }}
+      ORS_ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+    steps:
+      - *sources
+      - *freetype
+      # The script takes the newest of everything, and here that may be a beta. So it gets a folder
+      # with nothing but what the package is tested with.
+      - run: |
+          sdk=~/android-sdk
+          mkdir "$sdk"
+          cp -r "$ANDROID_HOME/licenses" "$sdk"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --sdk_root="$sdk" \
+              "ndk;29.0.13599879" "build-tools;36.0.0" "platforms;android-35" > /dev/null
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+      # A phone takes a new version only with the key of the old one, so a package with a key made
+      # for one build is of no use to anybody.
+      - run: |
+          if [ -n "$KEY" ]; then
+              base64 --decode <<< "$KEY" > "$RUNNER_TEMP/android.keystore"
+              echo "ORS_ANDROID_KEY=$RUNNER_TEMP/android.keystore" >> "$GITHUB_ENV"
+          else
+              echo "::warning::There is no secret ANDROID_KEY, so the release has no package for Android"
+          fi
+      - run: python3 tools/build.py android --jobs 4
+      - if: env.ORS_ANDROID_KEY
+        run: mv build/android/openrunesword.apk OpenRuneSword-android.apk
+      - if: env.ORS_ANDROID_KEY
+        uses: actions/upload-artifact@v7
+        with:
+          name: OpenRuneSword-android
+          path: OpenRuneSword-android.apk
+          if-no-files-found: error
+          compression-level: 0
+      - *log
+
+  # The names of the files stay the same, so releases/latest/download/OpenRuneSword-windows.zip is
+  # always the newest one.
+  release:
+    needs: [tests, linux, windows, web, android]
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: CMakeLists.txt
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: OpenRuneSword-*
+          merge-multiple: true
+          path: files
+      - run: |
+          version=$(sed -n 's/^ *VERSION \([0-9.]*\)$/\1/p' CMakeLists.txt)
+          tag=v$version-$GITHUB_RUN_NUMBER
+          {
+              git log -1 --format=%B
+              echo "- **Windows, 64 bits:** unpack \`OpenRuneSword-windows.zip\` and start \`openrunesword.exe\`."
+              echo "- **Linux, x86-64:** unpack \`OpenRuneSword-linux.tar.gz\` and start \`openrunesword\`. It needs glibc 2.38, for example Ubuntu 24.04 or Debian 13."
+              if [ -e files/OpenRuneSword-android.apk ]; then
+                  echo "- **Android 5 or newer:** install \`OpenRuneSword-android.apk\`."
+              fi
+              echo "- **Browser:** [play here](https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/)."
+              echo
+              echo "\`openrunesword-creator\` next to the game is the editor of tomes."
+          } > notes.md
+          # It exists if somebody has started this run again.
+          if gh release view "$tag" > /dev/null 2>&1; then
+              gh release upload "$tag" files/* --clobber
+          else
+              gh release create "$tag" files/* --target "$GITHUB_SHA" --latest --notes-file notes.md \
+                  --title "OpenRuneSword $version, build $GITHUB_RUN_NUMBER"
+          fi
+
+  # The branch has one commit, otherwise every build would add 60 MB to the repository for ever.
+  pages:
+    needs: [tests, linux, windows, web, android]
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: page
+          path: page
+      - working-directory: page
+        run: |
+          touch .nojekyll # the files are ready, GitHub has nothing to build
+          git init -q -b pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Web version of ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" pages
+          # GitHub Pages does not notice what a workflow pushes, so it has to be told.
+          gh api --silent -X POST "repos/$GITHUB_REPOSITORY/pages/builds" ||
+              echo "::warning::GitHub Pages is off. Choose the branch pages in Settings, Pages"

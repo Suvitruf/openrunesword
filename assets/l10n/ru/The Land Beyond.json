@@ -1,0 +1,1546 @@
+{
+    "text": {
+        "\"Bah! You prattle on like children. Over-curious children that die young!\"": "«Ба! Лепечете как дети. Не в меру любопытные дети, которые рано умирают!»",
+        "\"Get them, my hoary host!\" screams the Sea Mage.": "«Взять их, моё седое воинство!» — визжит Морской маг.",
+        "\"I know it is difficult to keep the tide of beasts in check, but do so or you'll forfeit 1 finger each. We have a great purpose that will finally put Kyparissia above Jafra. We are the elite.": "«Знаю, сдерживать этих тварей трудно, но справьтесь, или каждый лишится пальца. У нас великая цель: мы наконец поставим Кипариссию выше Джафры. Мы — избранные».",
+        "\"Kill them?\" said a familiar voice.  \"No, we need to hurry back into the portal or we'll be left here.  Besides, the skeletons will take care of these fools.\"": "«Убить их? — сказал знакомый голос. — Нет, надо спешить обратно в портал, а то останемся здесь. К тому же скелеты позаботятся об этих болванах».",
+        "\"Not the Kyparissians?\"  asked the abomination.  \"No, one of the elders, perhaps that damnable Tul 'Shar, has enlisted a band of foolhardy lackeys.  If you do not parley, prepare to die.\"": "«Не кипариссийцы? — спросило чудище. — Нет, это кто-то из старейших, наверное, треклятый Тул'Шар, набрал шайку безрассудных прислужников. Не желаете переговоров — готовьтесь к смерти».",
+        "\"Very well.\"": "«Хорошо».",
+        "\"What are you doing in my home?\" cried the Mage. \"Have you come to steal, loot and destroy? LEAVE here at once!\"": "«Что вы делаете в моём доме? — закричал маг. — Пришли красть, грабить и крушить? Немедленно ВОН отсюда!»",
+        "\"You know, I am coming to like these Gaulian sailors,\" said Lotharien on the fateful day. \"They may be mercenaries, but they're straightforward.  I don't mind giving them their quarter share.\"  She was speaking of their fee for taking us to the Land Beyond. Lotharien was sure that the ruins would be lucrative. With a find or two within, we'd be able to purchase a remote stronghold where no one would bother us.\r\n\r\nOr so she thought.": "«Знаешь, мне начинают нравиться эти галльские моряки, — сказала Лотариен в тот роковой день. — Может, они и наёмники, зато люди прямые. Не жаль отдать им их четверть». Речь шла о плате за дорогу до Запредельной земли. Лотариен не сомневалась, что развалины нас озолотят. Одна-две находки — и мы купим крепость в глуши, где нас никто не тронет.\r\n\r\nТак она думала.",
+        "\"You tell me what to do in my own house?\" he roared. \"Then you'll pay for your arrogance. He flung back his robes and drew runic symbols in the air....\"": "«Вы указываете мне в моём собственном доме? — взревел он. — Вы поплатитесь за свою наглость!» Он распахнул мантию и начертил в воздухе руны…",
+        "* Chant Defense Bonus *": "* Песнопение усиливает защиту *",
+        "* Critical Hit *": "* Критический удар *",
+        "* Dreamspell Overdose *": "* Перегрузка чар снов *",
+        "* [CreatureNow.Name] suffers [Local.IntegerA] poison damage *": "* [CreatureNow.Name]: урон от яда [Local.IntegerA] *",
+        "*Attack as you see fit.*": "*Сражайся, как считаешь нужным.*",
+        "*Back away, I'll take 'em.*": "*Отойди, я с ними разберусь.*",
+        "*Go after the strongest one!*": "*Бей самого сильного!*",
+        "*Go after the weakest one!*": "*Бей самого слабого!*",
+        "*Use Dreamspell*": "*Используй чары снов*",
+        "-50": "-50",
+        "-500": "-500",
+        "3000": "3000",
+        "50": "50",
+        "500": "500",
+        "A Dreamer is with you!  The worst kind of mutant!": "С вами Сновидица! Худшая порода мутантов!",
+        "A Kyparrisian Guard was startled out of his sleep as we entered.  He picked up his sword and fumbled in his pack....": "Когда мы вошли, задремавший кипариссийский стражник вскочил. Он схватил меч и стал рыться в сумке…",
+        "A battle had taken place recently here.  It looked as though there were casualties all around.": "Недавно здесь был бой. Похоже, пало много бойцов.",
+        "A dozen arrows fling past your head and land with a thunk in the wall.": "Дюжина стрел проносится у вас над головой и с глухим стуком вонзается в стену.",
+        "A dozen or more horrible floating eyeballs glared at us.  They seemed to be coming from everywhere.": "На нас уставилась дюжина, а то и больше, ужасных летающих глаз. Казалось, они лезут отовсюду.",
+        "A familiar sounding voice spoke softly of leaving us for the undead.  It was the Bogan from the pub.": "Знакомый голос тихо говорил, что нас можно оставить нежити. Это был боган из трактира.",
+        "A few merchants are chatting. Most don't seem interested in conversation.": "Несколько торговцев болтают между собой. Говорить с вами большинство, похоже, не расположено.",
+        "A horrible floating eyeball glared at us....": "На нас уставился ужасный летающий глаз…",
+        "A local has spotted your group, and somewhat drunkenly, has singled out [CreatureA.Name] for abuse.  He seems to be intent on impressing his girlfriend.": "Местный житель заметил ваш отряд и спьяну решил задирать одного из вас: [CreatureA.Name]. Похоже, он хочет произвести впечатление на свою подружку.",
+        "A man with wild hair glared at our entrance and threatened to blast us with his wand. He was raving about mutants.": "Когда мы вошли, человек с растрёпанными волосами злобно уставился на нас и пригрозил палочкой. Он бредил о мутантах.",
+        "A red demonic dragon closed in on us.  I had heard that Eternals could command dragons, and now I was beginning to believe it.": "К нам приближался красный демонический дракон. Я слышал, что Вечные умеют повелевать драконами, и теперь начинал в это верить.",
+        "A rock-like panel in the wall suddenly slides aside, revealing a wide-mouthed tube.  It belches fires at [Local.TextA].": "Плита в стене, с виду каменная, вдруг отъезжает в сторону, и за ней открывается широкий раструб. Он изрыгает огонь. Цель: [Local.TextA].",
+        "A shambling group of earthen creatures rumbled in rage at our presense.": "Толпа земляных тварей заковыляла к нам и яростно заревела.",
+        "A terrifying-looking dragon mutant towered before us.": "Перед нами возвышался ужасный дракон-мутант.",
+        "A writhing mass of albascon snakes slithered toward us.  Normally, there was nothing to fear from these reptiles, but this gigantic mutant species was appallingly aggressive.": "К нам ползли сплетённые в клубок альбасконские змеи. Обычно бояться этих тварей незачем, но гигантские мутанты оказались чудовищно злобными.",
+        "Accept": "Согласиться",
+        "Accept the rose": "Принять розу",
+        "After a hug, you depart. Your friends have noticed this encounter, but even Brand manages to keep silent. For now.": "Обнявшись, вы расстаётесь. Друзья всё видели, но даже Дург умудряется промолчать. Пока что.",
+        "After the alarm, you hear footsteps coming down the hall...": "После сигнала тревоги в коридоре раздаются шаги…",
+        "All characters must live for this adventure to be considered successful.  If you cannot raise [CreatureA.Name] from the dead, you may wish to consider restoring a saved game.": "Приключение считается успешным, только если живы все персонажи. Если вы не можете воскресить того, кто погиб ([CreatureA.Name]), подумайте о том, чтобы загрузить сохранённую игру.",
+        "All enemies will have 50% health.": "У всех врагов будет 50 % здоровья.",
+        "All enemies will have 80% health.": "У всех врагов будет 80 % здоровья.",
+        "All enemies will have their abilities and health boosted a lot. You get a lot of bonus experience in combat.": "Способности и здоровье всех врагов будут намного выше. За бои вы получите намного больше опыта.",
+        "All enemies will have their abilities and health boosted. You get bonus experience in combat.": "Способности и здоровье всех врагов будут выше. За бои вы получите больше опыта.",
+        "All enemies will have their abilities and health slightly boosted. You get a bit of bonus experience in combat.": "Способности и здоровье всех врагов будут немного выше. За бои вы получите чуть больше опыта.",
+        "All, that is, except Lotharien, who is troubled by strange dreams.": "Все, кроме Лотариен: её мучают странные сны.",
+        "Almost 40 years ago, it is said that the Baron--just a nobleman then--found a rich vein of diamonds on Tosspot.  He was eccentric even then, for instead of building the usual sort of mine, he built his house as the mine entrance.": "Говорят, почти 40 лет назад барон, тогда ещё простой дворянин, нашёл на Тосспоте богатую алмазную жилу. Он и тогда был чудаком: вместо обычного рудника он построил дом, а вход в рудник сделал прямо из него.",
+        "Another grisly battle scene aftermath greeted us.": "Нас встретила ещё одна страшная картина: здесь тоже был бой.",
+        "Another scientist says, if we can handle the eternium mutant beasts of this damnable place, these cretins won't delay us long!": "Другой учёный говорит: «Если мы справляемся с этерниумными мутантами в этом треклятом месте, эти кретины нас надолго не задержат!»",
+        "Another scientists says, \"Flee while you can!\"": "Другой учёный говорит: «Бегите, пока можете!»",
+        "Anything else you'd like?": "Желаете что-нибудь ещё?",
+        "Are you fighting to subdue or kill?": "Вы хотите его усмирить или убить?",
+        "As I commit these words to paper, know that I am a giant, and I shall not disgrace the truth of things.  Lotharien was not known in those days. She was little more than 12 when her Skinchange began.  Being a Xal, disguise came naturally to her, but when the changeover completed a few years later, she knew it was a matter of time before discovery.": "Знайте: эти слова пишет великан, а значит, правды я не посрамлю. В те дни Лотариен никто не знал. Ей едва минуло 12, когда началась её Смена кожи. Она родом из Ксала, и притворяться ей было легко, но через несколько лет перемена завершилась, и она поняла: рано или поздно её раскроют.",
+        "As [CreatureNow.Name] touches the staff, a blue glow emanates from it, bouncing around to each of you. You fall to your knees, powerless.": "[CreatureNow.Name] касается посоха, и тот вспыхивает синим. Сияние перескакивает с одного из вас на другого. Вы бессильно падаете на колени.",
+        "As the dread wolf dies, its evil spirit billows out in clouds around its body.": "Жуткий волк умирает, и его злой дух клубами вырывается из тела.",
+        "As the level slides down, the lights of one engine dim.": "Рычаг идёт вниз, и огни одной из машин тускнеют.",
+        "As the ratbomber dies, it explodes!": "Крысолюд-бомбист погибает и взрывается!",
+        "As we drew closer, we saw that the smoke came a tower is the bay.": "Подойдя ближе, мы увидели, что дым идёт из башни в заливе.",
+        "As we move along the rocky cavern, the air grew hot and thick.": "Мы шли по каменистой пещере, и воздух становился всё жарче и гуще.",
+        "As we walked along the beach, I saw the puffs of smoke in the eastern sky.  It looked like a signal of some kind.": "Мы шли по берегу, и на востоке я увидел в небе клубы дыма. Похоже, кто-то подавал сигнал.",
+        "As you speak to Percival, the others drift a few feet away.  His manner is engaging, and he seems to be showing an interest in you.  A special interest.": "Пока вы говорите с Персивалем, остальные отходят на несколько шагов. Он очень мил и, похоже, проявляет к вам интерес. Особый интерес.",
+        "As you turn the delicate pages, they crumble to dust in your hands.": "Вы переворачиваете тонкие страницы, и они рассыпаются у вас в руках в пыль.",
+        "Ask about events at the Baron's estate.": "Спросить, что случилось в поместье барона",
+        "Ask about events at the Barons's house": "Спросить, что случилось в доме барона",
+        "Ask about furs": "Спросить о мехах",
+        "Ask about his business": "Спросить о его занятии",
+        "Ask about his clients": "Спросить о его клиентах",
+        "Ask about location of the Baron's mansion.": "Спросить, где дом барона",
+        "Ask about murders": "Спросить об убийстве",
+        "Ask about the Baron": "Спросить о бароне",
+        "Ask about the Baron's house": "Спросить о доме барона",
+        "Ask about the Jaffrans": "Спросить о джафранцах",
+        "Ask about the Kingsmen": "Спросить о королевских стражах",
+        "Ask about the Moreans": "Спросить о морейцах",
+        "Ask about the Murder": "Спросить об убийстве",
+        "Ask about the body.": "Спросить о теле",
+        "Ask about the horrors": "Спросить об ужасах",
+        "Ask about the kingsmen": "Спросить о королевских стражах",
+        "Ask about the mines": "Спросить о шахтах",
+        "Ask about the murders at the Baron's house.": "Спросить об убийстве в доме барона",
+        "Ask about the rumors": "Спросить о слухах",
+        "Ask about the son": "Спросить о сыне",
+        "Ask about the volcano": "Спросить о вулкане",
+        "Ask for a drink": "Попросить выпить",
+        "Ask him if he has a moment to talk.": "Спросить, есть ли у него минутка",
+        "Ask him to be clearer": "Попросить говорить яснее",
+        "Ask if Wormy wants to Buy or Sell anything.": "Спросить, не хочет ли Уорми что-нибудь купить или продать",
+        "Ask if he has anything to buy or sell.": "Спросить, чем он торгует.",
+        "Ask what he wants": "Спросить, чего он хочет",
+        "At one corner of Woodmaker's Row, we came to a small shop with may fascinating toys of wood and tin in the windows.\r\n\r\nEnter?": "На углу Столярного ряда нам попалась лавочка. В витринах стояло множество чудесных игрушек из дерева и жести.\r\n\r\nВойти?",
+        "At the bottom of the stair we found the bodies of several Morean barbarians.  The archway was mostly blocked with rubble.  It looked as though they tried to make this place their holdout.": "У подножия лестницы мы нашли тела нескольких морейских варваров. Проход был почти весь завален камнями. Похоже, здесь они пытались держать оборону.",
+        "At the end of th corridor, we found an imposing group of 6 iron golems awaiting us.  They were impassive, yet obviously awake and animated.": "В конце коридора нас ждали 6 внушительных железных големов. Они не шевелились, но явно не спали.",
+        "At the far end of this room, the floor was ripped apart and blasted. Stones both large and small were littered about the room.": "В дальнем конце комнаты пол был разворочен взрывом. Всюду валялись камни, большие и малые.",
+        "Attack as you see fit.": "Сражайся, как считаешь нужным.",
+        "Avoid the bears": "Обойти медведей",
+        "Awful business.  And those kingsmen are making it worse.  It's our jurisdiction, but do they care?  Feh!  They came in on the first ship after the news hit Jafra.  The Baron's wife was buried yesterday, but the kingsmen haven't found the Baron's or his son's bodies yet.": "Ужасное дело. А эти королевские стражи только всё портят. Это наша земля, но разве им есть дело? Тьфу! Приплыли первым же кораблём, как только весть дошла до Джафры. Жену барона вчера похоронили, а тел барона и его сына стражи до сих пор не нашли.",
+        "BH Pub": "«Кабанья голова»",
+        "Back away, I'll take 'em.": "Отойди, я с ними разберусь.",
+        "Back up to first floor": "На первый этаж",
+        "Baron": "Барон",
+        "Baron's 1st Floor": "Дом барона, первый этаж",
+        "Baron's House": "Дом барона",
+        "Because everyone knows that you have steel in your hand and fire in your blood, not like those accursed Zurs over there. You're not afraid of Kingsmen, so mayhap you won't fear... darker things.": "Все знают, что в руках у вас сталь, а в крови огонь, не то что у тех проклятых зуров. Вы не боитесь королевских стражей, так, может, не испугаетесь и… кое-чего потемнее.",
+        "Before you go, I'd like you to have a small gift.  He holds a tiny, perfect white rose.": "«Пока вы не ушли, примите небольшой подарок». В руке у него крошечная, безупречно белая роза.",
+        "Bertram is polishing glasses at the bar.": "Бертрам протирает стаканы за стойкой.",
+        "Bertram looks up as we enter.  We're not open for business yet, he told us, but we were welcome to stay for a few minutes.": "Когда мы вошли, Бертрам поднял голову. «Мы ещё не открылись», — сказал он, но разрешил посидеть несколько минут.",
+        "Bertram told us it happened soon after a dozen Moreans arrived.  We could draw our own conclusions, he said.": "Бертрам сказал, что это случилось вскоре после того, как приехала дюжина морейцев. Выводы, сказал он, делайте сами.",
+        "Boar's Head Pub": "«Кабанья голова»",
+        "Boar's Head Pub Front Door": "Парадная дверь",
+        "BookAndBead Front Door": "Парадная дверь",
+        "BookandBead": "«Книга и бусина»",
+        "Brutal": "Жестокая",
+        "But isn't raw eternium somewhat explosive?": "А разве неочищенный этерниум не взрывается?",
+        "Cave of Wonder": "Пещера чудес",
+        "Cave of Wonder (Below)": "Пещера чудес (внизу)",
+        "Cave of Wonder Down": "Вниз, в глубь пещеры",
+        "Character Control": "Персонаж действует сам",
+        "Choose a difficulty setting for this tome.": "Выберите сложность этого тома.",
+        "Clearly this was not the answer expected, but we could think of nothing else. Perhaps that in itself was the answer?": "Видимо, от нас ждали другого ответа, но больше на ум не шло ничего. Может, это и есть ответ?",
+        "Climb the rope?": "Подняться по верёвке?",
+        "Closed Stair Up": "Закрытая лестница наверх",
+        "Clothmakers": "Лавка суконщиков",
+        "Cutter looked us over.": "Каттер оглядел нас.",
+        "Cutter tells you to retrieve the holy sword from the Cave of Wonder.": "Каттер велит вам добыть святой меч из Пещеры чудес.",
+        "Dead bodies were everywhere.  Some scientists apparently had less luck holding off the mutants.": "Всюду лежали мёртвые тела. Похоже, некоторым учёным не удалось сдержать мутантов.",
+        "Dead bodies were everywhere. They were horribly maimed.  A dark force at word, indeed.": "Всюду лежали мёртвые тела, страшно изувеченные. Здесь явно поработала тёмная сила.",
+        "Decline": "Отказаться",
+        "Decline it": "Отказаться",
+        "Decline to investigate": "Отказаться",
+        "Descend the stairs?": "Спуститься по лестнице?",
+        "Do not pursue the quest": "Отказаться от задания",
+        "Do you feel the fear yet?  Will you scream as I snap your thin neck?": "Уже чувствуете страх? Закричите ли вы, когда я сверну вам тонкую шею?",
+        "Do you wish to try to mix the recipe mentioned in the scientist's note?": "Хотите попробовать приготовить смесь по рецепту из записки учёного?",
+        "Don't ask me for advice.  I figured burning that eternium would draw them away, but instead, those beasts overdosed on it!": "Не спрашивайте меня больше. Я думал, горящий этерниум их отвлечёт, а эти твари им обожрались!",
+        "Down Stairs": "Лестница вниз",
+        "Dreamturncount": "Dreamturncount",
+        "Dungeon Master:  As for the goal... that you must discover yourself. There's quite a lot of things going on.  The story, as told by Durge many years later, opens on a windjammer on the open sea, bound for the Land Beyond.": "Рассказчик: Что до цели… её вам предстоит открыть самим. Событий здесь хватает. История, которую много лет спустя записал Дург, начинается на паруснике в открытом море, на пути в Запредельную землю.",
+        "Dungeon Master: \"The Land Beyond\" is a tome for three 1st level characters. You'll be joined by two other characters, Durge and Lotharien, who can be controlled by you or the computer Dungeon Master (DM). All five characters must be alive at the end of the Tome for complete success.": "Рассказчик: «Запредельная земля» — том для трёх персонажей 1-го уровня. К вам присоединятся ещё двое, Дург и Лотариен. Управлять ими можете вы сами или компьютерный рассказчик. Для полного успеха к концу тома должны быть живы все пятеро.",
+        "Durge": "Дург",
+        "Durge paused and wiped grimy sweat from his face.  \"Lotharien, how do you stay so cool?\"": "Дург остановился и стёр с лица грязный пот. «Лотариен, и как тебе только не жарко?»",
+        "Durge turns to listen.": "Дург оборачивается и слушает.",
+        "Durge: I am Durge of Bit Isle.  I record the events of a journey, in my youth, with Lotharien Ruu and the companions.  Some of the events on that fateful trip are known to you all, but much has been concealed.  I was there and saw everything.": "Дург: Я Дург с Малого острова. Я записываю события одного путешествия моей юности, когда я шёл с Лотариен Руу и её спутниками. Кое-что о той роковой поездке знают все, но многое утаено. Я там был и видел всё.",
+        "Durth interrupts.  If you ever see him again, you'll have to beat me to him.": "Дург перебивает: «Если он попадётся, то сначала мне».",
+        "Durth laughed.  I'm not disappointed in not finding a lich.  I'd like to find a bit of treasure, though.  At this rate, we won't ever have a stronghold away from the kingsmen.": "Дург рассмеялся: «О личе я не жалею. А вот немного сокровищ найти бы не помешало. Такими темпами крепости вдали от королевских стражей нам не видать».",
+        "End Conversation": "Закончить разговор",
+        "Enter Sea Mage House": "Дом Морского мага",
+        "Enter the Pub?": "Войти в трактир?",
+        "Enter the dilapidated building?": "Войти в обветшалый дом?",
+        "Enter volcano cave?": "Войти в пещеру вулкана?",
+        "Entry 1:  The son still wants an alliance with us, but methinks he does it for riches.  Doesn't matter.  If we get the trade and not the Jafrans, I thank God for smiling upon my unworthy face.  A key is the Baron's refiner, which works but seems unstable.": "Запись 1: Сын по-прежнему хочет союза с нами, но, сдаётся мне, ради богатства. Не важно. Если торговля достанется нам, а не джафранцам, я возблагодарю Бога за улыбку, посланную моему недостойному лику. Главное здесь — очистительная машина барона: она работает, но, похоже, ненадёжна.",
+        "Entry 2 (continued):   We are cut off from above, and from the main group.  An army of the accursed mutants is pounding on their door and ours.  We have blocked the entrance with rubble, but is it enough?": "Запись 2 (продолжение): Мы отрезаны и от верха, и от главного отряда. Войско проклятых мутантов ломится в двери и к ним, и к нам. Мы завалили вход камнями, но хватит ли этого?",
+        "Entry 2:  The explosion of the Baron's device has thrown the mine into tumult.  The floor above is so crowded with the influx of eternium-seeking mutants that it is nigh impasable.  An unmitigated disaster.": "Запись 2: Взрыв машины барона всё перевернул в шахте. Этаж над нами так набит мутантами, которые сбежались на этерниум, что пройти почти невозможно. Полная катастрофа.",
+        "Entry 3:  The mutants are wearing us down, yet my sword sings with the joy of sending them to the Underworld.  They are brainless, save perhaps for the Kivex, who have a certain cunning about them.  All are caught in the ore-fever.": "Запись 3: Мутанты нас изматывают, но мой меч поёт от радости, отправляя их в преисподнюю. Они безмозглые, кроме разве что кивексов: те по-своему хитры. Всех их охватила рудная лихорадка.",
+        "Entry 4 (continued).  No doubt the explosion will soon bring the Jafrans, and if it it you who are reading this, know that Marduk the Ironfisted awaits you in the afterlife, sword in hand!": "Запись 4 (продолжение). Взрыв, без сомнения, скоро приведёт сюда джафранцев. Если это читаете вы, знайте: Мардук Железный Кулак ждёт вас на том свете с мечом в руке!",
+        "Entry 4.  Cannot hold out much longer.  Have spent the last arrow.  Have not been able to send a scout to see if the other group is holding out.": "Запись 4. Долго нам не продержаться. Последняя стрела выпущена. Послать разведчика и узнать, держится ли другой отряд, не удалось.",
+        "EntryPoint1": "Вход",
+        "EntryPoint2": "Вход 2",
+        "Eternal, eternal. Every manner of lowlife scum creature has broken into these labs, why not an eternal? Why do you care, walking around with a Fish! I had the means of controlling such a godling... to you, hah.  You would be the chicken, he the farmer.": "Вечный, вечный. В эти лаборатории вломились все подонки и твари, какие только есть, так почему бы и не вечный? А вам-то что, вы сами водитесь с Рыбой! У меня был способ подчинить такого божка… а вам-то, ха. Вы были бы цыплёнком, а он — фермером.",
+        "Even if you do decide that a few preset party members could help your tome, it isn't necessary to provide them with combat AI, as we have done. We just liked adding to that \"independent\" feeling in a turn-based game. But AI is never as good as a player, so we provide the takeover option.": "Но даже если вы решите, что несколько готовых персонажей тому не помешают, учить их сражаться самостоятельно, как сделали мы, необязательно. Нам просто понравилось, что в пошаговой игре они кажутся независимыми. Впрочем, компьютер никогда не сыграет так же хорошо, как человек, поэтому управление можно взять на себя.",
+        "Every member of the party suffers [Local.IntegerA] heat damage.": "Жар наносит каждому в партии [Local.IntegerA] урона.",
+        "Exit the menagerie?": "Выйти из зверинца?",
+        "Explain to him that you meant no harm.": "Объяснить, что вы не хотели ничего дурного",
+        "Failed Greed roll.  You rush in, bickering among yourselves about who is to get what.  Everyone reaches for a tantalizing bit of treasure....": "Проверка алчности не пройдена. Вы бросаетесь вперёд, споря, что кому достанется. Каждый тянется к соблазнительному сокровищу…",
+        "Failed Will roll.  Ah, I'm just checking (the DM smiles reassuringly).": "Проверка воли не пройдена. Ничего-ничего, это я просто так (рассказчик ободряюще улыбается).",
+        "Failed Will roll. Ah, I'm just checking (the DM smiles reassuringly).": "Проверка воли не пройдена. Ничего-ничего, это я просто так (рассказчик ободряюще улыбается).",
+        "Failed Will roll. Alas some rather odd-looking bears have surprised you, and they're quite hungry.": "Проверка не пройдена. Увы, вас застали врасплох какие-то странные медведи, и они очень голодны.",
+        "Failed Wrath roll. Incensed at the insult, you join the yokel in a duel.": "Проверка гнева не пройдена. Оскорбление приводит вас в ярость, и вы вступаете с деревенщиной в поединок.",
+        "Failed agility roll.": "Проверка ловкости не пройдена.",
+        "Failed.  [CreatureNow.Name] looks intently at one of the papers, but decides that it's gibberish.": "Неудача. [CreatureNow.Name] внимательно разглядывает одну из бумаг, но решает, что это чепуха.",
+        "Failed. You suffer 2d12 in damage from the impact.": "Неудача. От удара вы получаете 2d12 урона.",
+        "Far Stair Up": "Дальняя лестница наверх",
+        "Fight": "В бой",
+        "Find Holy Sword": "Найти святой меч",
+        "Firey elementals awaited us.": "Нас ждали огненные элементали.",
+        "Foul Play at the Baron Mansion": "Злодейство в доме барона",
+        "Friar Chance hands [CreatureNow.Name] a small golden amulet.": "Брат Чанс протягивает маленький золотой амулет. Его берёт [CreatureNow.Name].",
+        "Friar Chance was a shorter man with a thick mane of gray hair brush-cut over deep-set owlish eyes.": "Брат Чанс был невысок, с густой гривой седых волос, подстриженных ёжиком, и глубоко посаженными совиными глазами.",
+        "From the mask, you hear a voice shout out, \"Advance no further upon pain of death. There are 100 Kyparissian warriors and scientists in the rooms ahead of you!  Leave NOW!": "Из каменной маски кричит голос: «Ни шагу дальше под страхом смерти. В комнатах впереди 100 кипариссийских воинов и учёных! Уходите СЕЙЧАС ЖЕ!»",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a staff": "Прибавка +2 к попаданию и урону посохом за каждый уровень навыка",
+        "Giant Scorpions scuttled over in an attack formation.": "Гигантские скорпионы, выстроившись для атаки, побежали к нам.",
+        "Give Greetings": "Поздороваться",
+        "Give me the creator commentary.": "Хочу послушать автора.",
+        "Go after the strongest one!": "Бей самого сильного!",
+        "Go after the weakest one!": "Бей самого слабого!",
+        "Go down the stairs?": "Спуститься по лестнице?",
+        "Go down to the third level?": "Спуститься на третий уровень?",
+        "Go to the caves, and on the third level, you will find a treasure room.  I was a prisoner there, I should know.  There are 6 golems outside the room, but if you speak the password, they will not move!": "Идите в пещеры: на третьем уровне есть сокровищница. Я сидел там в плену, уж я-то знаю. Перед ней стоят 6 големов, но назовите пароль — и они не шелохнутся!",
+        "Go up the stairs?": "Подняться по лестнице?",
+        "Go up to level one?": "Подняться на первый уровень?",
+        "Go up to the main mansion level?": "Подняться в дом?",
+        "Greetings": "Здравствуйте",
+        "Guards come running down the hall to answer the alarm...": "На сигнал тревоги по коридору бегут стражники…",
+        "Guess I don't like these sailors after all.": "Кажется, эти моряки мне всё-таки не нравятся.",
+        "Hard": "Трудная",
+        "Harth": "Harth",
+        "Has the Eternal been summoned?": "Вечного уже призвали?",
+        "Have at you.": "Защищайтесь.",
+        "He falls in a heap at your feet, more from fear than the force of your blow.  He won't bother you any more.": "Он мешком падает к вашим ногам — скорее от страха, чем от удара. Больше он к вам не пристанет.",
+        "He has an alibi, the Moreans vouched that the Baron was working on the machine on the bottom level that whole day.  Silas, on the other hand, arrived late.": "У него есть алиби: морейцы подтвердили, что весь тот день барон возился с машиной на нижнем уровне. А вот Сайлас пришёл поздно.",
+        "He was a fine man, a better Tinker than me.  And the rumors of his mistreating his wife Isolde are unfounded.  He loved her, they formed an excellent partnership.": "Прекрасный человек, и мастер получше меня. А слухи, будто он дурно обходился с женой, — выдумки. Он любил Изольду, они отлично дополняли друг друга.",
+        "He will die by my sword. I swear it!": "Он падёт от моей руки. Клянусь!",
+        "He/She replies....": "Он отвечает…",
+        "Head": "Head",
+        "Here's one on the house. Role-players take note, please grab a beer from the fridge for \"RuneSword Immersion Technology.\"  (Minors should make do with the virtual version).": "Вот, за счёт заведения. Тем, кто любит вжиться в роль: возьмите пиво из холодильника, это наша «Технология погружения RuneSword». (Несовершеннолетним хватит и виртуального.)",
+        "Hmm. If we wanted to, we might be able put some raw eternium into the pit and put a torch to it. That might draw away some of these mutant beasts.": "Хм. Можно было бы бросить в яму неочищенный этерниум и поднести факел. Глядишь, часть этих мутантов это и отвлечёт.",
+        "Holy Sword": "Святой меч",
+        "Horrible floating eyeballs glared at us....": "На нас уставились ужасные летающие глаза…",
+        "How can we be sure of this?": "Почему мы должны вам верить?",
+        "How do we go further down?": "Как пройти дальше вниз?",
+        "However, considering your willingness to give, I shall give you a small token to help fend off any evil that may hinder your path.": "Однако за вашу щедрость я подарю вам безделицу: она поможет отогнать зло, которое встретится на вашем пути.",
+        "I am a dead woman, a Dreamer. No one will mourn.": "Я покойница, я Сновидица. Никто обо мне не заплачет.",
+        "I am a humble merchant by trade, dealing in the rare and unique items for well-heeled nobility.  Should you find such objects in your travels  (and forgive me if I seem presumptuous, but you DO look like an adventuresome group), I will pay well.": "Я скромный торговец, продаю редкие и необычные вещи состоятельной знати. Если в странствиях вам попадётся что-нибудь подобное (простите за дерзость, но вы ПОХОЖИ на искателей приключений), я хорошо заплачу.",
+        "I am hoping that they haven't summoned an Eternal yet. The great champions of the last age had a difficult enough time with them.": "Надеюсь, Вечного они ещё не призвали. Великим героям прошлой эпохи и то пришлось с ними нелегко.",
+        "I can see why the kingsmen didn't get very far with all these mutant creatures in the mines.  If it gets much worse, we're going to have to get help or find some way around them.": "Теперь понятно, почему королевские стражи недалеко ушли: в шахтах полно этих мутантов. Если станет ещё хуже, придётся искать помощь или какой-нибудь обход.",
+        "I do not understand this. Why is this place shifting us around so?": "Ничего не понимаю. Почему это место перебрасывает нас туда-сюда?",
+        "I don't mean to be rude, but you must really be a member to access this guild.  Good Day.": "Не хочу показаться грубым, но в эту гильдию пускают только своих. Всего доброго.",
+        "I don't think we should go any farther. It sounds like there's a hundred mutants in the room ahead!": "По-моему, дальше идти не стоит. Судя по звукам, в комнате впереди сотня мутантов!",
+        "I don't want to die here, but it seems like destiny.": "Я не хочу здесь умирать, но, похоже, это судьба.",
+        "I figure that they're behind the Lady Isolde's death.  I know they didn't arrive until afterwards, but you can bet that they're the masterminds.": "Думаю, за смертью леди Изольды стоят они. Знаю, приплыли они уже потом, но, поверьте, задумали всё это они.",
+        "I give up. You have won.": "Сдаюсь. Ваша взяла.",
+        "I have much to do right now, he said as he busied himself with shuffling papers.": "«Сейчас у меня много дел», — сказал он и зашуршал бумагами.",
+        "I like a challenge.": "Люблю трудные задачи.",
+        "I need a roll vs. your Strength": "Мне нужна ваша проверка силы",
+        "I need healing right now.": "Меня надо лечить, и немедленно.",
+        "I really believe Tul 'Shar could have chosen better.  You're nothing more than dragon food.": "Право, Тул'Шар мог бы выбрать и получше. Вы всего лишь корм для драконов.",
+        "I tear my eyes out to look upon your beautiful faces, truly! I am your humble slave and not fit to walk in your dust.": "Вырву себе глаза, чтобы смотреть на ваши прекрасные лица, воистину! Я ваш смиренный раб и недостоин ступать по вашим следам.",
+        "I think it's worth a try, perhaps.": "По-моему, попробовать стоит.",
+        "I told them that we were going up in two groups. We would take the Baron and Silas, and the Moreans would follow soon after.": "Я сказал им, что наверх мы пойдём двумя отрядами. Мы возьмём барона и Сайласа, а морейцы двинутся следом.",
+        "I was compelled to follow and protect her. So when she decided to sail to the Land Beyond, she knew she would have at least one companion on her insane journey. And now she had more, for the other adventurers on the ship decided to join us when asked. I told them that Lotherien was a Dreamer, but they didn't seem to mind. They were as crazy as her.": "Я не мог не пойти за ней, чтобы её защищать. Поэтому, решив плыть в Запредельную землю, она знала, что хотя бы один спутник в этой безумной поездке у неё будет. А теперь их стало больше: другие искатели приключений с нашего корабля согласились идти с нами. Я сказал им, что Лотариен — Сновидица, но их это, похоже, не смутило. Они были такие же сумасшедшие, как она.",
+        "I'd say we've got enough on Silas to put him away, but we'll check up on it.": "По-моему, этого хватит, чтобы упрятать Сайласа за решётку, но мы всё проверим.",
+        "I'll destroy the vile creature!": "Я уничтожу мерзкую тварь!",
+        "I'll grind him beneath my boot.": "Раздавлю его сапогом.",
+        "I'll stay back.": "Буду держаться позади.",
+        "I'm going to die.  This is it.": "Я умру. Вот и всё.",
+        "I'm hurt pretty bad, but I can still fight": "Мне крепко досталось, но сражаться я ещё могу",
+        "I'm not familiar with the politics involved.  I can tell you, however, that the Baron's son is not honorable, and may well have something to do with that mess.": "Я не разбираюсь в здешних раздорах. Но могу сказать, что сын барона — человек бесчестный и вполне может быть замешан в этой истории.",
+        "I'm not sure what has happened, though the Kingsmen are certainly interested.  Perhaps they have heard the rumor that the Baron's house is not built upon a diamond mine, as is popularly supposed.": "Не знаю, что там случилось, но королевские стражи явно заинтересовались. Возможно, до них дошёл слух, что дом барона стоит вовсе не на алмазном руднике, как принято думать.",
+        "I'm ready to fight.": "Я к бою готова.",
+        "I've heard tales about Kivex like these... they stay underground because they're supposedly sensitive to light.  If we could pull them out into the sunlight, it might weaken them.": "Мне рассказывали о таких кивексах… Говорят, они не выходят из-под земли, потому что боятся света. Вытащить бы их на солнце — может, они бы и ослабли.",
+        "If I die, I bestow a curse upon my killer!": "Если я умру, прокляну того, кто меня убьёт!",
+        "If you want to see a really nice sunset, or some enchanting scenery, consider going outside.  You know, in the real world.  In the game, if you use a little imagination with the dialog and combat, you'll have fun.  Dunno if you'll be immersed, though.": "Если хотите увидеть по-настоящему красивый закат или чарующий пейзаж, попробуйте выйти на улицу. Ну, знаете, в настоящий мир. А в игре, если добавить к разговорам и боям немного воображения, будет весело. Хотя насчёт погружения не поручусь.",
+        "Ignore him and move on": "Не обращать внимания и идти дальше",
+        "In a deep, raspy voice, the giant tells you to go away.": "Низким хриплым голосом великан велит вам убираться.",
+        "In the dream, Lotharien had asked why Tul 'Shar cared for the normals, when it was they who had slew him in the aftermath of his greatest victory.": "Во сне Лотариен спросила, почему Тул'Шару есть дело до обычных людей: ведь это они убили его сразу после величайшей из его побед.",
+        "In the hands of one with the Remove Traps skill, these tools give an excellent bonus.": "В руках того, кто владеет навыком «Снятие ловушек», эти инструменты дают отличную прибавку.",
+        "Incredibly, the fine stone wall was an illusion, no more solid than steam.": "Невероятно: прочная каменная стена оказалась иллюзией, не плотнее пара.",
+        "Indicate some interest in this quest": "Показать, что вам это интересно",
+        "Inquire about Baron's disappearance": "Расспросить об исчезновении барона",
+        "Inquire about what sorts of objects": "Узнать, какие вещи ему нужны",
+        "Inside the altar, we found several ice encrusted globes about the size of a small melon.": "Внутри алтаря мы нашли несколько обледенелых шаров размером с небольшую дыню.",
+        "Interlopers must die.": "Чужаки должны умереть.",
+        "Isn't it possible that the Baron did it?  I've heard that he wasn't always on the best of terms with Isolde.": "А не мог ли это сделать сам барон? Я слышал, они с Изольдой ладили не всегда.",
+        "It chills by bones to walk through this unnatural haze": "Мороз по коже, когда идёшь сквозь эту неестественную дымку",
+        "It has to be unusual.  My clients have enough gold to buy what they will, so the hard to obtain is precious.  The harder, the more valuable. For instance, I recently acquired an enchanted bathtub, of all things.": "Что-нибудь необычное. У моих клиентов хватает золота, чтобы купить что угодно, поэтому ценно то, что трудно достать. Чем труднее, тем дороже. Недавно, например, мне досталась, представьте себе, заколдованная ванна.",
+        "It is said that Kyparissians protect their treasures with such odd enchantments.  Perhaps we'll find something rare and wonderful in this area.  I myself am hoping for a steak and a decent wine.": "Говорят, кипариссийцы охраняют свои сокровища вот такими странными чарами. Может, найдём здесь что-нибудь редкое и чудесное. Лично я надеюсь на жаркое и приличное вино.",
+        "It is strange seeing this place before my eyes after seeing it in my dreams.": "Странно видеть это место наяву: раньше оно мне только снилось.",
+        "It looks as though the Kyparissians cannot control their new pets any longer.": "Похоже, кипариссийцы больше не справляются со своими питомцами.",
+        "It was even hotter at the bottom of the stair. We felt the pulsating thrum of large engines running.": "У подножия лестницы было ещё жарче. Чувствовалось, как гудят и пульсируют огромные машины.",
+        "It was of the ancients.  With a spoken command, it would quickly fill with warm, refreshing water with a hint of lilac scent.  It also drained upon command, and never needed cleaning.  Uninteresting to folks that often sleep under the stars, like you, but worth 4000 gold to a noblewoman in Jafra.": "Работа древних. По слову она быстро наполнялась тёплой, освежающей водой с лёгким запахом сирени. По слову же и опустошалась, а мыть её не было нужды. Тем, кто, как вы, часто спит под звёздами, это неинтересно, а одна знатная дама из Джафры отдала за неё 4000 золотых.",
+        "It's northeast of town, on the long street past the Mayor's house.  You cannot miss it.  The crime scene is being investigated by the kingsmen of Jafra.  The mayor doesn't like the kingsmen taking over the Baron's home, but what can he do?": "К северо-востоку от города, на длинной улице за домом бургомистра. Мимо не пройдёте. Убийством занимаются королевские стражи из Джафры. Бургомистру не нравится, что они хозяйничают в доме барона, но что он может сделать?",
+        "It's the usual secrecy from those thugs, but you can be sure that they don't give a damn about who murdered who on little Tosspot Isle.  There's something in those mines that interests Emperor Suthnic.": "От этих головорезов, как обычно, слова не добьёшься, но уж поверьте: им плевать, кто кого убил на маленьком острове Тосспот. В этих шахтах есть что-то такое, что нужно императору Сатнику.",
+        "Judging by the window display, this establishment specializes in printing press book reprints and glass jewelry.  Enter?": "Судя по витрине, здесь торгуют печатными книгами и стеклянными украшениями. Войти?",
+        "Just checking (the DM smiles).": "Это я просто так (рассказчик улыбается).",
+        "Keep the conversation on safe subjects, but remain friendly": "Говорить о пустяках, но по-дружески",
+        "Kids": "Детская",
+        "Kill the Dreadlord, a minor lich. With him dead, his army cannot serve as reinfocements in the South Wars.  Any riches in the caverns are your.": "Убейте Повелителя Ужаса, малого лича. Без него его войско не придёт на подмогу в Южных войнах. А все богатства пещер — ваши.",
+        "Kill the Lich": "Убить лича",
+        "Kill. This bastard has insulted me, and he will pay!": "Убить. Этот ублюдок оскорбил меня и заплатит!",
+        "Ladder Down": "Спуск вниз",
+        "Lady Isolde is murdered. The Baron and his son Silas are missing. The Kingsmen have, for unknown reasons, taken a special interest in the case and are 'investigating.' The Mayor of Tosspot has retained us to perform a real investigation.": "Леди Изольда убита. Барон и его сын Сайлас пропали. Королевские стражи почему-то проявляют к делу особый интерес и ведут «расследование». Бургомистр Тосспота нанял нас, чтобы мы провели настоящее.",
+        "Lantern (1 Lens)": "Фонарь (1 линза)",
+        "Lantern (2 Lens)": "Фонарь (2 линзы)",
+        "Lantern (3 Lens)": "Фонарь (3 линзы)",
+        "Large mutant ratmen swarmed us.": "Нас окружила стая крупных крысолюдов-мутантов.",
+        "Leave the adventure permanently?": "Закончить приключение навсегда?",
+        "Leave?": "Выйти?",
+        "Leaves of the OverMind\r\nAmulet of Warding\r\nUnstable Eternium Crystal\r\nEverfire Lavarock (large)\r\nBubbling Acidwash Potion\r\n\r\nAssemble in the pods below": "Листья сверхразума\r\nОхранный амулет\r\nНестабильный кристалл этерниума\r\nЛавовый камень вечного огня (большой)\r\nБурлящее едкое зелье\r\n\r\nСобрать в чанах внизу",
+        "Left click to go somewhere. Some buildings can be entered by clicking in front of them (these usually have a small sign in front).Right click to bring up the menu for the selected character.": "Щёлкните левой кнопкой, чтобы пойти в нужное место. В некоторые дома можно войти, щёлкнув перед ними (обычно там стоит маленькая вывеска). Правая кнопка открывает меню выбранного персонажа.",
+        "Lens": "Lens",
+        "Located somewhere in the Cave of Wonders is this magic item.  The thieve's guild wants you to bring it back to them.": "Этот волшебный меч лежит где-то в Пещере чудес. Гильдия воров хочет, чтобы вы принесли его ей.",
+        "Lotharien Ruu": "Лотариен Руу",
+        "Lotharien concentrates.": "Лотариен сосредоточивается.",
+        "Lotharien falls as though she's dead": "Лотариен падает как мёртвая",
+        "Lotharien feels violently ill": "Лотариен становится очень плохо",
+        "Lotharien grinned.  \"By thinking about a hot bath and a cool drink in the Inn of the Seven Lions.\"": "Лотариен усмехнулась. «Я думаю о горячей ванне и холодном питье на постоялом дворе Семи Львов».",
+        "Lotharien had a strange dream about Tul 'Shar, who warned her of an unspeakable menace": "Лотариен приснился странный сон: Тул'Шар предупредил её о неописуемой угрозе",
+        "Lotharien is disoriented": "Лотариен плохо понимает, где она",
+        "Lotharien is unconcious": "Лотариен без сознания",
+        "Lotharien mentions that using her Dreamspell ability over 5 times in one day brings bad consequences.  Even normal use of the ability is painful.": "Лотариен говорит, что прибегать к чарам снов больше 5 раз в день опасно. Даже в меру они причиняют боль.",
+        "Lotharien nods, then readies herself for the pain...": "Лотариен кивает и готовится к боли…",
+        "Lotharien slowly crumples to the ground": "Лотариен медленно оседает на землю",
+        "Lotharien staggers for a moment in pain": "Лотариен на миг шатается от боли",
+        "Lotharien swoons...": "У Лотариен кружится голова…",
+        "Lotharien told us that Tul 'Shar, the Dreamer, had appeared in her dream again. He said that the Eternals would win the coming war if they struck quickly enough. It was critical that the Eternals should not be summoned into our lands by the Kyparissians. This time, they would slaughter the normals for certain, for there were few Dreamers to protect them.": "Лотариен рассказала, что Сновидец Тул'Шар снова явился ей во сне. Он сказал, что Вечные выиграют грядущую войну, если ударят достаточно быстро. Нельзя, чтобы кипариссийцы призвали их в наши земли. На этот раз они наверняка перебьют обычных людей: Сновидцев, способных их защитить, осталось мало.",
+        "Lotharien told us that Tul 'Shar, the Dreamer, had appeared in her dream again. He said that the Orb of Passage would enable us to get into the Kyparissian mines beneath the volcano. He said that it could be found in the Cave of Wonder, in the midst of the forest.": "Лотариен рассказала, что Сновидец Тул'Шар снова явился ей во сне. Он сказал, что Сфера прохода откроет нам путь в кипариссийские шахты под вулканом. Искать её надо в Пещере чудес, посреди леса.",
+        "Lotharien told us that Tul 'Shar, the Dreamer, had appeared in her dream again. He said that the Orb of Passage would enable us to get into the Kyparissian mines beneath the volcano. He said their experiment had already gone very wrong, and we will find the task very difficult.'": "Лотариен рассказала, что Сновидец Тул'Шар снова явился ей во сне. Он сказал, что Сфера прохода откроет нам путь в кипариссийские шахты под вулканом. Ещё он сказал, что их опыт уже пошёл прахом и нам придётся очень нелегко.",
+        "Lotharien told us that Tul 'Shar, the Dreamer, had appeared in her dream again. She laughed, recalling that Tul 'Shar told her he was going to figure out a way to haunt his former wife ('I'm dead, so least I'm not married to the backstabber any longer.') and Fulk the Black. He said he would have to be avenged somehow.": "Лотариен рассказала, что Сновидец Тул'Шар снова явился ей во сне. Она со смехом вспоминала, как он грозился найти способ пугать призраком свою бывшую жену («Я мёртв, так что хотя бы не женат больше на этой предательнице») и Фулька Чёрного. Он сказал, что должен как-то отомстить.",
+        "Lotharien told us that Tul 'Shar, the Dreamer, spoke in her dreams that night. The great warrior told her that the Eternals would break through to our plane of existence soon, in the caverns beneath the volcano of Tosspot Isle. The Kyparissian scientists were conducting one of their infernal experiments with the great stores of Eternium down there.": "Лотариен рассказала, что той ночью во сне с ней говорил Сновидец Тул'Шар. Великий воин сказал ей, что Вечные скоро прорвутся в наш мир — в пещерах под вулканом острова Тосспот. Там, среди огромных запасов этерниума, кипариссийские учёные ставят один из своих дьявольских опытов.",
+        "Lotharien's dreamspell ability is for combat situations.": "Чары снов Лотариен годятся только для боя.",
+        "Main Entrance": "Главный вход",
+        "Many Dreamers have turned their backs on normals, said Tul 'Shar. He shook his head and said that it was never as simple as that, that there were dark hearts to be found in Dreamer and normal alike. Only these Eternals are completely foul, he told her, because they lack souls.": "Многие Сновидцы отвернулись от обычных людей, ответил Тул'Шар. Он покачал головой и сказал, что всё не так просто: чёрные сердца бывают и у Сновидцев, и у обычных людей. Только Вечные гнусны насквозь, сказал он ей, потому что у них нет души.",
+        "Many kivex were waiting for us, eager to see us fall.  They were in a frenzy of eternium lust.": "Нас поджидало множество кивексов: им не терпелось увидеть нашу гибель. Жажда этерниума довела их до исступления.",
+        "May my tongue cleave to the root for speaking with your eminence, but if you know who the killer is, he said, nodding at the Baron and his son, we can dispense justice right here.": "«Да прилипнет мой язык к гортани за то, что я говорю с вашей милостью, но если вы знаете, кто убийца, — сказал он, кивая на барона и его сына, — мы свершим правосудие прямо здесь».",
+        "Mayor's": "Дом бургомистра",
+        "Mayor's Home": "Дом бургомистра",
+        "Menagerie": "Зверинец",
+        "Menagerie2": "Зверинец, уровень 2",
+        "Menagerie3": "Зверинец, уровень 3",
+        "Merchants": "Торговцы",
+        "Mild": "Лёгкая",
+        "Modified roll against your Greed [CreatureA.Name].  You need a [Local.IntegerB] or more.": "[CreatureA.Name] проходит проверку алчности: нужно [Local.IntegerB] или больше.",
+        "Multiple target effect...": "Воздействие на несколько целей…",
+        "My death curse is ready.  Should I fall, you all will be plagued with heart rot.": "Моё предсмертное проклятие готово. Если я паду, всех вас поразит гниль сердца.",
+        "My eyes hurt at your magnificence.": "Ваше великолепие слепит мне глаза.",
+        "My father's people have been warring with the damnable skeletons, and other forms of the lowly undead. You can help our cause, and be much the richer! Magic weapons, spellbooks, and gold shall be yours!  The caves are south of Tosspot, near the coast.": "Народ моего отца воюет с проклятыми скелетами и прочей гнусной нежитью. Помогите нам — и разбогатеете! Волшебное оружие, книги заклинаний, золото — всё ваше! Пещеры к югу от Тосспота, у самого берега.",
+        "Nasty": "Беспощадная",
+        "Naturally, it was up to us to stop this. This ghost of Tul 'Shar, or whatever he was, didn't bother to tell us how to accomplish this. A spirit of a giant would have had more sense.": "Разумеется, остановить их предстояло нам. Призрак Тул'Шара, или кто он там был, не потрудился объяснить как. У духа великана нашлось бы больше здравого смысла.",
+        "Need a Will roll from [CreatureNow.Name]": "[CreatureNow.Name] проходит проверку воли",
+        "Need a Will roll from [Local.TextA]": "[Local.TextA] проходит проверку воли",
+        "No": "Нет",
+        "No one listens to giants, Durge.": "Великанов никто не слушает, Дург.",
+        "No, we'll try later": "Нет, попробуем позже",
+        "Normal": "Обычная",
+        "Normal should provide a worthy challenge.": "Обычная сложность — достойное испытание.",
+        "Nuros Stairs": "Лестница Нуроса",
+        "Of course, some creators may care more about the dungeon delving adventure aspect than story, and many players appreciate being able to assemble their own party.  In those situations, there's no reason to provide any preset characters.": "Конечно, некоторым авторам походы по подземельям важнее истории, а многим игрокам нравится собирать партию самим. Тогда готовые персонажи ни к чему.",
+        "Of its own accord, the iceblade whips around and slices the neck of [CreatureNow.Name]!": "[CreatureNow.Name] вскрикивает: ледяной клинок сам собой изворачивается и режет хозяину шею!",
+        "Offer to investigate the murder": "Предложить расследовать убийство",
+        "Oh, that was Silas's idea, though Ischolde didn't like it.  But if my refiner can be perfected, there's no doubt that we can sell to the Moreans for a much higher price.": "О, это придумал Сайлас, хотя Изольде это не нравилось. Но если довести мою очистительную машину до ума, морейцам, без сомнения, можно продавать гораздо дороже.",
+        "Okay, let's pretend you never chose to touch the staff.  It would make a horrible ending because you'd all die.  If you beat the Eternal -- at this, the DM smiles -- I'll just reduce the final skill award a little bit.  Now let's fight.": "Ладно, давайте притворимся, что посоха вы не касались. Иначе конец вышел бы ужасный: вы бы все погибли. Если победите Вечного — тут рассказчик улыбается, — я просто немного урежу последнюю награду. А теперь к бою.",
+        "On Woodmaker's row, we saw many fine carvings displayed in the shop windows.": "В Столярном ряду в витринах красовалось множество тонкой резьбы по дереву.",
+        "On one wall, we saw the carved stone head of a gremlin carved in the wall.": "На одной из стен мы увидели вырезанную из камня голову гремлина.",
+        "One of the kingsmen began to mutter darkly about the needs of sorcerers, but he was quickly silenced by his companions.": "Один из стражей мрачно забормотал о том, чего хотят колдуны, но товарищи быстро его оборвали.",
+        "One of the scientists points to Lotharien and says, \"There's a Dreamer to experiment on!  No one has ever dissected one!\"": "Один из учёных показывает на Лотариен и говорит: «Вот Сновидица для опытов! Ещё никто ни одной не вскрывал!»",
+        "Out from the corner leaped a towering column of living fire!": "Из-за угла взметнулся исполинский столб живого огня!",
+        "Perceptive Percival seems to understand your intent. His tone becomes business-like.  After a few moments, you drift away.": "Проницательный Персиваль, похоже, понимает, к чему вы клоните. Тон его становится деловым. Через несколько минут вы отходите.",
+        "Percival bids you a polite farewell.": "Персиваль вежливо с вами прощается.",
+        "Percival chatters on for a bit, then excuses himself.": "Персиваль ещё немного болтает, а потом откланивается.",
+        "Percival is obviously disappointed, but still has a slight smile.   He gives you a brief hug, and tells you to return safely.  \"We'll meet again, perhaps,\" he says.": "Персиваль явно разочарован, но всё же слегка улыбается. Он быстро обнимает вас и просит беречь себя. «Может, ещё встретимся», — говорит он.",
+        "Percival smiles. I'll put the rose into this amulet. Please wear it around your neck when you're in danger.  I suppose that means wear it always. It may help.": "Персиваль улыбается. «Я вложу розу в этот амулет. Носите его на шее, когда вам грозит опасность. То есть, наверное, всегда. Может, он вам поможет».",
+        "Percival tips his hat as you approach": "Когда вы подходите, Персиваль приподнимает шляпу",
+        "Perhaps if you bow down I will show mercy.  No, I suppose I will not.  Ha!": "Может, я и смилуюсь, если вы склонитесь предо мной. Хотя нет, вряд ли. Ха!",
+        "Piles of straw lined the center of the room. Boxes, crates and barrels sat against the wall.": "Посреди комнаты лежали груды соломы. Вдоль стен стояли коробки, ящики и бочки.",
+        "Place [Local.TextA] in the indentation": "Вложить в углубление: [Local.TextA]",
+        "Player Control": "Управляет игрок",
+        "Please, I'm busy": "Прошу вас, я занят",
+        "Poor Isolde! She had been stabbed six times. Her body had been covered with fresh dirt, and we wouldn't have found it had it not been for the explosion.": "Бедная Изольда! Её ударили ножом шесть раз. Тело засыпали свежей землёй, и мы бы его не нашли, если бы не взрыв.",
+        "Prevent the Eternals from appearing": "Не допустить прихода Вечных",
+        "Provides 30% protection from cold-based attacks.": "Даёт 30 % защиты от холода.",
+        "Pull lever down": "Опустить рычаг",
+        "Pull them out into the sunlight?  May as well ask for a fifth moon.  Me, I thing they're sensitive to a a well-shot arrow.": "Вытащить на солнце? Проси уж сразу пятую луну. А по-моему, они боятся меткой стрелы.",
+        "Punch him in the face. Perhaps he'll learn a little respect.": "Дать ему в зубы. Может, научится хоть какому-то уважению.",
+        "Refuse his offer": "Отказаться от его предложения",
+        "Report on your findings": "Рассказать о находках",
+        "Return the interest": "Ответить взаимностью",
+        "Roll against your Will [CreatureA.Name]": "[CreatureA.Name] проходит проверку воли",
+        "Ruland is speaking excitedly about furs to Beatrix": "Руланд увлечённо рассказывает Беатрикс о мехах",
+        "RuneSword Immersion Technology? (TM)": "Технология погружения RuneSword? (TM)",
+        "Sand Devils": "Песчаные дьяволы",
+        "Sand Devils I": "Песчаные дьяволы I",
+        "Sand Devils II": "Песчаные дьяволы II",
+        "Sand Devils III": "Песчаные дьяволы III",
+        "Sand Devils IV": "Песчаные дьяволы IV",
+        "Sand Devils V": "Песчаные дьяволы V",
+        "Sand Devils VI": "Песчаные дьяволы VI",
+        "Sea Mage": "Морской маг",
+        "Sea Mage (Basement)": "Подвал Морского мага",
+        "Several Giant Scorpion scuttled over in an attack formation.": "Несколько гигантских скорпионов, выстроившись для атаки, побежали к нам.",
+        "Several Kingsmen guards walked by, and one took a close look at Lotharien.": "Мимо прошли несколько королевских стражей, и один внимательно посмотрел на Лотариен.",
+        "Several Kyparissian scientists advanced on us angrily.": "К нам сердито двинулись несколько кипариссийских учёных.",
+        "Several Kyparissian scientists were working in a makeshift lab.": "Несколько кипариссийских учёных работали в наспех устроенной лаборатории.",
+        "Several Kyparissians were still trying to prevent us from reaching the Eternal.  I wondered what they thought the Eternal would do to them once he broke free?": "Несколько кипариссийцев всё ещё пытались не пустить нас к Вечному. Интересно, что, по их мнению, сделал бы с ними Вечный, вырвись он на свободу?",
+        "Several dread wolves were marauding through the corridor.": "По коридору рыскали жуткие волки.",
+        "She asked if we should tell them about the murder of the Baron's wife. After all, she said, they think we're here on a simple rescue mission.": "Она спросила, не сказать ли им об убийстве жены барона. Ведь они, сказала она, думают, что мы просто пришли их спасать.",
+        "She had her cape on, and wore elegant gloves, as always.  You could catch only the occasional glimpse of bare skin.  It was a coffee-colored tint today. An excellent disguise. The Gaulian sailors didn't detect anything amiss. But the storm would soon end our good spirits.": "Как всегда, на ней были плащ и изящные перчатки. Кожу удавалось увидеть лишь мельком: сегодня она была кофейного цвета. Отличная маскировка. Галльские моряки ничего не заподозрили. Но скоро шторм положит конец нашему веселью.",
+        "She turns to listen.": "Она оборачивается и слушает.",
+        "Show no interest whatsoever, and disengage as soon as possible": "Не проявлять никакого интереса и поскорее закончить разговор",
+        "Silas": "Сайлас",
+        "Silas is led away in chains.  The Baron, shaken, sits down with a cup of hot tea.": "Сайласа уводят в цепях. Потрясённый барон садится и берёт чашку горячего чая.",
+        "Silas looked shaken.  He looked about wildly.  It wasn't me!  That was my  mother!": "Потрясённый Сайлас дико огляделся. «Это не я! Это же моя мать!»",
+        "Single target effect...": "Воздействие на одну цель…",
+        "Sir Brand": "Сэр Бранд",
+        "Smile and say goodbye.": "Улыбнуться и попрощаться",
+        "So be it. As they advance, you notice that these aren't ordinary bears.": "Будь по-вашему. Когда они приближаются, вы замечаете, что это не простые медведи.",
+        "Some especially large and intense fire elementals attacked...": "На нас напали особенно крупные и жаркие огненные элементали…",
+        "Some fire elementals and their masters attacked.": "На нас напали огненные элементали со своими хозяевами.",
+        "Some fire elementals attacked in a mad frenzy...": "На нас в бешеной ярости напали огненные элементали…",
+        "Some say the Baron's son Silas is behind this, but it's hard to believe the lad would be involved in his mother's death, isn't it?  Silas is barely of age, but he's been keenly involved in the family mining business since it began here.": "Поговаривают, что за этим стоит Сайлас, сын барона, но трудно поверить, что мальчик замешан в смерти собственной матери, верно? Сайлас едва достиг совершеннолетия, но семейным рудником увлечён с самого начала.",
+        "Spare me, and why didn't you let me opt out on the first dialog?": "Пощадите. И почему нельзя было отказаться ещё в первом окне?",
+        "Stairs Down": "Лестница вниз",
+        "Stairs Up": "Лестница наверх",
+        "Stay and fight": "Остаться и сражаться",
+        "Steamy vapors were wafting over us.  Everyone was sweating profusely.": "Нас обдавало горячим паром. Все обливались потом.",
+        "Strange family. Lady Isolde had the head for business, the good Baron was a tinker at heart.  Hard to figure how rich folks behave.  Their boy Silas had political ambitions.  I'm surprised that the boy hadn't already left little Tosspot.": "Странная семья. У леди Изольды была деловая хватка, а добрый барон в душе — мастеровой. Поди пойми этих богачей. Их сын Сайлас метил в политику. Удивительно, что парень до сих пор не уехал с нашего маленького Тосспота.",
+        "Strange place, this Kyparissian laboratory. Mineshaft is closer to the mark, I think. In my Xal homeland, we have our labs as well, but they are nothing like this hell.": "Странное место эта кипариссийская лаборатория. Больше похоже на шахту. У меня на родине, в Ксале, тоже есть лаборатории, но на этот ад они совсем не похожи.",
+        "Subdue. He won't do this again!": "Усмирить. Больше он так не сделает!",
+        "Success.  [CreatureNow.Name] notices an old, almost illegible paper that nonetheless clearly shows a diagram of an illusionary wall mechanism.": "Успех. [CreatureNow.Name] замечает старую, почти неразборчивую бумагу. И всё же на ней ясно виден чертёж устройства иллюзорной стены.",
+        "Successful Greed roll.  You perceive that this treasure is an illusion, and that some sort of nasty magical effect will occur if you attempt to take anything.  This magic cannot be dispelled.": "Проверка алчности пройдена. Вы понимаете, что эти сокровища — иллюзия и стоит что-нибудь взять, как сработает какое-то скверное волшебство. Рассеять эти чары нельзя.",
+        "Successful Will roll.  You notice that the kingsmen are exceedingly edgy, but there are tales of kingsmen going beserk when told to settle down.  If you must engage them, you know not to refer to their emotional state.": "Проверка воли пройдена. Вы замечаете, что королевские стражи крайне взвинчены, а о них рассказывают, что от просьбы успокоиться они впадают в бешенство. Если придётся иметь с ними дело, о нервах лучше не упоминать.",
+        "Successful Will roll.  You notice that the room to the south has quite a lot of debris in it, and the glint of something momentarily catches your eye.": "Проверка воли пройдена. Вы замечаете, что в комнате к югу полно обломков и среди них на миг что-то блеснуло.",
+        "Successful Will roll.  You notice that, almost buried in the rubble, a crystal shard about the size of your hand.": "Проверка воли пройдена. Среди обломков вы замечаете кристалл размером с ладонь.",
+        "Successful Will roll. You hear the rustling of large animals in the brush, and deduce that some desperate bears are quite hungry.": "Проверка пройдена. В кустах возятся крупные звери. Вы догадываетесь, что это отчаявшиеся и очень голодные медведи.",
+        "Successful Will roll. You see that the liquid in the hole is inflamintiam, which will blaze up if a torch is put to it.": "Проверка воли пройдена. Вы видите, что в яме инфламинтий: стоит поднести к нему факел, и он вспыхнет.",
+        "Successful Wrath roll.  The man is drunk and unsteady.  Sober, he would probably be mindful of his manners around well-armed adventurers.": "Проверка гнева пройдена. Человек пьян и едва стоит на ногах. Трезвым он, пожалуй, вёл бы себя повежливее с хорошо вооружёнными искателями приключений.",
+        "Successful roll.  You notice that some sections of the hallway walls to the east are actually iron plates with rocks affixed to them.  They could be sliding panels of some kind.": "Проверка пройдена. Вы замечаете, что часть стен коридора к востоку — на самом деле железные плиты с прикреплёнными камнями. Возможно, они сдвигаются.",
+        "Successful roll.  You notice that the guard barracks to the north seem barren and uninteresting. You could safely ignore them and avoid a fight.": "Проверка пройдена. Вы замечаете, что казарма к северу, похоже, пуста и неинтересна. Её можно спокойно обойти и избежать боя.",
+        "Such kindness will reap great rewards in the world to come. I cannot accept your offer.": "Такая доброта щедро вознаградится в мире ином. Но я не могу принять ваш дар.",
+        "Summons an evil Swamp Creature": "Призывает злую болотную тварь",
+        "Take the Staff of the Eternals": "Взять Посох Вечного",
+        "Take the stairs down?": "Спуститься по лестнице?",
+        "Tell him to stand back.": "Велеть ему отойти",
+        "Tell him you know the password": "Сказать, что вы знаете пароль",
+        "Tell me more about the bathtub": "Расспросить о ванне",
+        "Tell the mayor that you will investigate the murder": "Сказать бургомистру, что вы расследуете убийство",
+        "Tell them about the murders.": "Рассказать им об убийстве.",
+        "Temple of Tutor": "Храм Наставника",
+        "Temple of the Filled Chalice": "Храм Полной Чаши",
+        "Thank you so much.": "Большое вам спасибо.",
+        "That Bogan must have been lying about the lich.  This place is for lower-order undead, not the revenant of a great spellcaster.": "Видно, боган солгал про лича. Это место для мелкой нежити, а не для восставшего из мёртвых великого чародея.",
+        "The Baron crumpled to the ground in grief. Son Silas shook his head. The Baron shouts, \"Who... who could have done this?\"": "Сражённый горем барон рухнул на землю. Его сын Сайлас покачал головой. «Кто… кто мог это сделать?» — вскричал барон.",
+        "The Baron is full of anger and sorrow.": "Барон полон гнева и скорби.",
+        "The Baron, his son Silas, and the Moreans are babbling excitedly among themselves.": "Барон, его сын Сайлас и морейцы взволнованно галдят между собой.",
+        "The Bogan led us to into this place.  It's his fault.": "Это боган завёл нас сюда. Это он виноват.",
+        "The Dark Cleric begins chanting...": "Тёмный клирик заводит песнопение…",
+        "The Demonic Dragon wrests the [Local.TextA] from [Local.TextB] and crushes it!": "[Local.TextB] теряет оружие: демонический дракон вырывает и ломает его ([Local.TextA])!",
+        "The Docks": "Пристань",
+        "The Earth Elemental punches with is rock fist.": "Земляной элементаль бьёт каменным кулаком.",
+        "The Eternal chuckles and says, \"I think I shall keep you in miniature, in my enchanted crystal globe.  You will stay there forever, like bugs trapped in amber.\"": "Вечный усмехается: «Пожалуй, я оставлю вас себе, маленькими, в моём волшебном хрустальном шаре. Вы останетесь там навсегда, как мушки в янтаре».",
+        "The Eternal laughed at us.  You're mere gnat to one such as I, he said.": "Вечный рассмеялся. «Для такого, как я, вы просто мошки», — сказал он.",
+        "The Eternal smiles benignly at you.  \"I can see that you're intelligent enough to avoid confict.  I will give you a powerful artifact, the Staff of the Eternal, if you walk away.\"": "Вечный благосклонно улыбается вам. «Вижу, вам хватает ума избегать ссоры. Если вы уйдёте, я дам вам могучую реликвию — Посох Вечного».",
+        "The Eternal staggers and nearly slumps to the floor. At the last instant, he gestures to his pet dragon, and a reddish glow passes from the Eternal to the dragon.": "Вечный шатается и чуть не падает. В последний миг он указывает на своего дракона, и красноватое сияние переходит от Вечного к дракону.",
+        "The Eternal suddenly casts a stun spell!": "Вечный внезапно накладывает оглушающее заклинание!",
+        "The Eye of Nuros glows greenish-blue for a moment, seeming to grow stronger....": "Око Нуроса на миг вспыхивает зеленовато-синим и словно набирается сил…",
+        "The Gold Dragon shrieks in pain, suffering [Local.IntegerA] damage. Somehow, the Eternal is still alive.": "Золотой дракон визжит от боли и получает [Local.IntegerA] урона. А Вечный каким-то образом всё ещё жив.",
+        "The Half-Bogan exits the pub, satisfied.": "Довольный полубоган выходит из паба.",
+        "The Island": "Остров",
+        "The Kingsman Leader doesn't notice anything unusual, and moves on.": "Командир королевских стражей не замечает ничего необычного и идёт дальше.",
+        "The Kingsman Leader shouts \"A Fish!  Her slimy white head is worth 25,000 gold pieces, so hack it off, boys!\"": "Командир королевских стражей кричит: «Рыба! За её склизкую белую башку дают 25000 золотых, рубите её, ребята!»",
+        "The Kingsman leader of the patrol must make a modified Will roll to see through Lotharien's disguise.  A 5 or less is a success.": "Командир дозора проходит проверку воли: разглядит ли он, кто такая Лотариен? Нужно 5 или меньше.",
+        "The Kingsmen guards look at you with sullen expressions, weapons ready. Their leader steps up.": "Королевские стражи мрачно смотрят на вас, держа оружие наготове. Вперёд выходит их командир.",
+        "The Kivex came on at us, sure that we would fall this time.": "Кивексы шли на нас, уверенные, что уж теперь-то мы падём.",
+        "The Land Beyond": "Запредельная земля",
+        "The Land Beyond is the Tome 1 of the Eternia world series.  Up to 3 of your characters can join Durge the giant and Lotharien Ruu the Dreamer in an epic quest.\r\n\r\nVersion 2.0\r\n\r\nBy Adam and Dan": "«Запредельная земля» — первый том серии о мире Этерния. До трёх ваших персонажей отправятся в великий поход вместе с великаном Дургом и Сновидицей Лотариен Руу.\r\n\r\nВерсия 2.0\r\n\r\nАвторы: Адам и Дэн",
+        "The Lens snaps into place on the Lantern.": "Линза со щелчком встаёт на место в фонаре.",
+        "The Mayor listened intently as we explained about how Silas intended to use the Baron's new refiner to sell Eternium to Morea.  He already knew that Isolde wouldn't have approved of trading with barbarians.": "Бургомистр внимательно слушал, пока мы рассказывали, как Сайлас собирался с помощью новой очистительной машины барона продавать этерниум в Морею. Он и так знал, что Изольда не одобрила бы торговлю с варварами.",
+        "The Mayor was going about the town's business. He looked up as we approached.": "Бургомистр занимался городскими делами. Когда мы подошли, он поднял голову.",
+        "The Mayor was pleased that we had solved the Baron's murder, and chatted amiably about it for a while.": "Бургомистр был доволен, что мы раскрыли убийство в доме барона, и ещё долго добродушно о нём болтал.",
+        "The Orungo swings its fist": "Орунго бьёт кулаком",
+        "The Temple": "Храм",
+        "The Toymaker stopped fixing a doll as we approached.": "Когда мы подошли, игрушечник отложил куклу, которую чинил.",
+        "The Urgoleths were waiting for us, their unthinking murderous rage was all too apparent.": "Урготеты поджидали нас. Их бездумная жажда крови была слишком очевидна.",
+        "The Wraith gestures and snarls, \"I need some swords to dispose of you!\"": "«Мне нужны мечи, чтобы избавиться от вас!» — рычит призрак и взмахивает рукой.",
+        "The [CreatureNow.Name] shrieks in pain, overdosing on the eternium in the air.": "[CreatureNow.Name] визжит от боли: в воздухе слишком много этерниума.",
+        "The [Local.TextA] does not fit.": "[Local.TextA] не подходит.",
+        "The armor merchant turned to us and smiled. \"Anything I can help you with?\"": "Торговец доспехами повернулся к нам и улыбнулся. «Чем могу помочь?»",
+        "The battle is yours until you call for me again.": "Битва твоя, пока не позовёшь меня снова.",
+        "The black robed figures charged us with a terrible swiftness.": "Фигуры в чёрных одеждах бросились на нас с ужасающей быстротой.",
+        "The blade has a thin red line.": "По лезвию идёт тонкая красная черта.",
+        "The blade of this knife has traces of blood.": "На лезвии ножа следы крови.",
+        "The bloodaxe is bonded to Durge, and won't allow itself to be unequipped": "Кровавая секира связана с Дургом и не даёт себя снять",
+        "The bogan becomes sullen and angry": "Боган мрачнеет и злится.",
+        "The creature snarls, and for a moment, it looks as though he may pull his knife out.  Looking you over, however, he decides better of it.  He is incensed.  He mutters a curse.": "Он рычит, и на миг кажется, что сейчас в его руке блеснёт нож. Но, оглядев вас, он передумывает. Он в ярости и бормочет проклятие.",
+        "The cries and shrieks of many mutants sounded just ahead of us.": "Прямо впереди раздавались крики и визг множества мутантов.",
+        "The dark spellcasters glowered at us, maddened by the smell of eternium.  I wondered what if they had been walking the night for years, of if the Eternal had somehow called upon their unholy service.": "Тёмные чародеи свирепо смотрели на нас, обезумев от запаха этерниума. Я гадал, бродят ли они в ночи уже много лет или это Вечный как-то призвал их на свою нечестивую службу.",
+        "The dark wolf tears away with its teeth": "Тёмный волк рвёт зубами",
+        "The dwarf impassively regards you.": "Гном бесстрастно смотрит на вас.",
+        "The eerie mutants that awaited us seemed to have a feral intelligence, and a palpable, frightening anger.": "Жуткие мутанты, которые нас поджидали, казались по-звериному умными, а злоба их была почти осязаемой.",
+        "The engines pulsated and thrummed in our ears.  There was a glowing beam of energy connecting one part of the machine to another.  Oval, circle, and diamond symbols were inscribed on the side of the machine.": "В ушах у нас стоял пульсирующий гул машин. Одну часть механизма с другой соединял сияющий луч. На боку машины были выбиты овал, круг и ромб.",
+        "The engines were making a strange sound here, almost as if they were beginning to fail after being overworked.": "Машины издавали здесь странный звук, словно начинали сдавать от перегрузки.",
+        "The explosion does [Local.IntegerA] damage to [CreatureA.Name]": "[CreatureA.Name] получает [Local.IntegerA] урона от взрыва",
+        "The fine glass bottle contains a blue-green fluid.": "В изящной стеклянной бутылке сине-зелёная жидкость.",
+        "The fine glass bottle contains a rather dull-looking fluid.": "В изящной стеклянной бутылке какая-то тусклая жидкость.",
+        "The fine glass bottle contains a watery fluid.": "В изящной стеклянной бутылке жидкость, похожая на воду.",
+        "The fish and produce markets were a hubub of sounds, sights, and smells.  The vendors called out in boisterous voices.": "Рыбные и овощные ряды оглушали шумом, красками и запахами. Торговцы громко зазывали покупателей.",
+        "The foul spirit essense does [Local.IntegerA] damage to [CreatureA.Name]": "[CreatureA.Name] получает [Local.IntegerA] урона от мерзкого духа",
+        "The four moons are inscribed on the hilt of this fine blade.": "На рукояти этого прекрасного клинка вырезаны четыре луны.",
+        "The giant at the bar gulps down a large tankard of ale, and orders another.": "Великан у стойки одним глотком осушает большую кружку эля и заказывает ещё одну.",
+        "The giant doesn't turn as you approach.": "Вы подходите, но великан не оборачивается.",
+        "The giant down another tankard of ale.  He doesn't seem affected by it.": "Великан осушает ещё одну кружку эля. Похоже, эль на него не действует.",
+        "The giant is standing at the bar, drinking.": "Великан стоит у стойки и пьёт.",
+        "The giant munches on a roasted hog's head as he drinks.": "Великан пьёт и закусывает жареной свиной головой.",
+        "The golem tells you not to return.": "Голем велит вам не возвращаться.",
+        "The green light emanating from this shard make you shield your eyes.": "От осколка идёт такой яркий зелёный свет, что приходится заслонять глаза.",
+        "The green man awaits you at his table.": "Зелёный человечек ждёт вас за своим столом.",
+        "The ground was pocked with blast holes. They prevented further movement.": "Пол был изрыт воронками от взрывов. Дальше было не пройти.",
+        "The ground was pocked with blast holes. They prevented further movement. There were tiny shards of blue glass scattered about the floor.": "Пол был изрыт воронками от взрывов. Дальше было не пройти. Всюду валялись крошечные осколки синего стекла.",
+        "The guard must make a modified agility roll to find the item in his pack..  Needs [Local.IntegerB] or less.": "Стражник проходит проверку ловкости, чтобы найти вещь в сумке: нужно [Local.IntegerB] или меньше.",
+        "The guard pulls out an orb and holds it high...": "Стражник достаёт сферу и поднимает её над головой…",
+        "The hasty scrawl of words in this book were difficult to read.": "Торопливые каракули в этой книжке было трудно разобрать.",
+        "The heat in this room was almost overwhelming. And the source of this intense fire was obvious: three whirlying columns of living flame lept up at us and roared in fury.": "Жар в этой комнате был почти нестерпимым. Откуда он, сомневаться не приходилось: навстречу нам с рёвом взвились три вихря живого пламени.",
+        "The heat was getting intense.": "Жар усиливался.",
+        "The heavy scent of eternium billowed out of the pit.  Lotharien thought it might attract the mutants from the nearby hallway.": "Из ямы повалил тяжёлый запах этерниума. Лотариен решила, что он может привлечь мутантов из соседнего коридора.",
+        "The heavy scent of eternium billowed out of the pit. Brand said that it might attract the mutants from the nearby hallway.": "Из ямы повалил тяжёлый запах этерниума. Дург сказал, что он может привлечь мутантов из соседнего коридора.",
+        "The homes in this area were not of much interest.  They were mostly unoccupied, although a few homemakers were busy with their duties.": "Дома в этом месте были ничем не примечательны. Почти все пустовали, лишь кое-где хлопотали хозяйки.",
+        "The horrible eye gazes at [CreatureA.Name]": "Жуткий глаз уставился на цель: [CreatureA.Name]",
+        "The horrid being waiting for us laughed in sepulchral tones that iced our blood.": "Ужасное существо, которое нас поджидало, засмеялось замогильным голосом, и кровь застыла у нас в жилах.",
+        "The items here are junk, and not worth taking.": "Здесь один хлам, брать его незачем.",
+        "The kingsman laughed, telling us we'd find out soon enough.  One his fellows opined that even though 25 kingsmen had been beaten back, these fine warriors would no doubt cut through.  All three laughed.": "Страж рассмеялся и сказал, что скоро мы сами узнаем. Другой заметил, что 25 королевских стражей, правда, отбросили назад, но такие славные воины, конечно, прорвутся. Все трое расхохотались.",
+        "The kingsmen gestured at us and laughed.  They were ready to fight if we wanted.": "Стражи показывали на нас пальцами и смеялись. Они были не прочь подраться, если бы мы захотели.",
+        "The kingsmen looked somewhat haggard, as if they were taking respite from a rugged chore.": "Вид у королевских стражей был измученный, словно они отдыхали после тяжёлой работы.",
+        "The kingsmen speculated on how long it would be before we died.  Wagers were placed.": "Стражи гадали, сколько мы проживём. Делались ставки.",
+        "The lantern blazes forth with a brilliant, unnatural light": "Фонарь вспыхивает ярким неестественным светом",
+        "The lantern shines brightly with all four lenses glowing brilliantly.": "Фонарь ярко сияет: горят все четыре линзы.",
+        "The lead kingsman turned to his comrades and told them to be at ease, these (meaning us) were the \"mayor's fodder for the horrors below.\"": "Старший из стражей обернулся к товарищам и велел им не беспокоиться: это всего лишь «корм от бургомистра для тех ужасов внизу». Он говорил о нас.",
+        "The lever is locked in place.": "Рычаг не поддаётся: он заблокирован.",
+        "The lights from the torches flickered dimly as we opened the door and entered. A cool, foul breeze blew toward us from the darkened passage ahead.": "Когда мы открыли дверь и вошли, факелы тускло мигнули. Из тёмного прохода впереди потянуло холодом и зловонием.",
+        "The liquid in the pit is on fire.": "Жидкость в яме горит.",
+        "The man informs you that he'll cut you open from your neck to your gut.  He reeks of Bertbeer, a beverage made from honeyed ale.": "Он обещает распороть вас от горла до брюха. От него разит бертбиром — напитком из медового эля.",
+        "The man screams at you not to come any closer.": "Человек кричит вам, чтобы вы не подходили.",
+        "The mayor looked disappointed.  He told us that, instead of lives as adventurers, perhaps we should look into careers as merchants.  He said Tosspot could more breadmakers.  Though breadmakers are plentiful in other lands, they were scarce here.": "Бургомистр был разочарован. Он сказал, что вместо приключений нам, пожалуй, стоит податься в торговцы. И что Тосспоту не помешали бы пекари: в других краях их полно, а здесь не хватает.",
+        "The mayor waved us over to chat.": "Бургомистр подозвал нас поговорить.",
+        "The mayor's eyes narrowed as he sized up our small band.  Whatever has delayed the kingmen for 3 days in those mines is going to be no easy matter.  And the kingsmen themselves are not about shoving a blade in your back.  Are you sure that you're ready for this?": "Бургомистр прищурился и оглядел наш маленький отряд. То, что уже 3 дня держит королевских стражей в этих шахтах, одолеть будет непросто. Да и сами стражи без колебаний всадят вам нож в спину. Вы уверены, что готовы к этому?",
+        "The mayor's house was of fine workmanship.  Enter?": "Дом бургомистра был отделан на славу. Войти?",
+        "The merchant is chatting amiably about events at Baron Hurchin's estate.": "Торговец добродушно болтает о делах в поместье барона Хурчина.",
+        "The merchants are talking amongst themselves about local matters.": "Торговцы обсуждают между собой местные дела.",
+        "The merchants babbled amiably for quite some time.  They told us that the Baron's wife had been murdered, and the Baron and his son were missing and possibly dead.": "Торговцы ещё долго добродушно болтали. Они рассказали, что жену барона убили, а сам барон и его сын пропали и, возможно, мертвы.",
+        "The message says, \"We've lost control.  Containment will not last.\"": "В послании сказано: «Мы потеряли контроль. Защита долго не продержится».",
+        "The mutant apes that poured forth were quite hostile.": "К нам хлынули обезьяны-мутанты, настроенные весьма враждебно.",
+        "The note reads: \"Glick. Mick. Flick. Nick. Tee. Madilly. Glack. Mok-works. Now it comes to me.\"": "В записке сказано: «Глик. Мик. Флик. Ник. Ти. Мадилли. Глэк. Мок-действует. Теперь до меня доходит».",
+        "The note reads: \"I've finally stablized the compound --- and the taste is to my satisfaction. My pets agree as they perish in a ball of blue flame.\"": "В записке сказано: «Наконец-то смесь стабильна… и вкус мне по душе. Мои питомцы того же мнения: они гибнут в шаре синего пламени».",
+        "The note reads: \"Madness. Madness. My mind is tied to the post of lore and what do my eyes behold? But more of the same, those wretched hungry animals. How they pester me.\"": "В записке сказано: «Безумие. Безумие. Разум мой привязан к столпу познания, и что же видят мои глаза? Всё то же: этих несчастных голодных тварей. Как они мне докучают».",
+        "The only rule is that at least 1 character must be player-controlled. In some cases, the player selects all of the party members, in others, the tome creator may provide some party members (even during the adventure).": "Правило одно: хотя бы одним персонажем должен управлять игрок. Иногда всех членов партии выбирает игрок, а иногда кого-то добавляет автор тома, даже посреди приключения.",
+        "The orb carves rips open a gash in the magical barrier to the cave entrance.": "Сфера вспарывает магический барьер у входа в пещеру.",
+        "The party gains 3000 experience points, to be divided equally.  Each member of the party gains 10 skill points.\r\n\r\nWell done.  You have finished the \"Foul Play at the Baron's\" quest.": "Партия получает 3000 очков опыта на всех поровну. Каждый в партии получает 10 очков навыков.\r\n\r\nОтличная работа. Вы выполнили задание «Злодейство в доме барона».",
+        "The party members slowly awake, one by one. Most of your gear is gone.": "Один за другим вы медленно приходите в себя. Почти всё снаряжение исчезло.",
+        "The pit is not too difficult to climb back out of.  Alas, it does not extend down far enough to get to the next underground level.": "Выбраться из ямы нетрудно. Увы, она не так глубока, чтобы попасть через неё на следующий уровень подземелья.",
+        "The pit seems to go down quite a ways. Use Lotharien's rope?": "Похоже, яма очень глубокая. Воспользоваться верёвкой Лотариен?",
+        "The pit was already blazing.": "Яма уже пылала.",
+        "The potion merchant turned to us and smiled. \"Anything I can help you with?\"": "Торговец зельями повернулся к нам и улыбнулся. «Чем могу помочь?»",
+        "The prayer rug and altar were very much like the one we came from. But there were no intricate tracings on the rug here.": "Молитвенный коврик и алтарь были очень похожи на те, от которых мы пришли. Но на здешнем коврике не было затейливых узоров.",
+        "The raw chunks of eternium splash into the pool of liquid.": "Куски неочищенного этерниума плюхаются в жидкость.",
+        "The rocks feel like pebbles to your burly constituion. You suffer no ill effects.": "Вашему могучему телу эти камни — что галька. Вы не пострадали.",
+        "The rocky ground was getting looser and more slippery... but we could still keep our feet easily enough.": "Каменистая земля становилась всё более рыхлой и скользкой… но на ногах мы пока держались легко.",
+        "The room we entered had once been used as a large treasure hold. What remained was several broken open chests, coffers, a few scattered coins and a large leather trunk.": "Когда-то в этой комнате была большая сокровищница. От неё остались несколько взломанных сундуков и ларцов, немного рассыпанных монет и большой кожаный кофр.",
+        "The runes on this wand say \"The righteous wrath shall smite the undead.\"": "Руны на палочке гласят: «Праведный гнев да поразит мёртвых».",
+        "The scent of eternium wafts into the room...": "В комнату просачивается запах этерниума…",
+        "The shard shines with an eerie, inner light.": "Осколок светится изнутри жутковатым светом.",
+        "The sign read: \"Return here to change the difficulty level.\"": "На табличке написано: «Вернитесь сюда, если захотите изменить сложность».",
+        "The sign read: \"Return here to leave the adventure permanently.  You will keep all of your items and experience, and be ready to go on other adventures.\"": "Надпись на знаке: «Вернитесь сюда, чтобы закончить приключение навсегда. Все вещи и опыт останутся при вас, и вы сможете отправиться в новые приключения».",
+        "The slaver orb rips away at the eternal's flesh, lashing it down with writing tentacles of energy, but much to your dismay, you can see that the spell won't last forever.  You need to finish him off quickly.": "Сфера поработителя рвёт плоть Вечного и опутывает его извивающимися щупальцами силы. Но, к вашему ужасу, вы видите, что чары продержатся недолго. Добейте его поскорее.",
+        "The snakes spits a bubbling gob of acid": "Змея плюёт пузырящимся сгустком кислоты",
+        "The sound of the engines was deafening here.": "Грохот машин здесь оглушал.",
+        "The sound we heard came from somewhere behind the walls to our left.": "Звук, который мы услышали, шёл откуда-то из-за стены слева.",
+        "The spitting snake disintegrates ina pool of its own acid.": "Плюющаяся змея растворяется в луже собственной кислоты.",
+        "The squat, greenish man on your right motions you over to his table.": "Приземистый зеленоватый человек справа манит вас к своему столику.",
+        "The stone fits perfectly.  As it nestles in with a firm click, the lever glows bright blue.": "Камень подходит идеально. Он со щелчком встаёт на место, и рычаг вспыхивает ярко-синим.",
+        "The storm abated as suddenly as it had begun. But then the real trouble began.": "Шторм стих так же внезапно, как начался. Вот тогда-то и начались настоящие беды.",
+        "The storm had torn away Lotharien's disguise.  The Gaulish sailors reeled back in shock for a moment, then came on against you with swords drawn.": "Шторм сорвал с Лотариен маскировку. Галльские моряки на миг отшатнулись в ужасе, а потом пошли на нас с обнажёнными мечами.",
+        "The storm rolled up from the south, fast and morbid, as though it was a writ of greetings from our destination.  The sailors battled skillfully, but the waves would soon overcome their vessel. Luckily, Tosspot Island was soon spotted in the distance.": "Шторм пришёл с юга, быстрый и зловещий, словно приветственная грамота из тех краёв, куда мы плыли. Моряки боролись умело, но волны вот-вот одолели бы их судно. К счастью, вдали показался остров Тосспот.",
+        "The thunder hulk roars and attacks in a berserker rage!": "Грозовая громадина ревёт и в ярости бросается в бой!",
+        "The toymaker is working on a wooden train.": "Игрушечник мастерит деревянный поезд.",
+        "The training Cutter speaks of turns out to be a short ceremony, with a magical incantation at the end.  [CreatureA.Name] has gained 7 skill points and may be considered for future membership in the thieve's guild.": "Обучение, о котором говорил Каттер, оказалось короткой церемонией с волшебным заклинанием в конце. [CreatureA.Name] получает 7 очков навыков и, возможно, когда-нибудь вступит в гильдию воров.",
+        "The two of you chat for some time.  He finds your dangerous life fascinating, and he, in turn, has amusing tales about quirky magic items and even quirkier clients.  After some time, you realize that it's time to leave.": "Вы болтаете ещё довольно долго. Его завораживает ваша полная опасностей жизнь, а у него в запасе забавные истории о чудных волшебных вещах и ещё более чудных клиентах. Наконец вы понимаете, что пора идти.",
+        "The underground chambers were cut roughly from volcanic rock.  We could feel hot blasts of air every few moments.": "Подземные залы были грубо вырублены в вулканической породе. То и дело нас обдавало горячим воздухом.",
+        "The vats bubble and from, the lava engines thrum with energy, and after a few minutes, the mixture boils away, leaving a glowing orb in the vat. A voice intones \"Slaver Orb completed. \"": "Чаны бурлят и пенятся, лавовые машины гудят от напряжения, и через несколько минут смесь выкипает, а в чане остаётся светящаяся сфера. Голос нараспев произносит: «Сфера поработителя готова».",
+        "The wand explodes in a blazing shower of sparks and fire!": "Палочка взрывается снопом искр и пламени!",
+        "The wand explodes in a blazing shower of sparks and fire!  [CreatureNow.Name] suffers [Local.IntegerA] damage": "Палочка взрывается снопом искр и пламени! [CreatureNow.Name] получает [Local.IntegerA] урона",
+        "The weapon merchant turned to us and smiled. \"Anything I can help you with?\"": "Торговец оружием повернулся к нам и улыбнулся. «Чем могу помочь?»",
+        "The white rose inside the amulet emits blue sparks, and disappears in a flash.  [CreatureNow.Name] feels fine.": "Белая роза в амулете рассыпает синие искры и исчезает во вспышке. [CreatureNow.Name] чувствует себя прекрасно.",
+        "The wind and rain drenched us. I sail well, but with the rising swells, I record with no shame that I gave my meal to the wooden deck.  We clung to the rail as the dark form of Tosspot Isle grew larger, past the shoals, and did not let go until we reached the docks.": "Ветер и дождь промочили нас до нитки. Я хороший моряк, но волны росли, и признаю без стыда: свой обед я отдал палубе. Мы вцепились в борт. Тёмный Тосспот всё рос, мы прошли мели и разжали руки лишь у причала.",
+        "The writer, Buckthorn, admonishes the scientists to keep better control of the rising mutant population. \"The new varieties of the beasties are far worse than the old, and  I'm tired of seeing them escape the cages and run the halls.\"": "Автор, некто Бакторн, требует от учёных лучше следить за растущим числом мутантов. «Новые твари куда хуже прежних, и мне надоело смотреть, как они сбегают из клеток и носятся по коридорам».",
+        "There are a few more notes about this topic, but we'll spare those who aren't interested.": "На эту тему есть ещё несколько замечаний, но тех, кому это неинтересно, мы пощадим.",
+        "There is a chest in the corner amid the debris.": "В углу среди обломков стоит сундук.",
+        "There is a panel here with a lever in the up position and a circular indentation next to it.  You may:": "Здесь щит с поднятым рычагом и круглым углублением рядом. Вы можете:",
+        "There is a panel here with a lever in the up position and a diamond-shaped indentation next to it.  You may:": "Здесь щит с поднятым рычагом и углублением в форме ромба рядом. Вы можете:",
+        "There is a panel here with a lever in the up position and an oval-shaped indentation next to it.  You may:": "Здесь щит с поднятым рычагом и овальным углублением рядом. Вы можете:",
+        "There is a rectangular grid on this control box.  There is a lever on the left and a circular indentation to the right.": "На этом щите управления — прямоугольная решётка. Слева рычаг, справа круглое углубление.",
+        "There is a rectangular grid on this control box.  There is a lever on the left and a diamond-shaped indentation to the right.": "На этом щите управления — прямоугольная решётка. Слева рычаг, справа углубление в форме ромба.",
+        "There is a rectangular grid on this control box.  There is a lever on the left and an oval-shaped indentation to the right.": "На этом щите управления — прямоугольная решётка. Слева рычаг, справа овальное углубление.",
+        "There is an magical ward on the cave entrance to the volcano. You can see the faint glow of a magical barrier.": "На входе в пещеру вулкана стоит магическая защита. Видно слабое мерцание волшебного барьера.",
+        "There was a Friar inside the Temple. When we approached, he introduced himself as Friar Chance.": "В храме был монах. Когда мы подошли, он назвался братом Чансом.",
+        "There was a blinding light and everything about us shimmered....": "Вспыхнул ослепительный свет, и всё вокруг замерцало…",
+        "There was a gaping hole in the ceiling overhead.": "В потолке над нами зияла дыра.",
+        "There was a great deal of blood on the floors and walls of the corridor.  The spike door we'd just left behind must be the the kingsmen's seal off point.": "Пол и стены коридора были залиты кровью. Дверь с шипами, оставшаяся позади, — должно быть, граница, за которой отгородились королевские стражи.",
+        "There was very little of interest on the bookshelves in this room. Some rather long stories and a few outdated navigational charts.": "На полках этой комнаты почти ничего интересного. Несколько довольно длинных повестей да пара устаревших морских карт.",
+        "There were a number of huge pod vats before us, where the Kyparissian scientists would mix their strange potions.": "Перед нами стояли огромные чаны, в которых кипариссийские учёные смешивали свои странные зелья.",
+        "There were many Kyparissian Guards here.": "Здесь было много кипариссийских стражников.",
+        "There were piles of books scattered about the room. It looked like a madman had been searching for something, but was unable to find it. A wild-looking robed man suddenly appeared.": "По всей комнате были разбросаны груды книг. Казалось, здесь что-то искал безумец, да так и не нашёл. Вдруг перед нами вырос растрёпанный человек в мантии.",
+        "There were several Kivex wandering at the end of the hall, drawn to this place as though in a fever-dream.  Our presence however, brought out a sudden swift hatred.": "В конце зала бродили несколько кивексов: их влекло сюда, словно в горячечном бреду. Но стоило им нас заметить, как в них вспыхнула ненависть.",
+        "These Kingsmen are no match for giants.  They have weak minds that bow and scrape to the emperor.  They are not worth putting a notch on the hilt of my axe.": "Эти королевские стражи великанам не чета. Духом они слабы и пресмыкаются перед императором. Ради них не стоит делать зарубку на топорище моей секиры.",
+        "These arrows are used in crossbows.": "Стрелы для арбалета.",
+        "These dwarfs from Zur are deep in discussion about the volcano on the island.  They fall silent as you walk up.": "Эти гномы из Зура увлечённо обсуждают вулкан на острове. Когда вы подходите, они умолкают.",
+        "These experiments were actually intended to summon an Eternal. The Kyparissians thought they could somehow control the horror for their own ends. The idiots. Some Kyparissians are far more clever than wise.": "На самом деле эти опыты должны были призвать Вечного. Кипариссийцы почему-то думали, что сумеют подчинить это чудовище и заставить служить себе. Идиоты. Ума у иных кипариссийцев куда больше, чем мудрости.",
+        "These gold pieces are fakes.": "Эти золотые фальшивые.",
+        "These leaves have a soft, fuzzy feel and an acrid, pungent odor.": "Листья мягкие, пушистые, с едким, резким запахом.",
+        "These papers describe a proposed trade deal witht the Morean Prefect.  It has NO and ISCHOLDE scrawled across it in large block letters.": "В этих бумагах описан торговый договор с морейским префектом. Поперёк крупными печатными буквами написано «НЕТ» и «ИЗОЛЬДА».",
+        "These scientific notes are incomprehesible.  You can make out a short section that says the Eternal will break his bondage from the \"superheated lavarun\" in a few days.": "Эти научные записи непостижимы. Разобрать можно лишь короткий отрывок: через несколько дней Вечный вырвется из плена «перегретого лавового потока».",
+        "These snakes were native to Xal in the far north, but the ones before us were tougher and shaded a copper color.": "Эти змеи водились в Ксале, на далёком севере, но те, что были перед нами, отливали медью и выглядели куда крепче.",
+        "These stairs decend into darkness. Take them?": "Эта лестница ведёт вниз, в темноту. Спуститься?",
+        "Thieve's Guild": "Гильдия воров",
+        "This \"plate mail\" is really a cheap silver jerkin.": "Эти «латы» — всего лишь дешёвая серебристая куртка.",
+        "This amulet is shaped out of brass and gold and inlaid with a large red gem.": "Амулет из латуни и золота с большим красным самоцветом.",
+        "This bottle has many strange, spidery scrawlings traced upon it.  The long handle makes it ideal for throwing.": "Бутылка исписана странными паучьими каракулями. За длинное горлышко её удобно бросать.",
+        "This bottle has many strange, spidery scrawlings traced upon it. You can't tell what's inside.": "Бутылка исписана странными паучьими каракулями. Что внутри, непонятно.",
+        "This bow require short arrows.  It fires more quickly than a normal bow, but does less damage.": "Для арбалета нужны короткие стрелы. Он стреляет быстрее обычного лука, но урон наносит меньше.",
+        "This bow requires normal arrows": "Для этого лука нужны обычные стрелы",
+        "This bright piece of glass shines like a star.": "Яркий кусочек стекла сияет, как звезда.",
+        "This building contains the menagerie, a demo of a randomly created map that contains a theme.  It's different each time you enter.  Take the stairs down?": "В этом здании зверинец: пример случайной карты с темой. Каждый раз, когда вы входите, он другой. Спуститься по лестнице?",
+        "This building is much nicer on the inside.  Cutter looks you over.": "Изнутри этот дом гораздо приятнее. Каттер оглядывает вас.",
+        "This character uses her own brains in combat": "В бою этот персонаж думает своей головой",
+        "This character uses his own brains in combat": "В бою этот персонаж думает своей головой",
+        "This chest is not locked": "Этот сундук не заперт",
+        "This contains a description of the Kyparrisian attempts to summon and control an Eternal.  On the last page, there is a short epilogue scrawled -- WE FAILED HE WILL SOON BE LOOSE": "Здесь описано, как кипариссийцы пытались призвать и подчинить Вечного. На последней странице нацарапан короткий эпилог: «У НАС НЕ ВЫШЛО СКОРО ОН ВЫРВЕТСЯ НА ВОЛЮ»",
+        "This crown is gold colored tin.  Dented tin.": "Корона из жести, покрашенной под золото. Мятой жести.",
+        "This crystal is hot to the touch, and leaves an ugly rash behind when it touches bare skin.": "Кристалл горячий, а на голой коже от него остаётся безобразная сыпь.",
+        "This dug out area had deep rifts in the walls and the marks of many mine axes.": "В этой выработке стены были в глубоких трещинах и следах множества кирок.",
+        "This flask contains an golden fluid which bubbles and swirls.": "Фляга с золотистой жидкостью, которая пузырится и кружится.",
+        "This flask contains an reddish fluid.  Its bubbling madly, but the energy is waning even as you watch.": "Фляга с красноватой жидкостью. Она бешено бурлит, но сила её слабеет прямо на глазах.",
+        "This flask contains an smokey-amber fluid.": "В этой фляге дымчато-янтарная жидкость.",
+        "This gem has a slight flaw.": "Самоцвет с небольшим изъяном.",
+        "This gem looked to be worth a small fortune.": "Похоже, этот камень стоит целое состояние.",
+        "This hall led steeply down.  We could hear the sound of water spashing.  We could feel it in the steamy vapors that ascended the hall to us.": "Коридор круто уходил вниз. Слышался плеск воды, и навстречу нам поднимался тёплый пар.",
+        "This in a finely made bow.": "Лук прекрасной работы.",
+        "This in interesting. Wasn't the Baron's wife slain by a knife?": "А это интересно. Кажется, жену барона убили ножом?",
+        "This inferior gem is badly flawed.": "Плохой самоцвет с большим изъяном.",
+        "This is a bright, glittering gem. In its depths you sea swirls of blues and golds.": "Яркий, сверкающий самоцвет. В его глубине, словно в море, кружатся синие и золотые вихри.",
+        "This is a fine gem of acceptable cut and quality.": "Хороший самоцвет. Огранка и чистота сносные.",
+        "This is a flawless gem with an excellent cut.": "Безупречный самоцвет с превосходной огранкой.",
+        "This is a leather book entitled, \"Book of Spice.\" It speaks of mixing thyme, basil, salts and various tasty spices to make every meal as from the tables of Andoria!": "«Книга пряностей» в кожаном переплёте. В ней рассказано, как смешивать тимьян, базилик, соли и разные вкусные пряности, чтобы любая еда была как со столов Андории!",
+        "This is a strange, dark lantern. It seems to be missing a lens or two.": "Странный тёмный фонарь. Похоже, в нём не хватает пары линз.",
+        "This is a variety of small, semi-precious stones.": "Горсть разных мелких полудрагоценных камней.",
+        "This is a wide entrance to a very dark cave. Do you wish to enter?": "Здесь широкий вход в очень тёмную пещеру. Войти?",
+        "This is an exceptional gem of rare size and lustre.": "Исключительный самоцвет: редкий размер и редкий блеск.",
+        "This is an magical gem that boosts a creature's strength permanently!": "Волшебный самоцвет: он навсегда прибавляет силы!",
+        "This is an magical gem that boosts agility permanently!": "Волшебный самоцвет: он навсегда прибавляет ловкости!",
+        "This is an magical gem that boosts health permanently!": "Волшебный самоцвет: он навсегда прибавляет здоровья!",
+        "This is an magical gem that boosts will permanently!": "Волшебный самоцвет: он навсегда укрепляет волю!",
+        "This is an magical gem that restores eternium for spellcasters!": "Волшебный самоцвет: он возвращает заклинателям этерниум!",
+        "This is an magical gem that shoots fiery blasts!": "Волшебный самоцвет: он мечет огненные взрывы!",
+        "This is book is closed with a shiny brass clasp. The pages are crumbled and ruined.": "Книга закрыта на блестящую латунную застёжку. Страницы раскрошились и пришли в негодность.",
+        "This is book is closed with a shiny brass clasp. The pages talk of various healing potions, clothes, encantations and the like. Just reading it makes you feel refreshed.": "Книга закрыта на блестящую латунную застёжку. В ней говорится о разных целебных зельях, повязках, заклинаниях и тому подобном. От одного чтения становится бодрее.",
+        "This leather jerkin is exceptionally well-made and glows with a faint silver gleam.": "Кожаная куртка превосходной работы. Она слабо отливает серебром.",
+        "This longsword is abnormally long, even exceeding the length of a two-handed sword.  The strange metal of its blade is uncommonly light.": "Этот меч необычайно длинный, длиннее даже двуручного. Странный металл клинка удивительно лёгок.",
+        "This magic item may be used only once, and is intended to subdue the eternal.": "Эту волшебную вещь можно применить лишь раз. Она должна усмирить Вечного.",
+        "This magical orb negates enchanted barriers.": "Эта волшебная сфера уничтожает магические барьеры.",
+        "This magnificent weapon has the blessing of St. Haelrud inscribed on it's handle.": "Великолепное оружие. На рукояти вырезано благословение святого Хаэлруда.",
+        "This massive axe has an enchanted eversharp blade.": "Массивная секира с зачарованным лезвием, которое никогда не тупится.",
+        "This must have been the remains of the Baron's eternium refiner.  We looked at all the debris. There was a hollowed out pit filled with a brackish liquid.": "Должно быть, это остатки очистительной машины барона. Мы осмотрели все обломки. Рядом была яма с какой-то мутной жидкостью.",
+        "This orb is frosted and terribly cold to the touch.": "Шар покрыт инеем и обжигающе холоден.",
+        "This orb isfrosted and terribly cold to the touch.": "Шар покрыт инеем и обжигающе холоден.",
+        "This ornate chest is gilded with platnium and ivory. The traceries of its phoenix design are mesmerizing.": "Этот богатый сундук отделан платиной и слоновой костью. От узора с фениксом невозможно отвести взгляд.",
+        "This pit leads down into darkness. Do you wish to enter?": "Эта яма уходит вниз, в темноту. Спуститься?",
+        "This room had a heavy feeling in the air as if something was watching for us. We advanced cautiously into the room.": "Воздух в этой комнате был тяжёлым, словно кто-то нас поджидал. Мы осторожно двинулись вперёд.",
+        "This room looked like a holding cell for some large, wild creature.": "Эта комната походила на клетку для какого-то огромного дикого зверя.",
+        "This room was of little interest save for the large staircase decending into the darkness.": "В этой комнате не было ничего интересного, кроме большой лестницы, уходящей вниз, в темноту.",
+        "This rug looked just like the one we came from. The intricate designs, the color --- it was exactly the same.": "Этот коврик был точь-в-точь как тот, с которого мы пришли. Тот же затейливый узор, тот же цвет.",
+        "This shard glows blood red.": "Осколок горит кроваво-красным.",
+        "This skill does direct damage to one or more opponents in combat, but the caster suffers a backlash effect. It should not be used more than 5 times without complete rest.": "Наносит прямой урон одному или нескольким противникам в бою, но отдача бьёт и по заклинателю. Не стоит применять чары больше 5 раз без полного отдыха.",
+        "This slotted blade has a permanent coat of Gatz poison.": "Клинок с желобком, всегда покрытый ядом гатц.",
+        "This small shield is light and maneuverable.  It absorbs 75% damage on shield location hits.": "Маленький щит, лёгкий и удобный. Если удар пришёлся в щит, он поглощает 75 % урона.",
+        "This spear is well balance and incredibly light. It has several strange runes scrawled on it near the head.": "Это копьё прекрасно уравновешено и невероятно легко. У наконечника нацарапано несколько странных рун.",
+        "This staircase appears to lead up and out. Do you wish to leave?": "Похоже, эта лестница ведёт наружу. Выйти?",
+        "This staircase leads down into the darkness. Do you wish to decend into the unknown?": "Эта лестница ведёт вниз, в темноту. Спуститься в неизвестность?",
+        "This staircase leads up and out. Would you like to leave?": "Эта лестница ведёт наружу. Выйти?",
+        "This staircase leads up. Would you like to take it?": "Эта лестница ведёт вверх. Подняться?",
+        "This stairway was blocked by rubble a few steps down.  It was impassable.": "Через несколько ступеней лестницу завалило камнями. Пройти здесь было нельзя.",
+        "This stone quivers and shifts in your hand like a live thing. It is the rarest of the incindiery matter, an everfire lavarock.": "Камень дрожит и шевелится в руке, как живой. Это лавовый камень вечного огня, редчайшее из горючих веществ.",
+        "This sturdy helm protects against head shots.": "Прочный шлем. Защищает от ударов по голове.",
+        "This sword has a dull glow about its marvelous blade.": "Дивный клинок этого меча тускло светится.",
+        "This sword is junk.  The blade is bent and the hilt is loose.": "Этот меч — хлам. Клинок погнут, рукоять болтается.",
+        "This tome allows 5 party members, but 2 are provided for you. Moreover,  these characters are independent in combat, following orders that you give them via the Talk command (your last orders stay in effect until you change them). You may also choose to directly control these characters in combat.": "В этом томе в партии 5 персонажей, но двое вам уже даны. К тому же в бою они действуют сами и выполняют приказы, которые вы отдаёте командой «Говорить» (последний приказ действует, пока вы его не измените). А можно управлять ими в бою и напрямую.",
+        "This wand is inlaid with gold and silver tracings": "Палочка выложена золотыми и серебряными узорами",
+        "Those tattooed barbarians are far too quick to use their fists.  I have no love for the Jafrans, but can you imagine if the Moreans had won that war?": "Эти татуированные варвары чуть что — сразу в драку. Джафранцев я не люблю, но представьте, что было бы, если бы ту войну выиграли морейцы!",
+        "Time passes....": "Проходит время…",
+        "To [CreatureA.Name], he says, \"If you're interested, we might be able to teach you a few things about stealthy combat.  But first, there's a certain sword you'd have to find.\"": "Каттер обращается к одному из вас ([CreatureA.Name]): «Если интересно, мы могли бы кое-чему научить вас по части скрытного боя. Но сначала придётся найти один меч».",
+        "To battle!": "В бой!",
+        "To help us out, Tul 'Shar had given us all the mark of the Dreamer in our sleep. DM: This mark is for fine play, finding the orb so quickly. +4 skill points each.": "Чтобы помочь нам, Тул'Шар во сне отметил каждого знаком Сновидца. Рассказчик: этот знак — за отличную игру, ведь вы так быстро нашли сферу. Каждый получает 4 очка навыков.",
+        "To use a bow, you must put arrows into your quiver and wear it.": "Чтобы стрелять из лука, положите стрелы в колчан и наденьте его.",
+        "Toymaker's": "Дом игрушечника",
+        "Toymakers Cottage": "Дом игрушечника",
+        "Turn Indicator for PC": "Turn Indicator for PC",
+        "Underground1": "Подземелье, уровень 1",
+        "Underground2": "Подземелье 2",
+        "Underground3": "Подземелье, уровень 3",
+        "Underground4": "Подземелье, уровень 4",
+        "Up Stairs": "Лестница наверх",
+        "Up to 10 characters (or so) can form an adventuring party. Most tomes limit you to less, and also limit the experience level of the characters to something appropriate.": "В отряде искателей приключений может быть до 10 персонажей или около того. В большинстве томов их меньше, и уровень опыта тоже ограничен чем-нибудь подходящим.",
+        "Up to 2": "На уровень 2",
+        "Upon drawing close, you notice that this being doesn't look like any of the 12 races. His skin is mottled, with a greenish tinge.  His voice is strangely melodic.": "Подойдя ближе, вы замечаете, что это существо не похоже ни на один из 12 народов. Кожа у него пятнистая, зеленоватая, а голос странно мелодичный.",
+        "Us giants have never had much use for spirits, but this one I could understand. I hoped that Tul 'Shar would have his vengeance. At any rate, that was the last time he appeared to Lotharien for many, many days.": "Нам, великанам, от духов никогда не было проку, но этого я мог понять. Я надеялся, что Тул'Шар отомстит. Как бы то ни было, после этого он много-много дней не являлся Лотариен.",
+        "Use Dreamspell": "Используй чары снов",
+        "Very well then.  Take my writ along, and those heathen kingsmen should let you pass into the mines.  The mayor leaned close and added  that we should bring our findings only to him": "Что ж, хорошо. Возьмите мою подорожную: с ней эти нехристи, королевские стражи, должны пропустить вас в шахты. Бургомистр наклонился ближе и добавил, что рассказать о находках мы должны только ему.",
+        "Very well.  Give the password.": "Хорошо. Назовите пароль.",
+        "Very well.  You'll have a long afterlife to consider your mistake": "Что ж, хорошо. У вас будет долгая загробная жизнь, чтобы обдумать свою ошибку",
+        "Volcano Entry Level": "Вулкан, входной уровень",
+        "Volcano Lavarun": "Вулкан, лавовый поток",
+        "Volcano Reactor Level": "Вулкан, машинный уровень",
+        "Wait until they see the eyes, said one to another.": "«Погоди, вот увидят они глаза», — сказал один другому.",
+        "Wait until they're brought back to the Mayor.": "Подождать, пока мы не приведём их к бургомистру.",
+        "We approached the golem that seemed to be their leader.  He told us that without the password, we should not come near.": "Мы подошли к голему, который казался у них главным. Он сказал, что без пароля приближаться нельзя.",
+        "We came across many, many barrels of mined eternium.  The Eternal was no doubt nearby, feeding of the stuff for its power.  I hoped we reached the Eternal before he got too far along.": "Нам попалось множество бочек с добытым этерниумом. Вечный наверняка был рядом и черпал из него силу. Я надеялся, что мы доберёмся до него, пока он не зашёл слишком далеко.",
+        "We came across more Kivex, howling and rushing at us.": "Нам попались новые кивексы: они с воем бросились на нас.",
+        "We came across more mutants with a hideous disposition.": "Нам попались новые мутанты, и нрав у них был омерзительный.",
+        "We came across some Kivex that were howling and running about in a frenzy.  There was loose unrefined Eternium on the floor, which seemed to be the focus of their antics.": "Нам попались кивексы, которые выли и метались как безумные. На полу был рассыпан неочищенный этерниум — похоже, он и сводил их с ума.",
+        "We came to a group of large buildings in the center of town, where the houses of the aldermen and wealthy merchants stood.": "Мы подошли к нескольким большим домам в центре города. Здесь жили старейшины и богатые купцы.",
+        "We came to a large temple with large painted symbols over the door.  Enter?": "Мы подошли к большому храму. Над дверью были нарисованы большие символы. Войти?",
+        "We came to a small merchant's shop with brightly colored beams of cloth on either side of the doorway.  Enter?": "Мы подошли к небольшой лавке. По обеим сторонам двери лежали рулоны яркой ткани. Войти?",
+        "We came to an old tower. Enter?": "Мы подошли к старой башне. Войти?",
+        "We came to the village of Tosspot.  The hardwood homes and shops were teeming with all manner of people, a crossroads of Eternia right here in the South Sea.": "Мы пришли в селение Тосспот. Среди домов и лавок из крепкого дерева кишел самый разный народ: настоящий перекрёсток Этернии посреди Южного моря.",
+        "We cannot possibly accept this offer.  It must be a trick!.": "Нельзя принимать это предложение. Это наверняка ловушка!",
+        "We could walk along the thin stream of lava coursing through the corridor.": "По коридору бежал узкий ручей лавы, но пройти вдоль него было можно.",
+        "We decended into the caverns beneath the house.  The rough hewn rock walls were a shock after the opulence of the house.  The ground was covered with dirt and loose rock.": "Мы спустились в пещеры под домом. После роскоши дома грубо вытесанные стены поражали. Пол был усыпан землёй и камнями.",
+        "We did it! The Eternal crumpled to the ground and disappeared, presumably banished back him home in the Land Beyond.": "У нас получилось! Вечный рухнул на землю и исчез. Надо думать, его изгнали обратно домой, в Запредельную землю.",
+        "We don't know anything about that.": "Мы ничего об этом не знаем.",
+        "We don't know you strangers, and it is brainless to speak of Jaffrans in mixed company": "Мы вас, чужаков, не знаем, а болтать о джафранцах при посторонних — верх глупости",
+        "We encountered the dreaded giant scorpions.": "Нам встретились страшные гигантские скорпионы.",
+        "We entered a dimly lit chamber with an altar made of hard wood sitting against one wall. In front of the altar was a hand-woven rug, covered in intricate designs.": "Мы вошли в полутёмный зал. У стены стоял алтарь из твёрдого дерева, а перед ним лежал сотканный вручную коврик с затейливым узором.",
+        "We entered a room containing barrels, large chests and various boxes.": "Мы вошли в комнату с бочками, большими сундуками и всевозможными ящиками.",
+        "We entered into a large room lined with flaring lamps on either side. At the far end were twin crackling fireplaces set behind a large oak desk. There house clearly was lived in, but nobody appeared to be home.": "Мы вошли в большую комнату, где по обеим стенам горели лампы. В дальнем конце, за большим дубовым столом, потрескивали два камина. В доме явно жили, но хозяев, похоже, не было.",
+        "We entered the Merchant's shop.  The reams of cloth for sale weren't of much interest to us.  There were other merchants with other wares, however.": "Мы вошли в лавку купца. Рулоны ткани нас не заинтересовали, но тут были и другие торговцы с другими товарами.",
+        "We finally found the Baron, his son Silas, and the remaining contingent of Moreans. They were overjoyed at the sight of us. \"A rescue, a rescue!\" the Baron shouted.": "Наконец мы нашли барона, его сына Сайласа и последних морейцев. Увидев нас, они пришли в восторг. «Спасены, спасены!» — закричал барон.",
+        "We found a treasure worth of the ancients.  Gold was strewn about the room, in huge heaping piles.  There were fine goblets, a gold crown, gemstones, shining shields, and glittering swords.": "Мы нашли сокровища, достойные древних. Золото грудами лежало по всей комнате. Тут были изящные кубки, золотая корона, самоцветы, сияющие щиты и сверкающие мечи.",
+        "We found many kingsmen resting and playing games of cards and dice.  They were not friendly.": "Множество королевских стражей отдыхало здесь за картами и костями. Нам они были не рады.",
+        "We had to stop the Eternal from being summoned by the Kyparissians, or stop it if they had already succeeded.": "Надо не дать кипариссийцам призвать Вечного, а если они уже успели — остановить его.",
+        "We have agreed to kill a powerful undead, a minor lich called the DreadLord.  In exchange, a half-bogan has given us the password to a treasure trove on the third level:  NEVERWINTER.": "Мы согласились убить могучую нежить — малого лича по прозвищу Повелитель Ужаса. Взамен полубоган открыл нам пароль к сокровищнице на третьем уровне: НЕВЕРВИНТЕР.",
+        "We heard a loud thrashing about, and a low, alien voice called out:  Soon mortal Kyparissians, soon, I shall break these bonds.  You cannot hold me, no matter what you cook up.": "Раздался громкий шум, словно кто-то рвался из цепей, и низкий, нечеловеческий голос произнёс: «Скоро, смертные кипариссийцы, скоро я разорву эти путы. Вам меня не удержать, что бы вы ни стряпали».",
+        "We heard raised voices coming from the north.  We could not make out what they're saying, but they sounded frightened and angry.": "С севера доносились громкие голоса. Слов мы не разобрали, но голоса были испуганные и злые.",
+        "We heard the cries and roars of many a beast echoing off the cavern walls.  We wondered if perhaps this wasn't the best way.": "От стен пещеры отдавались вопли и рёв множества зверей. Мы засомневались, лучший ли это путь.",
+        "We looked for some time, but found nothing of interest. The desk contained innumerable papers filled with senseless scribbles.": "Мы долго искали, но ничего интересного не нашли. В столе лежало бесчисленное множество бумаг с бессмысленными каракулями.",
+        "We met the mayor.  He was attired in fine cloth and leather garments, and wore the look of a person with many things weighing upon his mind.": "Мы встретились с бургомистром. На нём была одежда из тонкого сукна и кожи, а вид — как у человека, на которого навалилось слишком много забот.",
+        "We must be getting close.  I can almost feel the Eternal near.": "Должно быть, мы уже близко. Я почти чувствую, что Вечный рядом.",
+        "We recoiled at the sight of two shambling horrors.": "Мы отпрянули: к нам ковыляли два чудовища.",
+        "We returned to the bodies of the Morean barbarians.": "Мы вернулись к телам морейских варваров.",
+        "We sailed on a windjammer. We were to make a quick stop on an island called Tosspot to resupply, then on to the Land Beyond. After many days of hugging the coast of Kyparissia, I was pleased to be in open seas.  And Lotharien the Dreamer was in unusually high spirits.": "Мы шли на паруснике. Собирались ненадолго зайти на остров Тосспот, пополнить припасы, а оттуда — в Запредельную землю. Много дней мы жались к берегам Кипариссии, и я был рад выйти в открытое море. А Сновидица Лотариен была на редкость весела.",
+        "We saw more of the horrors, but we were ready to send them to their doom.  We cursed the mutants as we waded in.": "Впереди показались новые чудовища, но мы были готовы отправить их на верную гибель. Проклиная мутантов, мы бросились в бой.",
+        "We saw several kingsmen keeping guard outside, and through the windows, many more inside.  Enter?": "Снаружи дом охраняли несколько королевских стражей, а в окнах виднелось ещё много. Войти?",
+        "We spoke with the mayor": "Мы поговорили с бургомистром",
+        "We stood in front of the altar and considered what we might say to whoever (or whatever) was listening. What came to mind was....": "Мы стояли перед алтарём и думали, что сказать тому, кто нас слушает. Или чему. На ум не шло…",
+        "We stood on the rug. Once again, the only thing that came to mind was...": "Мы встали на коврик. И снова на ум не шло…",
+        "We took the path toward the seedy, unkempt section of Tosspot.": "Мы пошли по тропе в захудалую, неопрятную часть Тосспота.",
+        "We walked into a room full of angry, swarming mutants.": "Мы вошли в комнату, кишащую злобными мутантами.",
+        "We wish to give everything we have to your Temple.": "Мы хотим отдать вашему храму всё, что у нас есть.",
+        "We'll donate 10 GP.": "Мы пожертвуем 10 зм.",
+        "We'll donate 25 GP.": "Мы пожертвуем 25 зм.",
+        "We'll donate 5 GP.": "Мы пожертвуем 5 зм.",
+        "We'll donate 50 GP.": "Мы пожертвуем 50 зм.",
+        "We'll donate 500 GP for a raise dead incantation.": "Мы пожертвуем 500 зм за воскрешение мёртвых.",
+        "We'll talk when you bring that sword.  Something for something, as my father used to say.": "Поговорим, когда принесёте меч. Услуга за услугу, как говаривал мой отец.",
+        "We've got more than that.  We found this blood-stained knife.": "Это ещё не всё. Мы нашли этот окровавленный нож.",
+        "We've heard of an underground entrance, but it's harder to find than a burr in your beard.  The main entrance cave cannot be breached.  The warding magic is far too strong.": "Слыхали мы о подземном ходе, но найти его труднее, чем репей в бороде. Через главный вход не пробиться: охранные чары слишком сильны.",
+        "Wearing armor is unpleasant at times.  Like now.": "Иногда носить доспехи — сущее мучение. Вот как сейчас.",
+        "Well done! Each party member gains an additional 1000 experience points. You may explore further if you wish. Near the Tosspot docks, you'll find an exit spot from this tome, so you take your characters on other adventures.": "Отличная работа! Каждый в партии получает ещё 1000 очков опыта. Если хотите, продолжайте исследовать остров. У пристани Тосспота есть выход из этого тома: оттуда ваши персонажи смогут отправиться в другие приключения.",
+        "Well, I suppose we can forget about the DreadLord quest.  That Bogan just led us to a trap.  And if I ever see him again...": "Что ж, о задании с Повелителем Ужаса, похоже, можно забыть. Этот боган просто заманил нас в ловушку. Ну, попадись он мне ещё раз…",
+        "Well, because the Baron was so secretive about his mine, and worked it slowly with only his closest associates, some said that it was not a gemstone mine at all--that it was really Eternium.": "Барон так скрывал свой рудник и разрабатывал его так неспешно, лишь с самыми близкими помощниками, что пошли слухи: никакие там не драгоценные камни, а этерниум.",
+        "Well, well.  You do have some talent.  We'll give you the training.": "Так, так. А у вас и правда есть талант. Мы вас обучим.",
+        "Well?  Do we have a deal?  The password is on my lips!": "Ну что, по рукам? Пароль вертится у меня на языке!",
+        "What do you want us to do?": "Что мы должны сделать?",
+        "What else do you want to discuss?": "О чём ещё вы хотите поговорить?",
+        "What were your plans with the Moreans?": "Что вы собирались делать с морейцами?",
+        "When shaken, this orb emits an alarm.": "Если эту сферу встряхнуть, она поднимает тревогу.",
+        "When used, this wand creates a serpent that defends its owner.": "Если применить эту палочку, появится змея, которая защищает хозяина.",
+        "Why don't you simply flee?  Tell the world above that I am coming!  I should have heralds to trumpet my appearance.": "Почему бы вам просто не убежать? Расскажите миру наверху, что я иду! Мне нужны глашатаи, чтобы трубить о моём приходе.",
+        "Why not leave? I feel certain that there's an Eternal in our future, and I didn't sign up for heroic death.  That's for Talantans.": "Может, уйдём? Чую, впереди нас ждёт Вечный, а на геройскую смерть я не подписывалась. Это для талантцев.",
+        "Why provide preset characters? Simple. If you're interested in telling a complex story, where personalities conflict, it helps if you know who some of the characters are.  Even simple dialogshow statements can be sarcastic, somber, terse, or poetic based on who's talking.": "Зачем нужны готовые персонажи? Всё просто. Если хочется рассказать сложную историю, где сталкиваются характеры, полезно знать, кто эти персонажи. Даже простые реплики могут быть язвительными, мрачными, отрывистыми или поэтичными — смотря кто говорит.",
+        "With a last fizzle, the force field sputters and dies away.": "Силовое поле шипит в последний раз и гаснет.",
+        "Wormy Sheaves, the proprietor of the Book and Bead, was a lively looking woman with a piercing gaze.": "Уорми Шивз, хозяйка «Книги и бусины», оказалась живой женщиной с пронзительным взглядом.",
+        "Wormy stood expectantly, her hands clasped behind her back.  May I help you?": "Уорми выжидающе стояла, сложив руки за спиной. «Могу я вам помочь?»",
+        "Wormy's Book and Bead": "«Книга и бусина»",
+        "Yes": "Да",
+        "Yes yes!  Strong, strong and powerful you are!  We will crush the undead, their bones are silt for our sewers!  No, I haven't forgotten!  (He lowers his voice to a whisper)  The password is NEVERWINTER.  Remember, the room with 6 golems, on the third level.": "Да, да! Сильные, сильные вы и могучие! Мы раздавим нежить, её кости — ил для наших сточных канав! Нет, я не забыл! (Он переходит на шёпот.) Пароль — НЕВЕРВИНТЕР. Запомните: комната с 6 големами, на третьем уровне.",
+        "Yes, we'll accept the quest to kill the Lich": "Да, мы убьём лича",
+        "Yet another body.  This one was holding a book.": "Ещё одно тело. В руках у него была книга.",
+        "You are all convinced that the items in this room are junk.  You are correct.": "Вы все убеждены, что вещи в этой комнате — хлам. И вы правы.",
+        "You are correct.  You may enter.": "Верно. Можете войти.",
+        "You are suddenly attacked by some horrible creatures.": "На вас внезапно нападают какие-то жуткие твари.",
+        "You avoid him, and he crows happily as you walk away.  His dignity has been preserved with his girlfriend, who gives him a hug.": "Вы проходите мимо, а он радостно горланит вам вслед. Его достоинство в глазах подружки спасено, и она его обнимает.",
+        "You avoid them and go on your way.": "Вы обходите их и идёте своей дорогой.",
+        "You cannot make out the language of this scroll.": "Язык этого свитка вам неизвестен.",
+        "You cannot raise the Dreamspell ability (Good Lord, you want to unbalance the game?))": "Навык «Чары снов» нельзя повысить (помилуйте, вы хотите нарушить баланс игры?)",
+        "You cannot read the writing in this book, but judging from the illustrations, it's some sort of travel guide.": "Прочесть эту книгу вы не можете, но, судя по картинкам, это какой-то путеводитель.",
+        "You control Lotharien in combat": "В бою Лотариен управляете вы",
+        "You control this character in combat": "В бою этим персонажем управляете вы",
+        "You encounter some Dark Acolytes.": "Вы встречаете тёмных послушников.",
+        "You encounter some Dune Hounds.": "Вы встречаете песчаных гончих.",
+        "You encounter some Giant Rats.": "Вы встречаете гигантских крыс.",
+        "You encounter some Giant Scorpions.": "Вы встречаете гигантских скорпионов.",
+        "You encounter some Moebis Demons.": "Вы встречаете демонов Мёбиса.",
+        "You encounter some Poison Frogs.": "Вы встречаете ядовитых жаб.",
+        "You encounter some Rock Rattlers.": "Вы встречаете каменных гремучек.",
+        "You encounter some Skeleton Axemans.": "Вы встречаете скелетов-секироносцев.",
+        "You encounter some Skeleton Duellists.": "Вы встречаете скелетов-дуэлянтов.",
+        "You encounter some Skeleton Fighters.": "Вы встречаете скелетов-бойцов.",
+        "You encounter some Skeleton Warriors.": "Вы встречаете скелетов-воинов.",
+        "You encounter some Thunder Hulks.": "Вы встречаете грозовых громадин.",
+        "You encounter some Trolls.": "Вы встречаете троллей.",
+        "You handled the situation well, [CreatureA.Name].  Not every direspectful yokel needs to be smashed down.  You gain 1 skill point.": "Вы достойно вышли из положения, [CreatureA.Name]. Не каждого неучтивого деревенщину надо бить по голове. Вы получаете 1 очко навыков.",
+        "You have only [Local.IntegerB] of the 5 ingredients.": "У вас только [Local.IntegerB] из 5 составляющих.",
+        "You have such short life spans, you mortals.  It's really no loss if I make it a bit shorter.  Who mourns for a few flies?": "Век ваш и так короток, смертные. Невелика беда, если я его ещё немного укорочу. Кто станет оплакивать горстку мух?",
+        "You hear a hissing sound and then a sharp explosion as several  rocks blast out from the walls around you.": "Вы слышите шипение, потом резкий взрыв, и из стен вокруг вылетают камни.",
+        "You hear someone rustling around inside, cursing and tossing books around.": "Слышно, как внутри кто-то возится, бранится и швыряет книги.",
+        "You hear strange, discordant sound, and a buttery, oversweet scent fills the air.  You lie down as an irresistible urge to sleep overcomes you.  As your eyes close, you see three greenish creatures enter the room.  One chuckles, \"Dibs on that sword!\"": "Раздаётся странный, нестройный звук, и воздух наполняет маслянистый, приторный запах. Вас неудержимо клонит в сон, и вы ложитесь. Глаза уже слипаются, когда в комнату входят трое зеленоватых существ. Один хихикает: «Чур, меч мой!»",
+        "You hear the crackle and hum of the force field ahead, but it seems rather weak.": "Впереди трещит и гудит силовое поле, но, похоже, оно совсем слабое.",
+        "You hear the crackle and hum of the force field ahead, but it seems somewhat weakened.": "Впереди трещит и гудит силовое поле, но, похоже, оно немного ослабло.",
+        "You hear the crackle and hum of the full-strength force field ahead.": "Впереди трещит и гудит силовое поле в полную мощь.",
+        "You may don the shield, but you will not be able to cast spells while it's worn.": "Щит надеть можно, но с ним нельзя колдовать.",
+        "You may don the shield, but you will not be able to use martial arts in combat,": "Щит надеть можно, но с ним не применить боевые искусства.",
+        "You must make a modified Lust roll.  Success requires a [Local.IntegerB] or more.": "Вы проходите проверку похоти: нужно [Local.IntegerB] или больше.",
+        "You ponder for a moment on how to react to this unexpected development.": "Вы на миг задумываетесь, как ответить на такой неожиданный поворот.",
+        "You scour the bookshelves looking for anthing of interest. Only a few books appear to be of any value and even they are questionable.": "Вы обшариваете книжные полки. Хоть какую-то ценность, похоже, имеют лишь несколько книг, да и те сомнительны.",
+        "You showed a sudden interest in Percival, but your manner disconcerted him.  He gently disengaged from the conversation.": "Вы вдруг проявили к Персивалю интерес, но так, что он смутился. Он вежливо закончил разговор.",
+        "You're not allowed to venture down those stairs.": "Спускаться по этой лестнице вам нельзя.",
+        "You're senseless beasts. Animals. I wish I were back in South Reach, among civilization.": "Вы безмозглые звери. Животные. Вернуться бы мне в Южный предел, к цивилизации.",
+        "You've come to a pit that extends down into inky blackness.  Now I need Agility rolls for each of you, to see if you slide in.": "Перед вами яма, уходящая в чернильную тьму. Теперь каждый проходит проверку ловкости: не соскользнёт ли он вниз.",
+        "Your efforts to engage the madman in conversation are commendable, but alas, futile.  The Sea Mage has a surprise advantage.": "Похвально, что вы попытались поговорить с безумцем, но, увы, напрасно. Морской маг нападает внезапно.",
+        "[CreatureA.Name] feels odd, and a bit awkward.": "[CreatureA.Name] чувствует себя странно и немного неуклюже.",
+        "[CreatureA.Name] feels stronger.": "[CreatureA.Name] чувствует прилив сил.",
+        "[CreatureA.Name] gets a permanent Intelligence increase!": "[CreatureA.Name] навсегда становится умнее!",
+        "[CreatureA.Name] must make a modified Wrath roll. You need a [Local.IntegerB] or less.": "[CreatureA.Name] проходит проверку гнева: нужно [Local.IntegerB] или меньше.",
+        "[CreatureA.Name] must make an Agility roll of [Local.IntegerA] or less": "[CreatureA.Name] проходит проверку ловкости: нужно [Local.IntegerA] или меньше",
+        "[CreatureA.Name] reels back in horrifying agony!": "[CreatureA.Name] отшатывается в ужасных муках!",
+        "[CreatureA.Name] suffers [Local.IntegerA] in damage.": "[CreatureA.Name] получает [Local.IntegerA] урона.",
+        "[CreatureA.Name] suffers [Local.IntegerC] damage from the fall.": "[CreatureA.Name] получает [Local.IntegerC] урона от падения.",
+        "[CreatureA.Name], I need a roll vs. Agility.": "[CreatureA.Name], мне нужна ваша проверка ловкости.",
+        "[CreatureNow.Name]  suffers a tremendous head blow and is stunned for a few turns.": "Страшный удар по голове на несколько ходов оглушает [CreatureNow.Name:acc].",
+        "[CreatureNow.Name] acts...": "[CreatureNow.Name] действует…",
+        "[CreatureNow.Name] finds the [ItemNow.Name] foul and fettid.": "[CreatureNow.Name] морщится: [ItemNow.Name] — мерзкая, вонючая гадость.",
+        "[CreatureNow.Name] has cut off the head of the [CreatureTarget.Name]!": "[CreatureNow.Name] одним ударом обезглавливает [CreatureTarget.Name:acc]!",
+        "[CreatureNow.Name] is stunned": "[CreatureNow.Name] не может пошевелиться",
+        "[CreatureNow.Name] is surprised at the Sea Mage's sudden aggression.": "[CreatureNow.Name] в растерянности: Морской маг напал слишком внезапно.",
+        "[CreatureNow.Name] is surprised by the bears": "[CreatureNow.Name] в растерянности: медведи напали внезапно",
+        "[CreatureNow.Name] lands a critical strike on [CreatureTarget.Name]": "[CreatureNow.Name] наносит критический удар. Цель: [CreatureTarget.Name]",
+        "[CreatureNow.Name] must make a Will roll.  You need a [Local.IntegerB] or less for success.": "[CreatureNow.Name] проходит проверку воли: нужно [Local.IntegerB] или меньше.",
+        "[CreatureNow.Name] must make a modified Intelligence roll. You need a [Local.IntegerB] or less.": "[CreatureNow.Name] проходит проверку интеллекта: нужно [Local.IntegerB] или меньше.",
+        "[CreatureNow.Name] suffers a severe head blow and gets -1 on attack rolls for 1 turn.": "[CreatureNow.Name] получает сильный удар по голове: -1 к атаке на 1 ход.",
+        "[CreatureNow.Name] suffers a severe head blow and gets a mild penalty on attack rolls for a few turns.": "[CreatureNow.Name] получает сильный удар по голове: небольшой штраф к атаке на несколько ходов.",
+        "[CreatureNow.Name] suffers a skull-splitting head blow, taking [Global.DamageRoll] extra damage, and is stunned for several turns.": "[CreatureNow.Name] получает удар, от которого трещит череп: ещё [Global.DamageRoll] урона и оглушение на несколько ходов.",
+        "[CreatureNow.Name] suffers a tough head blow, but barely escapes further damage.": "[CreatureNow.Name] получает крепкий удар по голове и чудом отделывается испугом.",
+        "[CreatureNow.Name] suffers a tough head blow, but luckily escapes further damage.": "[CreatureNow.Name] получает крепкий удар по голове, но, к счастью, этим всё и кончается.",
+        "[CreatureNow.Name] suffers a tremendous head blow and gets a mild penalty to defense and attack rolls for several turns.": "[CreatureNow.Name] получает страшный удар по голове: небольшой штраф к защите и атаке на несколько ходов.",
+        "[CreatureTarget.Name] feels much healthier.": "[CreatureTarget.Name] чувствует себя гораздо лучше.",
+        "[CreatureTarget.Name] quaffs the potion. It has a bitter taste.": "[CreatureTarget.Name] выпивает зелье. Оно горчит.",
+        "[CreatureTarget.Name] suffers [Local.IntegerC] damage": "[CreatureTarget.Name] получает [Local.IntegerC] урона",
+        "[ItemNow.Name] and [Local.IntegerA]": "[ItemNow.Name] и [Local.IntegerA]",
+        "[ItemNow.Name] is set with desc = true": "[ItemNow.Name]: описание задано",
+        "[Local.ByteA] arrows spring out from the wall and strike [CreatureA.Name].": "Из стены вылетают стрелы: [CreatureA.Name] принимает на себя [Local.ByteA].",
+        "backstab": "backstab",
+        "blazing pit": "blazing pit",
+        "bogangave": "bogangave",
+        "brandhealthy": "brandhealthy",
+        "deadweight": "deadweight",
+        "down to 4": "На уровень 4",
+        "downto3": "На уровень 3",
+        "downtodemon": "Вниз, к демону",
+        "drinking giant": "drinking giant",
+        "enter volcan": "Вход в вулкан",
+        "eternium lit": "eternium lit",
+        "exit to island from menagerie": "Выход на остров",
+        "harhealthy": "harhealthy",
+        "harth": "harth",
+        "harthrun": "harthrun",
+        "harthspell": "harthspell",
+        "harthstrong": "harthstrong",
+        "harthweak": "harthweak",
+        "hit": "попадание",
+        "kivex": "kivex",
+        "knife found": "knife found",
+        "menagerie place": "Зверинец",
+        "murder solved": "murder solved",
+        "neck": "neck",
+        "npc": "Персонаж рассказчика",
+        "pitdownto4": "Яма, на уровень 4",
+        "raw eternium": "raw eternium",
+        "sirbrand": "sirbrand",
+        "sirbrandrun": "sirbrandrun",
+        "sirbrandstrong": "sirbrandstrong",
+        "sirbrandweak": "sirbrandweak",
+        "smellit": "smellit",
+        "tolev2": "На уровень 2",
+        "torch": "torch",
+        "torch lit": "torch lit",
+        "up to 2": "На уровень 2",
+        "up to 3": "На уровень 3",
+        "uptolev1": "На уровень 1"
+    },
+    "names": {
+        "+1 Club": {
+            "nom": "Дубина +1",
+            "acc": "дубину +1"
+        },
+        "+2 Wooden Staff": {
+            "nom": "Деревянный посох +2",
+            "acc": "деревянный посох +2"
+        },
+        "1550 Gold Pieces": {
+            "nom": "1550 золотых",
+            "acc": "1550 золотых"
+        },
+        "2-Handed Battle Axe": {
+            "nom": "Двуручная секира",
+            "acc": "двуручную секиру"
+        },
+        "2-Handed Sword": {
+            "nom": "Двуручный меч",
+            "acc": "двуручный меч"
+        },
+        "Amber Potion of Healing": {
+            "nom": "Янтарное зелье лечения",
+            "acc": "янтарное зелье лечения"
+        },
+        "Amberheal Potion": {
+            "nom": "Янтарное зелье лечения",
+            "acc": "янтарное зелье лечения"
+        },
+        "Amulet of Evermore": {
+            "nom": "Амулет Вечности",
+            "acc": "амулет Вечности"
+        },
+        "Amulet of Protection": {
+            "nom": "Амулет защиты",
+            "acc": "амулет защиты"
+        },
+        "Amulet of Warding": {
+            "nom": "Охранный амулет",
+            "acc": "охранный амулет"
+        },
+        "Angelfire": {
+            "nom": "Ангельский огонь",
+            "acc": "ангельский огонь"
+        },
+        "Arliss": "Арлисс",
+        "Armor Merchant": {
+            "nom": "Торговец доспехами",
+            "acc": "торговца доспехами"
+        },
+        "Bag of Salt": {
+            "nom": "Мешочек соли",
+            "acc": "мешочек соли"
+        },
+        "Bag of Spices": {
+            "nom": "Мешочек пряностей",
+            "acc": "мешочек пряностей"
+        },
+        "Bane Dagger": {
+            "nom": "Губительный кинжал",
+            "acc": "губительный кинжал"
+        },
+        "Barkeeper Bertram": {
+            "nom": "Трактирщик Бертрам",
+            "acc": "трактирщика Бертрама"
+        },
+        "Baron Hurchin": {
+            "nom": "Барон Хурчин",
+            "acc": "барона Хурчина"
+        },
+        "Beatrix": {
+            "nom": "Беатрикс",
+            "acc": "Беатрикс"
+        },
+        "Bent Coin": {
+            "nom": "Погнутая монета",
+            "acc": "погнутую монету"
+        },
+        "Blood Acolyte": {
+            "nom": "Кровавый послушник",
+            "acc": "кровавого послушника"
+        },
+        "Bloodaxe": {
+            "nom": "Кровавая секира",
+            "acc": "Кровавую секиру"
+        },
+        "Blue Potion": {
+            "nom": "Синее зелье",
+            "acc": "синее зелье"
+        },
+        "Bone": {
+            "nom": "Кость",
+            "acc": "кость"
+        },
+        "Book and Bead": "Книга и бусина",
+        "Book of Health": {
+            "nom": "Книга здоровья",
+            "acc": "книгу здоровья"
+        },
+        "Book of Spice": {
+            "nom": "Книга пряностей",
+            "acc": "книгу пряностей"
+        },
+        "Brass Key": {
+            "nom": "Латунный ключ",
+            "acc": "латунный ключ"
+        },
+        "Bubbling Potion": {
+            "nom": "Бурлящее зелье",
+            "acc": "бурлящее зелье"
+        },
+        "Captain": {
+            "nom": "Капитан",
+            "acc": "капитана"
+        },
+        "Cellar": "Подвал",
+        "Chest": {
+            "nom": "Сундук",
+            "acc": "сундук"
+        },
+        "Clear Potion": {
+            "nom": "Прозрачное зелье",
+            "acc": "прозрачное зелье"
+        },
+        "Cloth Merchant": {
+            "nom": "Торговец тканями",
+            "acc": "торговца тканями"
+        },
+        "Cloud Dragon": {
+            "nom": "Облачный дракон",
+            "acc": "облачного дракона"
+        },
+        "Crazed Man": {
+            "nom": "Безумец",
+            "acc": "безумца"
+        },
+        "Crimson Lens": {
+            "nom": "Багровая линза",
+            "acc": "багровую линзу"
+        },
+        "Crossbow": {
+            "nom": "Арбалет",
+            "acc": "арбалет"
+        },
+        "Crystal Lens": {
+            "nom": "Хрустальная линза",
+            "acc": "хрустальную линзу"
+        },
+        "Cutter": {
+            "nom": "Каттер",
+            "acc": "Каттера"
+        },
+        "Dark Cleric": {
+            "nom": "Тёмный клирик",
+            "acc": "тёмного клирика"
+        },
+        "Dark Urgoteth": {
+            "nom": "Тёмный урготет",
+            "acc": "тёмного урготета"
+        },
+        "Deathcaster": {
+            "nom": "Смертотворец",
+            "acc": "смертотворца"
+        },
+        "Demon Archer": {
+            "nom": "Демон-лучник",
+            "acc": "демона-лучника"
+        },
+        "Demonic Dragon": {
+            "nom": "Демонический дракон",
+            "acc": "демонического дракона"
+        },
+        "Diary": {
+            "nom": "Дневник",
+            "acc": "дневник"
+        },
+        "Dozen Arrows Trap": "Дюжина стрел",
+        "Dracolisk": {
+            "nom": "Драколиск",
+            "acc": "драколиска"
+        },
+        "Dread Wolf": {
+            "nom": "Жуткий волк",
+            "acc": "жуткого волка"
+        },
+        "Dreamspell": {
+            "nom": "Чары снов",
+            "acc": "чары снов"
+        },
+        "Durge": {
+            "nom": "Дург",
+            "acc": "Дурга"
+        },
+        "Durth": {
+            "nom": "Дург",
+            "acc": "Дурга"
+        },
+        "Earth Elemental": {
+            "nom": "Земляной элементаль",
+            "acc": "земляного элементаля"
+        },
+        "Earthen Demon": {
+            "nom": "Земляной демон",
+            "acc": "земляного демона"
+        },
+        "Emerald Lens": {
+            "nom": "Изумрудная линза",
+            "acc": "изумрудную линзу"
+        },
+        "Eternal": {
+            "nom": "Вечный",
+            "acc": "Вечного"
+        },
+        "Eternium Crystal": {
+            "nom": "Кристалл этерниума",
+            "acc": "кристалл этерниума"
+        },
+        "Eternium Draught": {
+            "nom": "Настой этерниума",
+            "acc": "настой этерниума"
+        },
+        "Firefoe Plate": {
+            "nom": "Латы огнеборца",
+            "acc": "латы огнеборца"
+        },
+        "Fish and Produce Market": "Рыбные и овощные ряды",
+        "Friar Chance": {
+            "nom": "Брат Чанс",
+            "acc": "брата Чанса"
+        },
+        "Gas Blast": "Газовый взрыв",
+        "Ghost Rat": {
+            "nom": "Призрачная крыса",
+            "acc": "призрачную крысу"
+        },
+        "Glittering Gem": {
+            "nom": "Сверкающий самоцвет",
+            "acc": "сверкающий самоцвет"
+        },
+        "Globe of Ice": {
+            "nom": "Ледяной шар",
+            "acc": "ледяной шар"
+        },
+        "Glowfinder": {
+            "nom": "Искатель света",
+            "acc": "Искатель света"
+        },
+        "Gold Crown": {
+            "nom": "Золотая корона",
+            "acc": "золотую корону"
+        },
+        "Gold Dragon": {
+            "nom": "Золотой дракон",
+            "acc": "золотого дракона"
+        },
+        "Grey Key": {
+            "nom": "Серый ключ",
+            "acc": "серый ключ"
+        },
+        "Griffin": {
+            "nom": "Грифон",
+            "acc": "грифона"
+        },
+        "Guard": {
+            "nom": "Стражник",
+            "acc": "стражника"
+        },
+        "Haelrud's Hammer": {
+            "nom": "Молот Хаэлруда",
+            "acc": "молот Хаэлруда"
+        },
+        "Half Bogan": {
+            "nom": "Полубоган",
+            "acc": "полубогана"
+        },
+        "Half-Bogan": {
+            "nom": "Полубоган",
+            "acc": "полубогана"
+        },
+        "Harklon Long Sword": {
+            "nom": "Харклонский длинный меч",
+            "acc": "харклонский длинный меч"
+        },
+        "Harth": "Харт",
+        "Helm of Drann": {
+            "nom": "Шлем Дранна",
+            "acc": "шлем Дранна"
+        },
+        "Huge Rock": {
+            "nom": "Огромный камень",
+            "acc": "огромный камень"
+        },
+        "I'm poisoned!": "Отравление",
+        "Iceblade": {
+            "nom": "Ледяной клинок",
+            "acc": "ледяной клинок"
+        },
+        "Iron Golem": {
+            "nom": "Железный голем",
+            "acc": "железного голема"
+        },
+        "Iron Trunk": {
+            "nom": "Железный сундук",
+            "acc": "железный сундук"
+        },
+        "Javelin of Slaying": {
+            "nom": "Дротик погибели",
+            "acc": "дротик погибели"
+        },
+        "Journal": {
+            "nom": "Записная книжка",
+            "acc": "записную книжку"
+        },
+        "Kingsman": {
+            "nom": "Королевский страж",
+            "acc": "королевского стража"
+        },
+        "Kingsman Archer": {
+            "nom": "Королевский лучник",
+            "acc": "королевского лучника"
+        },
+        "Kivex Leader": {
+            "nom": "Вожак кивексов",
+            "acc": "вожака кивексов"
+        },
+        "Kivex Shaman": {
+            "nom": "Шаман кивексов",
+            "acc": "шамана кивексов"
+        },
+        "Knife": {
+            "nom": "Нож",
+            "acc": "нож"
+        },
+        "Kulko": "Кулко",
+        "Kyparissian Guard": {
+            "nom": "Кипариссийский стражник",
+            "acc": "кипариссийского стражника"
+        },
+        "Kyparissian Wizard": {
+            "nom": "Кипариссийский волшебник",
+            "acc": "кипариссийского волшебника"
+        },
+        "Lantern": {
+            "nom": "Фонарь",
+            "acc": "фонарь"
+        },
+        "Large Iron Golem": {
+            "nom": "Большой железный голем",
+            "acc": "большого железного голема"
+        },
+        "Leader Barbarian": {
+            "nom": "Вожак варваров",
+            "acc": "вожака варваров"
+        },
+        "Local Yokel": {
+            "nom": "Местный деревенщина",
+            "acc": "местного деревенщину"
+        },
+        "Lotharien": {
+            "nom": "Лотариен",
+            "acc": "Лотариен"
+        },
+        "Lotharien Ruu": {
+            "nom": "Лотариен Руу",
+            "acc": "Лотариен Руу"
+        },
+        "Magic Lantern": {
+            "nom": "Волшебный фонарь",
+            "acc": "волшебный фонарь"
+        },
+        "Masonix Tol": {
+            "nom": "Масоникс Тол",
+            "acc": "Масоникса Тола"
+        },
+        "Master Lich": {
+            "nom": "Лич-хозяин",
+            "acc": "лича-хозяина"
+        },
+        "Mayor": {
+            "nom": "Бургомистр",
+            "acc": "бургомистра"
+        },
+        "Mayor's Home": "Дом бургомистра",
+        "Merchant": {
+            "nom": "Торговец",
+            "acc": "торговца"
+        },
+        "Message": {
+            "nom": "Послание",
+            "acc": "послание"
+        },
+        "Morean": {
+            "nom": "Мореец",
+            "acc": "морейца"
+        },
+        "Morean Barbarian": {
+            "nom": "Морейский варвар",
+            "acc": "морейского варвара"
+        },
+        "Muerte": {
+            "nom": "Муэрте",
+            "acc": "Муэрте"
+        },
+        "Murky Potion": {
+            "nom": "Мутное зелье",
+            "acc": "мутное зелье"
+        },
+        "Note #117": {
+            "nom": "Записка № 117",
+            "acc": "записку № 117"
+        },
+        "Note #26": {
+            "nom": "Записка № 26",
+            "acc": "записку № 26"
+        },
+        "Note #51": {
+            "nom": "Записка № 51",
+            "acc": "записку № 51"
+        },
+        "Notes": {
+            "nom": "Записи",
+            "acc": "записи"
+        },
+        "Odd leaves": {
+            "nom": "Странные листья",
+            "acc": "странные листья"
+        },
+        "Orb of Calling": {
+            "nom": "Сфера зова",
+            "acc": "сферу зова"
+        },
+        "Orb of Passage": {
+            "nom": "Сфера прохода",
+            "acc": "Сферу прохода"
+        },
+        "Orungo": "Орунго",
+        "Paladin Shield": {
+            "nom": "Щит паладина",
+            "acc": "щит паладина"
+        },
+        "Paper": {
+            "nom": "Бумага",
+            "acc": "бумагу"
+        },
+        "Pearly Gem": {
+            "nom": "Жемчужный самоцвет",
+            "acc": "жемчужный самоцвет"
+        },
+        "Percival": {
+            "nom": "Персиваль",
+            "acc": "Персиваля"
+        },
+        "Plate Mail Armor": {
+            "nom": "Латный доспех",
+            "acc": "латный доспех"
+        },
+        "Potion Merchant": {
+            "nom": "Торговец зельями",
+            "acc": "торговца зельями"
+        },
+        "Potion of Restoration": {
+            "nom": "Зелье восстановления",
+            "acc": "зелье восстановления"
+        },
+        "Pulsating Rock": {
+            "nom": "Пульсирующий камень",
+            "acc": "пульсирующий камень"
+        },
+        "Ratling": {
+            "nom": "Крысолюд",
+            "acc": "крысолюда"
+        },
+        "Raw Eternium": {
+            "nom": "Неочищенный этерниум",
+            "acc": "неочищенный этерниум"
+        },
+        "Red Key": {
+            "nom": "Красный ключ",
+            "acc": "красный ключ"
+        },
+        "Rotten Cheese": {
+            "nom": "Тухлый сыр",
+            "acc": "тухлый сыр"
+        },
+        "Sailor": {
+            "nom": "Моряк",
+            "acc": "моряка"
+        },
+        "Scientist": {
+            "nom": "Учёный",
+            "acc": "учёного"
+        },
+        "Scratched Iron Golem": {
+            "nom": "Исцарапанный железный голем",
+            "acc": "исцарапанного железного голема"
+        },
+        "Scroll": "Свиток",
+        "Sea Dragon": {
+            "nom": "Морской дракон",
+            "acc": "морского дракона"
+        },
+        "Sea Mage": {
+            "nom": "Морской маг",
+            "acc": "Морского мага"
+        },
+        "Sea Mage Entry": "Прихожая Морского мага",
+        "Serpent Wand": {
+            "nom": "Змеиная палочка",
+            "acc": "змеиную палочку"
+        },
+        "Servant Lich": {
+            "nom": "Лич-слуга",
+            "acc": "лича-слугу"
+        },
+        "Silas": {
+            "nom": "Сайлас",
+            "acc": "Сайласа"
+        },
+        "Sir Brand": {
+            "nom": "Сэр Бранд",
+            "acc": "сэра Бранда"
+        },
+        "Slaver Orb": {
+            "nom": "Сфера поработителя",
+            "acc": "сферу поработителя"
+        },
+        "Sleepy Guard": {
+            "nom": "Сонный стражник",
+            "acc": "сонного стражника"
+        },
+        "Small Gems": {
+            "nom": "Мелкие самоцветы",
+            "acc": "мелкие самоцветы"
+        },
+        "Spitting Snake": {
+            "nom": "Плюющаяся змея",
+            "acc": "плюющуюся змею"
+        },
+        "Strange Assistant": {
+            "nom": "Странный помощник",
+            "acc": "странного помощника"
+        },
+        "Strange Bottle": {
+            "nom": "Странная бутылка",
+            "acc": "странную бутылку"
+        },
+        "Straw Storage": "Склад соломы",
+        "Summon Swamp Creature": {
+            "nom": "Вызов болотной твари",
+            "acc": "вызов болотной твари"
+        },
+        "Swordturner Plate": {
+            "nom": "Латы против мечей",
+            "acc": "латы против мечей"
+        },
+        "Sylvan Leather": {
+            "nom": "Лесной кожаный доспех",
+            "acc": "лесной кожаный доспех"
+        },
+        "Temple": "Храм",
+        "The Baron's Estate": "Поместье барона",
+        "The Boar's Head Pub": "Трактир «Кабанья голова»",
+        "The Mayor": "Бургомистр",
+        "The Merchants": "Торговцы",
+        "The Pier": "Причал",
+        "Thieve's Tools": {
+            "nom": "Воровские инструменты",
+            "acc": "воровские инструменты"
+        },
+        "Torch": {
+            "nom": "Факел",
+            "acc": "факел"
+        },
+        "Toymaker": {
+            "nom": "Игрушечник",
+            "acc": "игрушечника"
+        },
+        "Toymaker's Cottage": "Дом игрушечника",
+        "Unholy Shield": {
+            "nom": "Нечестивый щит",
+            "acc": "нечестивый щит"
+        },
+        "Upper Cellar": "Верхний подвал",
+        "Upper Library": "Верхняя библиотека",
+        "Various Homes": "Жилые дома",
+        "Violet Gem": {
+            "nom": "Лиловый самоцвет",
+            "acc": "лиловый самоцвет"
+        },
+        "Vorpal Battle Axe": {
+            "nom": "Секира-головорез",
+            "acc": "секиру-головорез"
+        },
+        "Wand of Sparks": {
+            "nom": "Палочка искр",
+            "acc": "палочку искр"
+        },
+        "Wand of Undead Slaying": {
+            "nom": "Палочка гибели нежити",
+            "acc": "палочку гибели нежити"
+        },
+        "Weapon (Bow)": {
+            "nom": "Оружие (лук)",
+            "acc": "оружие (лук)"
+        },
+        "Weapon (staff)": {
+            "nom": "Оружие (посох)",
+            "acc": "оружие (посох)"
+        },
+        "Weapon Merchant": {
+            "nom": "Торговец оружием",
+            "acc": "торговца оружием"
+        },
+        "White Rose Amulet": {
+            "nom": "Амулет белой розы",
+            "acc": "амулет белой розы"
+        },
+        "Woodmaker's Row": "Столярный ряд",
+        "Wormy Sheaves": {
+            "nom": "Уорми Шивз",
+            "acc": "Уорми Шивз"
+        },
+        "Wraith Wizard": {
+            "nom": "Призрачный маг",
+            "acc": "призрачного мага"
+        },
+        "Writ of Passage": {
+            "nom": "Подорожная",
+            "acc": "подорожную"
+        },
+        "Yellow Lens": {
+            "nom": "Жёлтая линза",
+            "acc": "жёлтую линзу"
+        },
+        "Zurish Dwarf": {
+            "nom": "Зурский гном",
+            "acc": "зурского гнома"
+        },
+        "circular stone": {
+            "nom": "Круглый камень",
+            "acc": "круглый камень"
+        },
+        "diamond-shaped stone": {
+            "nom": "Ромбовидный камень",
+            "acc": "ромбовидный камень"
+        },
+        "egg-shaped stone": {
+            "nom": "Яйцевидный камень",
+            "acc": "яйцевидный камень"
+        },
+        "key": {
+            "nom": "Ключ",
+            "acc": "ключ"
+        },
+        "panel": "Огненная панель",
+        "pc": "Рассказчик"
+    },
+    "answers": {
+        "neverwinter": [
+            "Невервинтер"
+        ],
+        "nothing": [
+            "Ничего",
+            "Ничто"
+        ]
+    }
+}

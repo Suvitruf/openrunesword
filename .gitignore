@@ -1,0 +1,13 @@
+# Temporary files. Tests look for an installed RuneSword 2.6.x in work/community
+/work/
+
+# The manuals of the original are not in the public repository, see original/README.md
+/original/RS2Docs/
+
+# Builds
+/build*/
+/out/
+CMakeUserPresets.json
+
+# Python
+__pycache__/

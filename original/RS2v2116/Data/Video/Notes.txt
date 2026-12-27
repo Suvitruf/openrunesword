@@ -1,0 +1,5 @@
+Tutorial Videos
+-------------------
+There are 7 Tutorial Videos on the CD for RuneSword 2. You can run them directly from the CD by opening the CD and double-clicking on the files. Or you can copy them to the /Data/Video folder where you installed RuneSword 2.
+
+We recommend you play the Videos in order, but in reality, you can play them in any order that makes sense to you.

@@ -1,0 +1,1 @@
+These are the models you should use for creating enemy wizards.  Just paste these creatures into your tome encounters, modify their names and graphics (and anything else you care to) .

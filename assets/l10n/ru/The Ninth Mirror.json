@@ -1,0 +1,240 @@
+{
+    "text": {
+        "''Enter the tomb. The creature can be killed. He wants to be killed by now. All-living he his, but he will want death now.'' Again, the man chuckled. ''But he did not always wish it. And the darkness has now rotted what was left of his soul. There will be tricks. He so loved tricks. And madness. There will be madness. But slay it! Kill it and drive it back again.'' Then the old man shouted: ''WITH THE DAGGER! YOU CAN'T KILL WITHOUT THE DAGGER!''": "«Войдите в гробницу. Чудовище можно убить. Теперь оно и само этого хочет. Он бессмертен, но сейчас он жаждет смерти». Старик снова усмехнулся. «Но так было не всегда. Тьма изъела остатки его души. Вас ждут уловки. Он так любил уловки. И безумие. Там будет безумие. Но сразите его! Убейте и загоните обратно во тьму». И тут старик закричал: «КИНЖАЛОМ! БЕЗ КИНЖАЛА ЕГО НЕ УБИТЬ!»",
+        "''Yet he valued himself above his learnings. He would not share. His vows meant nothing in the end. Only power. Darkness and power.'' The old man made no sense. His ramblings only confused us. ''I can see in your eyes you do not know. No, you do not know. But you will. Yes?''": "«Но себя он ценил выше своей науки. Делиться он не желал. Его обеты в конце концов ничего не стоили. Только власть. Тьма и власть». Старик говорил бессвязно, и его бормотание лишь сбивало нас с толку. «Вижу по глазам, вы не знаете. Нет, не знаете. Но узнаете. Да?»",
+        "* Shadow Strength *": "* Сила тени *",
+        "* Vampire Bite *": "* Укус вампира *",
+        "10000": "10000",
+        "A battered torch stand is near the far wall.": "У дальней стены стоит помятая стойка для факела.",
+        "A bellowing disembodied voice shouts: ''BEGONE, FOUL CREATURE!''": "Громовой голос из ниоткуда ревёт: «ПРОЧЬ, МЕРЗКАЯ ТВАРЬ!»",
+        "A bellowing voice says, ''YOU MAY PASS FOREVER.''": "Громовой голос произносит: «ВЫ МОЖЕТЕ ПРОХОДИТЬ ВСЕГДА».",
+        "A bellowing voice says, ''YOU MAY PASS ONCE.''": "Громовой голос произносит: «ВЫ МОЖЕТЕ ПРОЙТИ ОДИН РАЗ».",
+        "A bellowing voice says, ''YOU MAY PASS TWICE.''": "Громовой голос произносит: «ВЫ МОЖЕТЕ ПРОЙТИ ДВАЖДЫ».",
+        "A bellowing voice shouts, ''BEGONE, NETHER-BEAST!''": "Громовой голос ревёт: «ПРОЧЬ, ИСЧАДИЕ БЕЗДНЫ!»",
+        "A lone dark hall. At the end, a treasure beyond belief. In between, the terror of ten thousand centuries.": "Одинокий тёмный зал. В конце его — невероятное сокровище. А на пути к нему — ужас десяти тысяч веков.",
+        "A voice echos with laughter around you. ''Such a feeble trick will no work on my minions, little fool!''": "Вокруг вас раскатывается хохочущий голос: «Такая жалкая уловка не подействует на моих слуг, глупец!»",
+        "Allows you to wear various types of Body Armor by negating the Action Point penalty.": "Позволяет носить доспехи: снимает штраф к очкам действия.",
+        "As you reach for the chalice, a cold breeze blows through the room. You hear the soft moan and clatter of bones somewhere near by.": "Вы тянетесь к чаше, и по комнате пробегает холодный ветер. Где-то рядом слышны тихий стон и стук костей.",
+        "As you shuffle about the alcove, your foot kicks something in the dirt.": "Вы бродите по нише и задеваете что-то ногой в грязи.",
+        "As you strike a death blow on [CreatureNow.Name], [CreatureNow.PronounHeShe] reverts back to normal, but near death.": "[CreatureNow.Name] получает смертельный удар и обретает прежний облик, но стоит на пороге смерти.",
+        "Chalice of Salt": "Чаша соли",
+        "Does [CreatureNow.Name] wish to draw a card from the deck?": "[CreatureNow.Name], хотите вытянуть карту из колоды?",
+        "Eat a scoop": "Съесть пригоршню",
+        "Full Stone Bowl": "Полная каменная миска",
+        "Gain +2 to Hit and Damage per Skill Level when attacking with a sword.": "+2 к попаданию и урону за каждый уровень навыка, когда в руке меч.",
+        "Golden Chalice": "Золотая чаша",
+        "He pushed his chair away from the table and stumbled out, leaving us wondering of the mystery and the madness within the Ninth Mirror.": "Он отодвинул стул от стола и, пошатываясь, вышел, а мы остались размышлять о тайне и безумии, что скрыты в Девятом зеркале.",
+        "How many times do you wish to ring the bell?": "Сколько раз вы хотите позвонить в колокольчик?",
+        "I don't want to look into any of these mirrors!": "Я не хочу смотреть ни в одно из этих зеркал!",
+        "I'd love to eat, but I'm dead.": "Я бы с радостью, но мертвецы не едят.",
+        "In the corner of your eye, you catch the flicker of something near the back of this alcove. When you look again, it's gone.": "Краем глаза вы замечаете, как что-то мелькнуло в глубине ниши. Вы всматриваетесь, но там уже ничего нет.",
+        "In the east mirror you see the sun rising over a mountain range. It's breathtaking and all together wonderful. Just peering into the mirror makes you long for a better time and place.": "В восточном зеркале солнце встаёт над горной грядой. От такой красоты захватывает дух. Стоит заглянуть в зеркало, и вас охватывает тоска по лучшим временам и краям.",
+        "In the new mystic torch light, you see strange symbols appearing on the far wall.": "В таинственном свете факела на дальней стене проступают странные знаки.",
+        "In the north mirror you see a landscape. It's rare and beautiful. But on the horizon is a dark cloud. It seems out of place in an otherwise bright sky.": "В северном зеркале виден пейзаж редкой красоты. Но на горизонте темнеет туча. На таком ясном небе ей не место.",
+        "In the south mirror you see a lake, crystal clear and cool. Swiming beneath the surface is a srange lizard-like creature, but you can't make out whether it is diving down into the depths or rising to the surface.": "В южном зеркале лежит озеро, прохладное и прозрачное, как хрусталь. Под водой плывёт странное существо, похожее на ящерицу, но не разобрать, уходит оно в глубину или поднимается наверх.",
+        "Just walk away": "Просто отойти",
+        "Main Entrance": "Главный вход",
+        "No": "Нет",
+        "Nothing happens.": "Ничего не происходит.",
+        "On either wall is an indentation in the shape of a skull.": "На обеих стенах есть углубления в форме черепа.",
+        "One time only.": "Только один раз.",
+        "Out of the ground creep foul creatures....": "Из-под земли выползают мерзкие твари…",
+        "Playing Cards": "Игральные карты",
+        "The Card of Ages": "Карта Веков",
+        "The Card of Bones": "Карта Костей",
+        "The Card of Endless Delights": "Карта Бесконечных Наслаждений",
+        "The Card of Falling": "Карта Падения",
+        "The Card of Fate": "Карта Судьбы",
+        "The Card of Horses": "Карта Лошадей",
+        "The Card of Life": "Карта Жизни",
+        "The Card of Spiders": "Карта Пауков",
+        "The Card of Sunset": "Карта Заката",
+        "The Card of Wonder": "Карта Чудес",
+        "The Card of the Fist": "Карта Кулака",
+        "The Card of the Fool": "Карта Дурака",
+        "The Crypt": "Склеп",
+        "The East": "В восточное",
+        "The Ninth Mirror": "Девятое зеркало",
+        "The North": "В северное",
+        "The South": "В южное",
+        "The Vampire screeches at [CreatureTarget.Name] in fury!": "Вампир в ярости визжит на [CreatureTarget.Name:acc]!",
+        "The Vampire sinks his fangs into [CreatureTarget.Name].": "Вампир вонзает клыки в [CreatureTarget.Name:acc].",
+        "The [CreatureNow.Name] bites at [CreatureTarget.Name]. Roll vs. Lunacy.": "[CreatureNow.Name] кусает [CreatureTarget.Name:acc]. Бросок против безумия.",
+        "The [CreatureNow.Name] grows stronger....": "[CreatureNow.Name] становится сильнее…",
+        "The [CreatureNow.Name] roars as he thrusts his clenched fist into the air.": "[CreatureNow.Name] ревёт и вскидывает сжатый кулак.",
+        "The [ItemNow.Name] strikes a serious blow to the creature. Blood flows freely from its chest.": "[ItemNow.Name] наносит чудовищу тяжёлую рану. Из его груди хлещет кровь.",
+        "The bellowing voice shouts, ''AWAY FROM ME, YOU FOUL THING!''": "Громовой голос ревёт: «ПРОЧЬ ОТ МЕНЯ, МЕРЗКАЯ ТВАРЬ!»",
+        "The bellowing voice shouts, ''NO FURTHER, INHUMAN THING!''": "Громовой голос ревёт: «НИ ШАГУ ДАЛЬШЕ, НЕЛЮДЬ!»",
+        "The cask is over flowing with greenish salt. The smell is enough to put the dead to rest!": "Бочонок переполнен зеленоватой солью. От такого запаха и мертвец упокоится!",
+        "The creature laughs!": "Чудовище хохочет!",
+        "The crystal flint shatters into a million tiny particles which float brightly to the ground.": "Кристальный кремень разлетается на миллион искр, и они, сверкая, опускаются на землю.",
+        "The deck of cards fade in your hand....": "Колода карт тает у вас в руке…",
+        "The deck of cards shines with a bright glow and then dims into nothing. The cards have transformed into a normal set of playing cards, their wonder lost forever.": "Колода ярко вспыхивает и гаснет. Карты стали обычными игральными, и чудеса их пропали навсегда.",
+        "The holes around you billow out smoke and you hear the screams of the dead all around you.": "Из ям вокруг валит дым, и со всех сторон слышны вопли мертвецов.",
+        "The man leaned back. ''But no matter, no matter. I will tell you the story of how the foul creature came to be. He had the best of intentions as do we all before darkness enters our hearts'.'": "Старик откинулся на спинку стула. «Но неважно, неважно. Я расскажу вам, откуда взялась эта мерзкая тварь. Намерения у него были самые лучшие, как и у всех нас, пока в сердце не войдёт тьма».",
+        "The old man leaned over at us. His breath smelled of ale and fish. ''I know your deeds,'' he mumbled. ''Great deeds. But you are not ready for what lies beneath.'' He chuckled, showing his rotted yellow teeth. ''So brave and so foolish all at once. Pah!''": "Старик наклонился к нам. От него несло элем и рыбой. «Знаю я о ваших подвигах, — пробормотал он. — Великие подвиги. Но к тому, что лежит внизу, вы не готовы». Он усмехнулся, показав гнилые жёлтые зубы. «Такие храбрые и такие глупые сразу. Тьфу!»",
+        "The skull snaps into place in the wall.": "Череп со щелчком встаёт на место в стене.",
+        "The stone bowl is brimming over with crystal powder.": "Каменная миска доверху полна хрустальной пыли.",
+        "The torch light flickers against the far wall revealing a strange collection of symbols and scrawls. You can make out the following words: ''Tangled and stumbling in the robes of his order'' and ''Exhausting, unrelenting, murderous cold''.": "Свет факела пляшет на дальней стене и выхватывает из темноты странные знаки и каракули. Можно разобрать слова: «Спотыкаясь и путаясь в одеянии своего ордена» и «Изнурительный, беспощадный, убийственный холод».",
+        "The voice again bellows, ''NO MORE, INHUMAN CREATURE!''": "Голос снова гремит: «ДОВОЛЬНО, НЕЛЮДЬ!»",
+        "The voice bellows, ''YOU SHALL NOT PASS, NETHER-BEAST!!''": "Голос гремит: «ТЫ НЕ ПРОЙДЁШЬ, ИСЧАДИЕ БЕЗДНЫ!!»",
+        "The wheat is a mixture of green, brown and grey kernels. There's seems to be no end to the supply.": "В пшенице вперемешку зелёные, бурые и серые зёрна. Кажется, она никогда не кончится.",
+        "The wind whistles around you and the world turns upside down....": "Вокруг свистит ветер, и мир переворачивается вверх дном…",
+        "There are no special features to this small alcove. It just seems incomplete somehow. Like there should be more to this room.": "В этой маленькой нише нет ничего особенного. Но она кажется какой-то незаконченной, будто здесь должно быть что-то ещё.",
+        "There are ripped sacks and cracked casks in this alcove.": "В этой нише валяются рваные мешки и треснувшие бочонки.",
+        "This bell is finely crafted. On the handle is enscirbed: \"Foul, Inhuman, Nether-Best\"": "Колокольчик тонкой работы. На ручке выгравировано: «Мерзкая тварь, Нелюдь, Исчадие бездны».",
+        "This book is filled with cryptic formulas, most far beyond your understanding. One formula reads: \"Pool-Gate: 5 parts crushed crystal.\"": "Книга полна загадочных формул, и почти все они вам не по уму. Одна гласит: «Врата-пруд: 5 частей толчёного хрусталя».",
+        "This cask is far to large to take with you. And the salt is too fine a grain to simply scoop out with your hand.": "Бочонок слишком велик, с собой его не унести. А соль такая мелкая, что рукой её не зачерпнуть.",
+        "This is a beautiful cup made entirely of gold. Or perhaps it's just gold-like material? There's a peculiar visage of a cracked skull engraved on the side.": "Красивая чаша целиком из золота. Или из чего-то похожего на золото? Сбоку выгравирован странный треснувший череп.",
+        "This is a beautiful silver chalice adorned with large blood-red jewels.": "Красивая серебряная чаша, украшенная крупными кроваво-красными камнями.",
+        "This is a delightful deck of cards. Several have faces of strange figures, some colorful symbols and still others, large arcane symbols. There are 5 cards left in the deck.": "Восхитительная колода карт. На одних картах — лица странных фигур, на других — яркие знаки, на третьих — большие магические символы. Осталось карт: 5.",
+        "This is a delightful deck of cards. Several have faces of strange figures, some colorful symbols and still others, large arcane symbols. There are [Local.IntegerA] cards left in the deck.": "Восхитительная колода карт. На одних картах — лица странных фигур, на других — яркие знаки, на третьих — большие магические символы. Осталось карт: [Local.IntegerA].",
+        "This is a delightful deck of cards. Several have faces of strange figures, some colorful symbols and still others, large arcane symbols. There is only one card left in the deck.": "Восхитительная колода карт. На одних картах были лица странных фигур, на других — яркие знаки, на третьих — большие магические символы. Осталась всего одна карта.",
+        "This is a small brass key with a deep, jagged edge.": "Маленький латунный ключ с глубокой зубчатой бородкой.",
+        "This is just a plain deck of cards.": "Самая обычная колода карт.",
+        "This is the set of equipment often used by an alchemist to crush stones and herbs into fine powder.": "Набор, которым алхимики растирают камни и травы в мелкий порошок.",
+        "This large room reeks of rotting flesh and death. Looming in the darkness is a visage of ageless terror. The creature snarls a wicked grin revealing two yellow fangs. \"Enter, my friends. I'm hungry,\" it growls.": "В большом зале смердит гнилью и смертью. Из темноты проступает лик извечного ужаса. Чудовище злобно скалится, показывая два жёлтых клыка. «Входите, друзья мои. Я голоден», — рычит оно.",
+        "This room is broken and ruined. Rocks lie torn asunder near every wall. A battered torch stand is near the far wall.": "Эта комната разрушена. У каждой стены лежат обломки камней. У дальней стены стоит помятая стойка для факела.",
+        "This room is filthy and somehow disquieting. On three walls there are huge mirrors fixed into the jagged surface. Each bare horrific scratches which mar the smokey surface.": "Комната грязная и чем-то тревожит. На трёх стенах в неровный камень вделаны огромные зеркала. Дымчатую поверхность каждого уродуют жуткие царапины.",
+        "This room is half filled with a reflecting pool.": "Половину комнаты занимает зеркальный пруд.",
+        "This room is half filled with a reflecting pool. The water shimmers and sparkles unnaturally. The walls and floors are covered with a glistening thin slime.": "Половину комнаты занимает зеркальный пруд. Вода неестественно мерцает и искрится. Стены и пол покрыты тонкой блестящей слизью.",
+        "This sack is full of yellow wheat. It looks very tasty, but the bag is far too large to take with you. However, you could scoop out a handful and eat it right here if you like.": "Мешок полон жёлтой пшеницы. Она выглядит очень вкусной, но унести такой мешок нельзя. Зато можно зачерпнуть пригоршню и съесть прямо здесь.",
+        "This small crystal is incredibly hard. You recgonize it as crystal flint: a gift from on high in a cold camp at night.": "Этот маленький кристалл невероятно твёрдый. Вы узнаёте кристальный кремень — дар небес в холодном ночном лагере.",
+        "This small metal box has a tiny brass clasp holding it shut.": "Металлическая коробочка закрыта на крошечную латунную застёжку.",
+        "This wicked looking dagger has an ebony handle with the instription \"Slayer of Death\" in white pearl.": "Зловещий кинжал с рукоятью из чёрного дерева. На ней белым жемчугом выложено: «Убийца смерти».",
+        "Three rings, but no more.": "Три раза, не больше.",
+        "Two rings, please.": "Два раза.",
+        "Which mirror do you wish to look into?": "В какое зеркало вы хотите заглянуть?",
+        "Yes": "Да",
+        "You drop the [ItemTarget.Name] into the pestle and grind it into fine powder with the mortar.": "Вы кладёте [ItemTarget.Name:acc] в ступку и растираете пестиком в мелкий порошок.",
+        "You empty the Golden Chalice of Salt onto the ground.": "Вы высыпаете соль из золотой чаши на землю.",
+        "You gag from the awful stench in this dank room. It seems to be coming from the open coffin in the corner.": "В этой сырой комнате вас мутит от жуткой вони. Похоже, она идёт из открытого гроба в углу.",
+        "You hear a distrubing moan as several tattered creatures pull themselves out from the many dark pits around you....": "Слышен тревожный стон, и из множества тёмных ям вокруг выбираются какие-то оборванные твари…",
+        "You hear a whooshing sound as a large staircase rises up from the floor in front of you.": "Что-то шумно вздыхает, и прямо перед вами из пола поднимается большая лестница.",
+        "You rap on the walls with the [ItemNow.Name]. The east wall makes a hollow sound followed by mechanical gears grinding beneath the floor where you stand.": "Вы простукиваете стены. В руке у вас [ItemNow.Name]. Восточная стена отзывается гулко, и под полом, прямо под ногами, скрежещут шестерни.",
+        "You scoop a large amount of salt into the chalice.": "Вы набираете в чашу побольше соли.",
+        "You strike the crystal flint near the torch stand and it violently bursts into flames!": "Вы ударяете кристальным кремнем у стойки для факела, и она с рёвом вспыхивает!",
+        "You toss a handful of the crystal powder into the air. It lands lightly on the pool of water with a faint sizzle.": "Вы подбрасываете пригоршню хрустальной пыли. Она легко опускается на воду с тихим шипением.",
+        "[CreatureA.Name] gains 1 point of Agility.": "[CreatureA.Name]: ловкость +1.",
+        "[CreatureA.Name] gains 1 point of Strength.": "[CreatureA.Name]: сила +1.",
+        "[CreatureNow.Name] LOSES [Local.IntegerA] points of Agility!": "[CreatureNow.Name] ТЕРЯЕТ ловкость: -[Local.IntegerA]!",
+        "[CreatureNow.Name] LOSES [Local.IntegerA] points of Intelligence!": "[CreatureNow.Name] ТЕРЯЕТ интеллект: -[Local.IntegerA]!",
+        "[CreatureNow.Name] LOSES [Local.IntegerA] points of Strength!": "[CreatureNow.Name] ТЕРЯЕТ силу: -[Local.IntegerA]!",
+        "[CreatureNow.Name] feels VERY ill.": "[CreatureNow.Name] чувствует себя ОЧЕНЬ плохо.",
+        "[CreatureNow.Name] feels none the worse or better.": "[CreatureNow.Name] не чувствует никаких перемен.",
+        "[CreatureNow.Name] feels slightly ill.": "[CreatureNow.Name] чувствует лёгкое недомогание.",
+        "[CreatureNow.Name] feels somewhat better.": "[CreatureNow.Name] чувствует себя чуть лучше.",
+        "[CreatureNow.Name] gains 5,000 experience points!": "[CreatureNow.Name] получает 5000 очков опыта!",
+        "[CreatureNow.Name] gains [Local.IntegerA] Skill Points!": "[CreatureNow.Name] получает очки навыков: [Local.IntegerA]!",
+        "[CreatureNow.Name] gains [Local.IntegerA] points of Agility!": "[CreatureNow.Name]: ловкость +[Local.IntegerA]!",
+        "[CreatureNow.Name] gains [Local.IntegerA] points of Health!": "[CreatureNow.Name]: здоровье +[Local.IntegerA]!",
+        "[CreatureNow.Name] gains [Local.IntegerA] points of Intelligence!": "[CreatureNow.Name]: интеллект +[Local.IntegerA]!",
+        "[CreatureNow.Name] gains [Local.IntegerA] points of Strength!": "[CreatureNow.Name]: сила +[Local.IntegerA]!",
+        "[CreatureNow.Name] misses.": "[CreatureNow.Name] промахивается.",
+        "[CreatureNow.Name] reaches out a strikes [CreatureTarget.Name] with his ice cold hand. Roll vs. Greed.": "[CreatureNow.Name] бьёт [CreatureTarget.Name:acc] ледяной рукой. Бросок против алчности.",
+        "[CreatureTarget.Name] feels a cold chill and loses 1 Agility point.": "[CreatureTarget.Name] чувствует озноб и теряет 1 очко ловкости.",
+        "[CreatureTarget.Name] feels a cold chill and loses 1 Strength point.": "[CreatureTarget.Name] чувствует озноб и теряет 1 очко силы.",
+        "[CreatureTarget.Name] staggers for a moment, grasping in the air and letting out an unnatural scream!": "[CreatureTarget.Name] шатается, хватает руками воздух и издаёт нечеловеческий вопль!",
+        "death1.bmp": "death1.bmp"
+    },
+    "names": {
+        "Barrel of Salt": {
+            "nom": "Бочонок соли",
+            "acc": "бочонок соли"
+        },
+        "Bell": {
+            "nom": "Колокольчик",
+            "acc": "колокольчик"
+        },
+        "Black Sword": {
+            "nom": "Чёрный меч",
+            "acc": "чёрный меч"
+        },
+        "Book of Alchemy": {
+            "nom": "Книга алхимии",
+            "acc": "книгу алхимии"
+        },
+        "Brass Key": {
+            "nom": "Латунный ключ",
+            "acc": "латунный ключ"
+        },
+        "Crystal Flint": {
+            "nom": "Кристальный кремень",
+            "acc": "кристальный кремень"
+        },
+        "Crystal Shard": {
+            "nom": "Осколок хрусталя",
+            "acc": "осколок хрусталя"
+        },
+        "Dagger of the Stake": {
+            "nom": "Кинжал-кол",
+            "acc": "кинжал-кол"
+        },
+        "Deck of Wonder": {
+            "nom": "Колода чудес",
+            "acc": "колоду чудес"
+        },
+        "Golden Chalice": {
+            "nom": "Золотая чаша",
+            "acc": "золотую чашу"
+        },
+        "Greater Vampire": {
+            "nom": "Высший вампир",
+            "acc": "высшего вампира"
+        },
+        "Holy Dagger": {
+            "nom": "Священный кинжал",
+            "acc": "священный кинжал"
+        },
+        "Iron Key": {
+            "nom": "Железный ключ",
+            "acc": "железный ключ"
+        },
+        "Mor'greth": {
+            "nom": "Мор'грет",
+            "acc": "Мор'грета"
+        },
+        "Mor'greth Skull": {
+            "nom": "Череп Мор'грета",
+            "acc": "череп Мор'грета"
+        },
+        "Mortar and Pestle": {
+            "nom": "Ступка и пестик",
+            "acc": "ступку и пестик"
+        },
+        "Raw Crystal": {
+            "nom": "Необработанный кристалл",
+            "acc": "необработанный кристалл"
+        },
+        "Rusted Key": {
+            "nom": "Ржавый ключ",
+            "acc": "ржавый ключ"
+        },
+        "Sack of Wheat": {
+            "nom": "Мешок пшеницы",
+            "acc": "мешок пшеницы"
+        },
+        "Sha'greth": {
+            "nom": "Ша'грет",
+            "acc": "Ша'грета"
+        },
+        "Sha'greth Skull": {
+            "nom": "Череп Ша'грета",
+            "acc": "череп Ша'грета"
+        },
+        "Shadow Warrior": {
+            "nom": "Воин теней",
+            "acc": "воина теней"
+        },
+        "Silver Chalice": {
+            "nom": "Серебряная чаша",
+            "acc": "серебряную чашу"
+        },
+        "Tinder Box": {
+            "nom": "Огниво",
+            "acc": "огниво"
+        },
+        "Vampire Bite": "Укус вампира"
+    },
+    "answers": {}
+}

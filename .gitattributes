@@ -1,0 +1,8 @@
+# New text files are stored and checked out with LF on every platform.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Original sources and game data: keep every byte as it is.
+# This line must stay last, it overrides the rules above.
+original/** -text
